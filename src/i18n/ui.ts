@@ -12,9 +12,16 @@ export function isLang(v: string | undefined): v is Lang {
   return (LANGS as readonly string[]).includes(v ?? '')
 }
 
-/** Where the app lives. The one place the site names it. */
-export const APP_URL = 'https://app.saldodesk.mk/'
-/** The app has no sign-up address yet: sign-up is a state of its login screen. */
+/** Where the app lives — the one place the site names it. A build setting
+ *  (`PUBLIC_APP_URL`, e.g. http://192.168.0.16:5150/ while testing on a phone,
+ *  scripts/phone-preview.ps1), else the hosted address. */
+export const APP_URL = (import.meta.env.PUBLIC_APP_URL || 'https://app.saldodesk.mk/').replace(/\/*$/, '/')
+/** The site's two doors into the app (owner 2026-11-28). Nothing secret ever
+ *  rides them — no account, no token: the app reads them once and cleans its
+ *  own address (the app's lib/entryLink.ts).
+ *   „Пробајте" → the app's new-company form, in this page's language;
+ *   „Најава"   → the app: its login, or — when this browser is already signed
+ *                in there — straight into the program. */
 export const signupUrl = (lang: Lang) => `${APP_URL}?signup=1&lang=${lang}`
 export const loginUrl = (lang: Lang) => `${APP_URL}?lang=${lang}`
 

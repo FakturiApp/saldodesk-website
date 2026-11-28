@@ -2,7 +2,10 @@
 # doesn't work on the phone"). Starts three servers in their own windows, open to the local
 # network, and prints the addresses to type on the phone:
 #   website  http://<this PC>:4321/mk/
-#   app      http://<this PC>:5150/   (the demo company „Кони Копи", data/website-shots.db)
+#   app      http://<this PC>:5150/   (a throwaway copy of the demo company „Кони Копи",
+#                                      data/mobile-audit.db, with self sign-up open)
+# The website's „Пробајте" / „Најава" lead to that app, so the whole road — site → new
+# company → the program — can be walked on the phone (owner 2026-11-28).
 # The first time, Windows asks whether Node / Python may use the network: tick „Private
 # networks" and Allow. Close the three windows to stop. Run from the website folder:
 #   powershell -ExecutionPolicy Bypass -File scripts\phone-preview.ps1
@@ -15,15 +18,19 @@ $ip = (Get-NetIPAddress -AddressFamily IPv4 |
   Select-Object -First 1).IPAddress
 if (-not $ip) { $ip = '<this PC>' }
 
-# The website (Astro), open to the network.
-Start-Process powershell -ArgumentList '-NoExit', '-Command', "Set-Location '$site'; npm run dev -- --host 0.0.0.0 --port 4321"
+# The website (Astro), open to the network; its buttons lead to the app below.
+Start-Process powershell -ArgumentList '-NoExit', '-Command', "Set-Location '$site'; `$env:PUBLIC_APP_URL='http://${ip}:5150/'; npm run dev -- --host 0.0.0.0 --port 4321"
 
 if (Test-Path $app) {
-  # The app's server, on the demo company's copy of the data (the same one the website's
-  # pictures are taken on). Only the phone's browser talks to the frontend below; the frontend
+  # The throwaway copy: made from the demo company the first time, then kept between runs —
+  # companies opened while testing never land in the data the website's pictures come from.
+  $db = Join-Path $app 'data\mobile-audit.db'
+  if (-not (Test-Path $db)) { Copy-Item (Join-Path $app 'data\website-shots.db') $db }
+
+  # The app's server. Only the phone's browser talks to the frontend below; the frontend
   # passes /api on to this server, so it stays on this PC alone.
   $backend = "Set-Location '$app'; " +
-    "`$env:DB_PATH='data/website-shots.db'; `$env:FISCAL_ALLOW_STUB='true'; `$env:UJP_ENABLED='false'; " +
+    "`$env:DB_PATH='data/mobile-audit.db'; `$env:SIGNUP_MODE='open'; `$env:FISCAL_ALLOW_STUB='true'; `$env:UJP_ENABLED='false'; " +
     "`$env:DRAFT_PURGE_ENABLED='false'; `$env:RECURRING_SCHEDULER_ENABLED='false'; `$env:REMINDERS_SCHEDULER_ENABLED='false'; " +
     "`$env:RENTALS_SCHEDULER_ENABLED='false'; `$env:RESERVATIONS_SCHEDULER_ENABLED='false'; `$env:SNAPSHOTS_SCHEDULER_ENABLED='false'; " +
     "`$env:UJP_STATUS_SCHEDULER_ENABLED='false'; `$env:WEBSYNC_SCHEDULER_ENABLED='false'; `$env:BACKUP_EVERY_HOURS='0'; " +
@@ -35,7 +42,7 @@ if (Test-Path $app) {
 
 Write-Host ''
 Write-Host 'On the phone (same Wi-Fi as this PC), open:' -ForegroundColor Green
-Write-Host "  Website:  http://${ip}:4321/mk/"
-if (Test-Path $app) { Write-Host "  App:      http://${ip}:5150/   (log in with the demo account in Business_M-main\data\website-shots-login.txt)" }
+Write-Host "  Website:  http://${ip}:4321/mk/   (Пробајте opens a new company, Најава the login)"
+if (Test-Path $app) { Write-Host "  App:      http://${ip}:5150/   (or log in with Business_M-main\data\mobile-audit-login.txt)" }
 Write-Host ''
 Write-Host 'Nothing opens? Windows may have blocked it: Windows Security > Firewall > Allow an app, tick Node.js on Private.'
