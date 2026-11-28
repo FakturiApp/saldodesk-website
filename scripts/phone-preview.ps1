@@ -16,10 +16,20 @@ $app = Join-Path (Split-Path -Parent $site) 'Business_M-main'
 $ip = (Get-NetIPAddress -AddressFamily IPv4 |
   Where-Object { $_.IPAddress -match '^(192\.168|10\.|172\.(1[6-9]|2\d|3[01]))\.' -and $_.PrefixOrigin -ne 'WellKnown' } |
   Select-Object -First 1).IPAddress
-if (-not $ip) { $ip = '<this PC>' }
+if (-not $ip) { Write-Host 'No Wi-Fi / LAN address found on this PC.' -ForegroundColor Red; exit 1 }
+
+# The servers listen on THIS address only, not on every network the PC is on (security
+# audit 2026-11-28). On a network Windows calls Public (a café, a hotel) everyone there
+# could reach them: say so, and go on only on a typed „yes".
+$netCategory = (Get-NetConnectionProfile | Where-Object { $_.IPv4Connectivity -ne 'Disconnected' } | Select-Object -First 1).NetworkCategory
+if ($netCategory -eq 'Public') {
+  Write-Host 'Windows calls this network Public. On a home or office Wi-Fi, mark it Private' -ForegroundColor Yellow
+  Write-Host '(Settings > Network > the connection > Private). On a café or hotel Wi-Fi, do not run this.' -ForegroundColor Yellow
+  if ((Read-Host 'Start anyway? (yes/no)') -ne 'yes') { exit 1 }
+}
 
 # The website (Astro), open to the network; its buttons lead to the app below.
-Start-Process powershell -ArgumentList '-NoExit', '-Command', "Set-Location '$site'; `$env:PUBLIC_APP_URL='http://${ip}:5150/'; npm run dev -- --host 0.0.0.0 --port 4321"
+Start-Process powershell -ArgumentList '-NoExit', '-Command', "Set-Location '$site'; `$env:PUBLIC_APP_URL='http://${ip}:5150/'; npm run dev -- --host $ip --port 4321"
 
 if (Test-Path $app) {
   # The throwaway copy: made from the demo company the first time, then kept between runs —
@@ -37,7 +47,7 @@ if (Test-Path $app) {
     "& .venv/Scripts/python.exe -m uvicorn backend.main:app --port 8150"
   Start-Process powershell -ArgumentList '-NoExit', '-Command', $backend
   # The app's screens (Vite), open to the network.
-  Start-Process powershell -ArgumentList '-NoExit', '-Command', "Set-Location '$app'; `$env:DEV_PORT='5150'; `$env:DEV_API_PORT='8150'; npm run dev --prefix frontend -- --host 0.0.0.0"
+  Start-Process powershell -ArgumentList '-NoExit', '-Command', "Set-Location '$app'; `$env:DEV_PORT='5150'; `$env:DEV_API_PORT='8150'; npm run dev --prefix frontend -- --host $ip"
 }
 
 Write-Host ''

@@ -1,0 +1,14 @@
+# Security headers for the static site (Cloudflare Pages / Netlify read this file from the
+# built folder's root). Security audit 2026-11-28: the site and the app (app.saldodesk.mk)
+# are the same SITE to a browser, so the site is kept as tight as a page with no forms and
+# no third parties can be. HSTS covers every subdomain (the app included) once submitted
+# to hstspreload.org. 'unsafe-inline' scripts: the theme and language pickers run before
+# the first paint, inline; the site takes no input and loads nothing from elsewhere.
+/*
+  Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Cross-Origin-Opener-Policy: same-origin
