@@ -31,7 +31,7 @@ For money the customer paid before the sale, you issue an advance invoice. The a
 - From the payment: open the customer's payment and click **Return advance**. The amount is already filled in — how much of the payment is free. Change it if you are returning less, pick a date and an account, and click **Return advance**. An **Out** payment to the same customer is entered, in the same currency, and their advance goes down by that amount.
 - From the bank statement: in **Enter a statement**, enter an **Out** line to the customer, with no invoice ticked. If the customer has an advance, **Returning the customer’s advance** is offered — tick it. The oldest payments are returned first.
 
-A return in a foreign currency uses the rate of the payment it is returned from — you do not enter a rate. The outgoing return payment does not close invoices. If the partner is also your supplier, your advance with them does not change — the two sides are kept separately.
+A return in a foreign currency uses the rate of the payment it is returned from — you do not enter a rate. The outgoing return payment does not close invoices. On it, **Edit** fixes the date, the method, the account, **Statement no.** and the reference; the amount, currency and rate stay — for those, void the return and enter it again. If the partner is also your supplier, your advance with them does not change — the two sides are kept separately.
 
 > **Important**
 > Money that has an **advance invoice** issued on it is not returned this way — it is only used up through the **Advance** section of the final invoice. To return it, first do a Storno or Cancel on the advance invoice. A payment that an advance was returned from cannot be cancelled while the return stands: cancel the return first.

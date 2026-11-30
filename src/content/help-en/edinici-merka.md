@@ -22,6 +22,7 @@ The quickest way is from the product itself:
 2. The **Units of measure** window opens. Each unit has a name in Macedonian (MK), English (EN) and Albanian (SQ).
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/en/products-edinici.webp" alt="The Units of measure window" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:70.77%;top:89.89%;width:3.45%;height:2.22%"></span><span class="shot-tag is-above is-left" style="bottom:10.11%;right:27.51%">Click here</span></span><figcaption>The Units of measure window</figcaption></figure>
+
 3. To rename one, change the name in the field and click **Save** in that row.
 4. For a new unit, type it at the bottom in "New unit (code)…" and click **Add**.
 5. Delete a unit you don't need with **Delete**.

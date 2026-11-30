@@ -16,6 +16,7 @@ When a client brings in a device, you make a **New intake**. The ticket gets a n
 4. Under **Client’s machines**, click the device they brought. If it is not there, see "New machine" below.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/760"><img src="/help-img/en/service-priem.webp" alt="A new intake with the client chosen and their machines" width="1280" height="760" loading="lazy" decoding="async"><span class="shot-ring" style="left:3.83%;top:67.93%;width:45.47%;height:7.63%"></span><span class="shot-tag is-above is-right" style="bottom:32.07%;left:26.56%">Click here</span></span><figcaption>A new intake with the client chosen and their machines</figcaption></figure>
+
 5. In **Reported problem**, write what the client says is not working.
 6. In **Accessories left**, write down what they left with the device (cable, bag, charger). This is printed on the intake slip the client signs. If the machine has **Default accessories**, they are already filled in.
 7. If you like, choose a **Technician** and enter **Expected ready**.

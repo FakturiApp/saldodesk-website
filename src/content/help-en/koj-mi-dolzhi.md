@@ -18,6 +18,7 @@ Everything your customers owe you, and how late they are, is in one place. For h
 - **Ageing** — how much your customers owe you, split by how late it is: **Not due** (the due date has not passed yet), **1–30 days**, **31–60 days**, **61–90 days** and **Over 90 days**. The sum is in **Total**.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/en/payments-pari-starost.webp" alt="Ageing" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:1.88%;top:43.06%;width:95.47%;height:13.83%"></span><span class="shot-tag is-above is-right" style="bottom:56.94%;left:49.61%">Click here</span></span><figcaption>Ageing</figcaption></figure>
+
 - **Cash flow by month** and **Per account** — how much money came in and went out.
 - **To collect** — only the invoices that are already late, oldest first. For each: **Partner**, **Document**, **Due**, **Remaining** and **Days late**. A click on the row opens the invoice, and a click on the name opens the partner.
 

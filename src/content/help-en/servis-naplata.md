@@ -23,13 +23,18 @@ Service is billed with documents made from the ticket. The lines that are charge
 
 ## An invoice before closing
 In the ticket's **Documents** section:
-- **Invoice (draft)** makes a draft invoice from the charged lines. While it is a draft, **Regenerate** makes it again from the current lines.
+- **Invoice (draft)** makes a draft invoice from the charged lines. While it is a draft, **Regenerate** adds the new lines to the same draft. What is already on the draft stays: the discount from the accepted quote, the advance, the note and the payment due date. A draft fiscal receipt is made again from the lines.
 - If the ticket has no line with **Charged** ticked that is not yet on a document, no invoice is made: there is nothing to bill. First enter the line or tick **Charged**, then click again.
 - **Write-off** appears when there is a free part that has not been written off yet. The write-off is issued right away.
 - If the invoice has been issued and you added parts after that, click **Add to the invoice**. The number stays the same.
 - If the invoice no longer takes lines (it has been sent to UJP or has a credit note or return note), it says so next to it. Click **New invoice**: the new parts go on a new invoice, and the first one stays on the ticket. It is the same with **New fiscal receipt** after a paid fiscal receipt, and with **New write-off**.
+
+<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/800"><img src="/help-img/en/service-dokumenti.webp" alt="The ticket's Documents section" width="1280" height="800" loading="lazy" decoding="async"><span class="shot-ring" style="left:3.83%;top:47.67%;width:9.65%;height:4.75%"></span><span class="shot-tag is-above is-right" style="bottom:52.33%;left:8.65%">Click here</span></span><figcaption>The ticket's Documents section</figcaption></figure>
+
 ## Deposit and diagnostic fee
 If you ticked **paid** at intake, that money is recorded as a payment and taken off the ticket's invoice. For example: invoice 1.974 den., deposit paid 300 den., remaining 1.674 den.
+
+If the ticket ends without an invoice (for example **Cancelled** or **Unrepairable**), the paid deposit is recorded as a payment from the client, without an invoice. It is their advance: you see it on the partner's card, and you can give it back with **Return advance** or use it on the next invoice.
 
 The diagnostic fee goes on the first invoice as a "Diagnostics" line. Once the ticket has an invoice, the fee and the deposit can no longer be changed on the ticket, and further payments are entered in **Payments**.
 

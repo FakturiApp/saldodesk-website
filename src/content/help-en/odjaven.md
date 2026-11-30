@@ -15,6 +15,8 @@ A sign-in does not last forever. The app takes you back to the sign-in screen in
 - The administrator deactivated your account. Then the sign-in says "Wrong username or password." even with the right password. Ask them.
 - Someone clicked **Sign out** in the menu under your name.
 
+If the **Company (tax number)** field appears under the password, your username exists in more than one company: enter your company's tax number and sign in again. If it then says "Wrong username, password or company tax number.", check all three — the tax number too, digit by digit.
+
 The locked screen ("Locked") is not a sign-out: the app locked itself because nobody was working. Click your name and carry on — see [How do I switch to another user on the same computer?](../smeni-korisnik/).
 
 ## How long a sign-in lasts
@@ -24,6 +26,7 @@ The administrator decides that for the whole company:
 3. Click **Save**.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/560"><img src="/help-img/en/settings-sesija.webp" alt="The Session section in Settings" width="1280" height="560" loading="lazy" decoding="async"><span class="shot-ring" style="left:27.03%;top:46.66%;width:10.00%;height:6.79%"></span><span class="shot-tag is-above is-right" style="bottom:53.34%;left:32.03%">Click here</span></span><figcaption>The Session section in Settings</figcaption></figure>
+
 A shorter time applies right away, to sign-ins already open as well.
 
 > **Important**

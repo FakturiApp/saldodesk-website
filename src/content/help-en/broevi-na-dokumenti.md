@@ -21,6 +21,7 @@ How the number looks is changed in **Settings** → **Company**, at the very bot
 7. Under them it says "Example": that is how the next number will look.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/640"><img src="/help-img/en/settings-numeracija.webp" alt="How document numbers look" width="1280" height="640" loading="lazy" decoding="async"><span class="shot-ring" style="left:31.95%;top:47.57%;width:8.99%;height:5.94%"></span><span class="shot-tag is-above is-right" style="bottom:52.43%;left:36.45%">Click here</span></span><figcaption>How document numbers look</figcaption></figure>
+
 8. Click **Save** at the end of the section.
 
 ## Separately for one document type

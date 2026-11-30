@@ -17,9 +17,11 @@ Once you file the return with UJP (the Public Revenue Office), mark it in the ap
 4. Click **Mark as filed**.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/en/vat-oznachi-podnesena.webp" alt="The Mark as filed button" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:88.29%;top:49.61%;width:9.05%;height:5.28%"></span><span class="shot-tag is-above is-left" style="bottom:50.39%;right:7.18%">Click here</span></span><figcaption>The Mark as filed button</figcaption></figure>
+
 5. Read the message and click **Mark as filed** in the window.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/en/vat-oznachi-prashanje.webp" alt="The Mark as filed window" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:56.42%;top:30.28%;width:9.05%;height:5.28%"></span><span class="shot-tag is-above is-left" style="bottom:69.72%;right:39.06%">Click here</span></span><figcaption>The Mark as filed window</figcaption></figure>
+
 Below the period it now says that it is filed and locked. The form stays as it was filed, and that is how it prints. Its fields no longer change.
 
 > **Important**

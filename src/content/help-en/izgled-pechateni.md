@@ -15,6 +15,7 @@ How the invoice and other documents look is set in **Settings** → **Printing**
 3. In **Document look**, leave **Shared look** under **Document**. Pick another document (for example Invoice — Dispatch note) only if it needs to look different from the others.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/800"><img src="/help-img/en/settings-pechatenje.webp" alt="The document look and the Preview" width="1280" height="800" loading="lazy" decoding="async"><span class="shot-ring" style="left:3.83%;top:76.65%;width:22.50%;height:4.88%"></span><span class="shot-tag is-above is-right" style="bottom:23.35%;left:15.08%">Click here</span></span><figcaption>The document look and the Preview</figcaption></figure>
+
 4. Tick what to print: the logo, the address, the registration number, the phone and email, the customer…
 5. For a different name, click the field's name and type a new one.
 6. You move the fields below and above the table with the list next to them: beside the customer, above the table or below the table, in which row. One row holds at most three fields.

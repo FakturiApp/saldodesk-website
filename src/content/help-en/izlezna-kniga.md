@@ -15,6 +15,7 @@ The sales book shows all the documents you issued, with the base and VAT by rate
 3. Use the ‹ and › arrows to go to the previous or next period. Under the period it says whether it is **Open** or filed and locked.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/en/vat-izlezna-kniga.webp" alt="Sales VAT book" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:12.63%;top:28.24%;width:2.03%;height:3.33%"></span><span class="shot-tag is-above is-right" style="bottom:71.76%;left:13.65%">Click here</span></span><figcaption>Sales VAT book</figcaption></figure>
+
 4. At the top are the totals: **Total** without VAT, **Total VAT**, **Total** with VAT and **Documents**. Under them are the base and VAT for 18 %, 10 % and 5 %, and **0 % / exempt**.
 5. Click a row to open the document.
 6. **Export to Excel** takes the whole book for the period.

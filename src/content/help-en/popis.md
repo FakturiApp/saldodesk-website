@@ -20,6 +20,7 @@ With a stocktake you count the goods in one warehouse. The app compares what you
 5. Click **New stocktake**.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/600"><img src="/help-img/buy-popis-nov.webp" alt="Starting a new stocktake" width="1280" height="600" loading="lazy" decoding="async"><span class="shot-ring" style="left:55.70%;top:54.09%;width:7.99%;height:6.00%"></span><span class="shot-tag is-above is-left" style="bottom:45.91%;right:40.31%">Click here</span></span><figcaption>Starting a new stocktake</figcaption></figure>
+
 The sheet opens. **In system** shows how much there is according to the app.
 
 ## Counting
@@ -28,7 +29,19 @@ The sheet opens. **In system** shows how much there is according to the app.
 8. With a barcode reader: in **Scanning**, scan the codes, one per line ("code quantity" works too), then click **Add scanned**.
 9. Click **Save this page** often. With **Next** and **Previous** you go to another page, and the page you leave is saved.
 
-If you scan a product that isn't on the sheet, it is added to the stocktake and counted. At the top it says "Added to the stocktake:" and its code. "Not found among the products" means the code isn't on any product, or it is on a service — it isn't counted. A code that two products have isn't counted — enter it by hand.
+If you scan a product that isn't on the sheet, it is added to the stocktake and counted. At the top it says "Added to the stocktake:" and its code. "The code … is not known" means the code isn't on any product, or it is on a service — it isn't counted. If the code belongs to a product that just doesn't have that barcode, click **Add to a product** next to the code, choose the product and click **Add**: the code becomes its extra barcode and goes back into the **Scanning** field, then click **Add scanned** to count it. A code that two products have isn't counted — enter it by hand.
+
+## Counting with a phone
+On a phone, the stocktake opens in **Scan mode** by itself. On a computer, click **Scan mode** at the top, next to the number counted. The same button takes you back to the sheet.
+
+1. In the **Scan or type a code** field, scan the code with a reader, or type it and press Enter. Each scan counts 1. The QR code for a box counts how many pieces are in the box, and "code quantity" counts as many as it says.
+2. With **Scan with the camera** you use the phone's camera. The window stays open and reads one code after another. The same code once more: move the camera off it for a moment, then back.
+3. Under the field you see the product you just scanned: how much is counted so far and how much is **In system**.
+4. Under **Last scans** is every scan. If you scanned by mistake, click **Undo** next to it — the product's count goes down by as much as that scan added. If that was the product's only count, it is "uncounted" again.
+
+The scans are sent one by one, in order. If you scan faster, they wait ("Waiting: …") and none is lost. **Finish stock-take** waits until all are sent.
+
+If the connection drops before the answer arrives, the scan may already be counted. Check the product's count, then click **Send again** or **Drop**. If another device counted the same product in the meantime, **Undo** is not accepted — check the line in the sheet.
 
 ## Finish
 10. When you're done, click **Finish stock-take**.

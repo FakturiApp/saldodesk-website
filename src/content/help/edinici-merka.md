@@ -21,7 +21,10 @@ related: [nov-proizvod, kategorii-i-brendovi]
 1. На формата на производот, под **Единица мерка**, кликнете **Управувај со единиците**.
 2. Се отвора прозорецот **Единици мерка**. За секоја единица има име на македонски (МК), англиски (EN) и албански (SQ).
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/products-edinici.webp" alt="Прозорецот Единици мерка" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:68.89%;top:89.89%;width:5.33%;height:2.22%"></span><span class="shot-tag is-above is-left" style="bottom:10.11%;right:28.45%">Кликнете тука</span></span><figcaption>Прозорецот Единици мерка</figcaption></figure>
+
+
 3. За да преименувате, сменете го името во полето и кликнете **Зачувај** во тој ред.
 4. За нова единица, најдолу напишете ја во „Нова единица (код)…“ и кликнете **Додади**.
 5. Единица што не ви треба избришете ја со **Избриши**.

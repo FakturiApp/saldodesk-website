@@ -13,7 +13,10 @@ related: [napravi-faktura, faktura-od-ispratnica, barania-od-magacin, lista-za-n
 
 За секој производ што фали пишува колку треба, колку има и колку фали. Под тоа може да видите некои од овие можности (зависи од тоа што има вашата фирма):
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/nema-zaliha-prozorec.webp" alt="Прозорецот Нема доволно на залиха" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:66.37%;top:49.90%;width:6.52%;height:5.28%"></span><span class="shot-tag is-above is-left" style="bottom:50.10%;right:30.37%">Кликнете тука</span></span><figcaption>Прозорецот Нема доволно на залиха</figcaption></figure>
+
+
 - **Кој има?** — колку има во другите магацини. Кликнете **Донеси од магацин**, проверете ја **Количина** и кликнете **Испрати барање**. Така барате од тој магацин да ја испрати стоката — види [Како да побарам стока од друг магацин?](../barania-od-magacin/).
 - **Додај во нарачка** — производот оди во **Листа за нарачка**, за да се нарача од добавувачот — види [Како да знам што треба да нарачам и од кого?](../lista-za-narachka/).
 - **Алтернативи** — друг производ што може да го замени, а го има на залиха. Кликнете **Замени** и производот на ставката се менува. Потоа кликнете **Зачувај**, па **Издади**.
@@ -24,5 +27,8 @@ related: [napravi-faktura, faktura-od-ispratnica, barania-od-magacin, lista-za-n
 ## Пред да кликнете Издади
 Кога ќе изберете производ, под ставката се отвора лента. Во неа пишува **Залиха**: **тука** е колку има во магацинот на документот, а **вкупно** е колку има во сите магацини заедно. Ако лентата ја нема, кликнете ја стрелката ▾ до името на производот.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/nema-zaliha-lenta.webp" alt="Залихата под ставката" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:4.77%;top:87.61%;width:13.28%;height:2.22%"></span><span class="shot-tag is-above is-right" style="bottom:12.39%;left:11.40%">Кликнете тука</span></span><figcaption>Залихата под ставката</figcaption></figure>
+
+
 Ако **тука** е помалку од количината што ја продавате, документот нема да се издаде. Ако стоката ја има во друг магацин, сменете го **Магацин** горе, или кликнете **Донеси тука** за да побарате стока од друг магацин.

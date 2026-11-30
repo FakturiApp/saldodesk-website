@@ -20,6 +20,7 @@ The app fills in the VAT-04 from the books. The accountant fills in only the fie
 8. Click **Print**. The print form opens. Click **Print** there once more.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/1000"><img src="/help-img/en/vat-ddv04.webp" alt="VAT-04 and the Print button" width="1280" height="1000" loading="lazy" decoding="async"><span class="shot-ring" style="left:82.65%;top:35.72%;width:5.02%;height:3.80%"></span><span class="shot-tag is-above is-left" style="bottom:64.28%;right:14.84%">Click here</span></span><figcaption>VAT-04 and the Print button</figcaption></figure>
+
 While something you entered is not saved, **Print** waits. Save first.
 
 The app does not send the return to UJP (the Public Revenue Office). You or the accountant file it. Then mark it as filed — see [How do I mark the VAT-04 as filed, and how do I undo it?](../oznachi-podnesena/).

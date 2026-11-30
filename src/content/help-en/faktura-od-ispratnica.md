@@ -21,6 +21,7 @@ If you want to change something first (price, discount, payment terms), click **
 3. Click **New document from selected**, then **Invoice — Dispatch note**.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/en/ispratnici-izbrani.webp" alt="The New document from selected menu" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:28.52%;top:41.73%;width:13.20%;height:7.78%"></span><span class="shot-tag is-above is-right" style="bottom:58.27%;left:35.12%">Click here</span></span><figcaption>The New document from selected menu</figcaption></figure>
+
 4. **New document** opens with the lines from all the dispatch notes. Check them and click **Issue**.
 
 The dispatch notes on one invoice must have the same delivery date. If they differ, the app says which ones — then make a separate invoice for each date.

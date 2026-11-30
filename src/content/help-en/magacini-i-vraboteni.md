@@ -16,6 +16,7 @@ Turnover by warehouse and by employee is in **Reports** → **Warehouses & emplo
 4. Pick the order: **By turnover**, **By documents**, **By profit** or **Lowest margin**.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/en/reports-magacini-vraboteni.webp" alt="Turnover by employee" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:10.09%;top:57.60%;width:7.03%;height:3.78%"></span><span class="shot-tag is-above is-right" style="bottom:42.40%;left:13.61%">Click here</span></span><figcaption>Turnover by employee</figcaption></figure>
+
 5. For **Warehouse**, a click on a row opens **By period** for that warehouse only.
 6. **Export to Excel** takes the same list.
 

@@ -19,7 +19,10 @@ related: [oznachi-podnesena, izlezna-kniga, vlezna-kniga, za-smetkovoditelot, de
 7. Кликнете **Зачувај**.
 8. Кликнете **Печати**. Се отвора образецот за печатење. Таму кликнете **Печати** уште еднаш.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/1000"><img src="/help-img/vat-ddv04.webp" alt="ДДВ-04 и копчето Печати" width="1280" height="1000" loading="lazy" decoding="async"><span class="shot-ring" style="left:78.08%;top:35.72%;width:6.38%;height:3.80%"></span><span class="shot-tag is-above is-left" style="bottom:64.28%;right:18.73%">Кликнете тука</span></span><figcaption>ДДВ-04 и копчето Печати</figcaption></figure>
+
+
 Додека нешто внесено не е зачувано, **Печати** чека. Прво зачувајте.
 
 Апликацијата не ја праќа пријавата до УЈП. Ја поднесувате вие или сметководителот. Потоа означете ја како поднесена — види [Како да означам дека ДДВ-04 е поднесен и како да го вратам?](../oznachi-podnesena/).

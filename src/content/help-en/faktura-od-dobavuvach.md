@@ -16,6 +16,9 @@ There are two ways: from a goods receipt, if you already entered the goods, or w
 ## The goods are already entered with a goods receipt
 1. In **Documents** → **Purchasing**, click **Goods receipt** and open the goods receipt.
 2. Click **Enter the invoice**.
+
+<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/1000"><img src="/help-img/en/buy-vnesi-faktura.webp" alt="The Enter the invoice button on the goods receipt" width="1280" height="1000" loading="lazy" decoding="async"><span class="shot-ring" style="left:84.59%;top:88.68%;width:10.80%;height:3.60%"></span><span class="shot-tag is-above is-left" style="bottom:11.32%;right:10.01%">Click here</span></span><figcaption>The Enter the invoice button on the goods receipt</figcaption></figure>
+
 3. **New receipt invoice** opens, with the supplier and the lines from the goods receipt.
 4. Check the **Supplier invoice number**.
 5. In **Invoice date**, enter the date written on the invoice.
@@ -33,7 +36,7 @@ When the goods arrived together with the invoice:
 
 1. In **Documents** → **Purchasing**, click **Receipt invoice**, then the blue "+" button. **New receipt invoice** opens.
 2. Leave the **Goods receipt (open)** field empty.
-3. Pick the **Supplier** and enter the **Supplier invoice number** and **Invoice date**.
+3. Pick the **Supplier** and enter the **Supplier invoice number** and **Invoice date**. An inactive supplier (**Active** is not ticked on their card) is in the list with "inactive", and under the field there is a yellow "The supplier is inactive" — the invoice is still saved and issued.
 4. If the company has more than one warehouse, pick in **Warehouse** where the goods go in.
 5. Enter the lines: **Product**, **Qty** and **Cost** — the price without VAT from the invoice. Here the cost must be entered.
 6. Click **Issue**. If you are not done yet, click **Save draft**.
@@ -46,10 +49,11 @@ The goods go into stock, and the invoice gets a number.
 - Tick **VAT not deductible** only when the VAT on the invoice must not be deducted, for example for entertainment or a passenger car. The invoice stays in the VAT purchase book, but its VAT is not deducted.
 
 ## After issuing
-After **Issue** (and after **Enter the invoice**), the **New selling prices** window opens — there you set the new selling and dealer prices from this purchase. See [How do I change selling prices when a new purchase arrives?](../novi-ceni-od-nabavka/).
+After **Issue** (and after **Enter the invoice**), the **New selling prices** window opens — there you set the new selling and dealer prices from this purchase. See [How do I change the selling prices when a new purchase arrives?](../novi-ceni-od-nabavka/).
 
 - When you pay, click **Record a payment** on the invoice.
 - An invoice entered without a goods receipt has **Edit** and **Cancel**.
+- An account without the **Costs & margins** permission does not see the prices on the invoice — there is "—" in their place. With **Edit** it changes only the header data; the lines are changed by an account with that permission.
 - An invoice entered from a goods receipt (with **Enter the invoice**) can no longer be changed, but it can be cancelled.
 
 ## Cancel an invoice entered from a goods receipt

@@ -7,6 +7,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
+    "check:launch": "node scripts/check-launch.mjs",
     "sync:help": "node scripts/sync-help.mjs",
     "shoot": "node scripts/shoot-app.mjs",
     "record": "node scripts/record-app.mjs"

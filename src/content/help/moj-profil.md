@@ -50,9 +50,12 @@ related: [izgled-programa, smeni-korisnik, zaboravena-lozinka, pochetna-plochki,
 ## Тема и јазик
 Во **Изглед и јазик**:
 - **Тема**: **Светла**, **Темна** или **Следи Windows** (како што е поставен компјутерот).
-- **Јазик**: Македонски, English или Shqip.
+- **Јазик**: **Како фирмата**, Македонски, English или Shqip. Со **Како фирмата** немате свој јазик: апликацијата е на јазикот на фирмата (оној на печатените документи), и кога фирмата ќе го смени.
+
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/600"><img src="/help-img/general-profil-izgled.webp" alt="Изглед и јазик и Приказ на износи" width="1280" height="600" loading="lazy" decoding="async"><span class="shot-ring" style="left:15.83%;top:47.38%;width:10.56%;height:5.33%"></span><span class="shot-tag is-above is-right" style="bottom:52.62%;left:21.11%">Кликнете тука</span></span><figcaption>Изглед и јазик и Приказ на износи</figcaption></figure>
+
+
 Темата брзо се менува и со копчето со месечина или сонце горе, до вашето име.
 
 Во истата картичка се и **Копчиња и табови** и **Големина на текстот во табелите**. Под неа се **Почетен таб** и, на дното на страницата, **Бои на документите** — види [Како да ги сменам копчињата, табелите и боите на екранот?](../izgled-programa/).
@@ -65,4 +68,6 @@ related: [izgled-programa, smeni-korisnik, zaboravena-lozinka, pochetna-plochki,
 ## Што се отвора кога ќе кликнете
 Во **Прозорци и картички** избирате, само за себе, како се однесуваат прозорците и картичките: дали клик на име отвора мал прозорец или оди на записот, како се покажува предупредувањето за кредитен лимит, и слично. Тука е и **Копче за помош**: **Долу десно** или **Горе во лентата**.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/general-profil-pomosh.webp" alt="Копчето за помош во Прозорци и картички" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:3.83%;top:48.66%;width:8.30%;height:2.78%"></span><span class="shot-tag is-above is-right" style="bottom:51.34%;left:7.98%">Кликнете тука</span></span><figcaption>Копчето за помош во Прозорци и картички</figcaption></figure>
+

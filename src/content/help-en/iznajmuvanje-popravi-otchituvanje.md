@@ -15,6 +15,7 @@ Any reading can be corrected or deleted from the machine's page.
 3. Next to the wrong reading, click the pencil ✏ (**Correct reading**).
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/1300"><img src="/help-img/en/rentals-popravi-chitanje.webp" alt="The Correct reading pencil in the machine's readings" width="1280" height="1300" loading="lazy" decoding="async"><span class="shot-ring" style="left:91.97%;top:59.75%;width:2.34%;height:2.15%"></span><span class="shot-tag is-above is-left" style="bottom:40.25%;right:6.86%">Click here</span></span><figcaption>The Correct reading pencil in the machine's readings</figcaption></figure>
+
 4. Correct the meters, **Service copies**, the toner or the note.
 5. Click **Save**.
 

@@ -16,7 +16,10 @@ related: [prebaruvanje, moj-profil]
 2. Кликнете **+ Додади**.
 3. Во прозорецот **Додади плочка** кликнете **Додади** до плочката што ви треба. Каде пишува „веќе е на Почетна“, таа плочка веќе ја имате.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/general-pochetna.webp" alt="Почетна и копчето + Додади" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:82.44%;top:21.85%;width:6.00%;height:4.44%"></span><span class="shot-tag is-above is-left" style="bottom:78.15%;right:14.56%">Кликнете тука</span></span><figcaption>Почетна и копчето + Додади</figcaption></figure>
+
+
 ## Преместете плочка или сменете ја големината
 - За да преместите плочка, фатете ја со глувчето и повлечете ја на ново место. Другите плочки сами се поместуваат.
 - За поголема или помала плочка, повлечете го нејзиниот долен десен агол.
@@ -28,7 +31,10 @@ related: [prebaruvanje, moj-profil]
 3. Кај плочка што покажува број има и **Боја по вредност**: со **+ Правило** плочката сама се бои кога бројот е под или над вредноста што ќе ја внесете.
 4. Кликнете **Готово**.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/general-plochka-podesi.webp" alt="Прозорецот за подесување на плочка" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:59.54%;top:88.06%;width:5.93%;height:5.00%"></span><span class="shot-tag is-above is-left" style="bottom:11.94%;right:37.50%">Кликнете тука</span></span><figcaption>Прозорецот за подесување на плочка</figcaption></figure>
+
+
 **Отстрани** ја трга плочката од Почетна. Може да ја вратите со **+ Додади**.
 
 Ако сакате ⚙ да се гледа секогаш, а не само кога ќе застанете врз плочката: **Мој профил** → **Прозорци и картички** → **⚙ на плочките на Почетна** → **Секогаш видливо**.

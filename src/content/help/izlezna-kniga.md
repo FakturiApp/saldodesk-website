@@ -14,7 +14,10 @@ related: [vlezna-kniga, ddv-04, podnesen-ddv-period]
 2. Изберете **Месец** или **Тримесечје**.
 3. Со стрелките ‹ и › одете на претходниот или следниот период. Под периодот пишува дали е **Отворен** или поднесен и заклучен.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/vat-izlezna-kniga.webp" alt="Излезна книга" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:14.37%;top:28.24%;width:2.03%;height:3.33%"></span><span class="shot-tag is-above is-right" style="bottom:71.76%;left:15.38%">Кликнете тука</span></span><figcaption>Излезна книга</figcaption></figure>
+
+
 4. Горе се збировите: **Вкупно** без ДДВ, **Вкупно ДДВ**, **Вкупно** со ДДВ и **Документи**. Под нив се основата и ДДВ за 18 %, 10 % и 5 %, и **0 % / ослободено**.
 5. Кликнете на ред за да се отвори документот.
 6. **Извези во Excel** ја зема целата книга за периодот.

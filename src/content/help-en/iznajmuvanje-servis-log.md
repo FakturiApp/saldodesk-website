@@ -17,6 +17,7 @@ Every rented machine has its own service log: a date and a note. Write down visi
 4. Click **Add**.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/800"><img src="/help-img/en/rentals-servis-log.webp" alt="The machine's service log and the Add button" width="1280" height="800" loading="lazy" decoding="async"><span class="shot-ring" style="left:91.46%;top:64.09%;width:4.55%;height:4.50%"></span><span class="shot-tag is-above is-left" style="bottom:35.91%;right:6.26%">Click here</span></span><figcaption>The machine's service log and the Add button</figcaption></figure>
+
 You fix an entry with the pencil ✏ (**Edit entry**) and delete it with ✕.
 
 ## On the agreement

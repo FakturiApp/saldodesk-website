@@ -17,7 +17,10 @@ related: [otpad-amballaza-na-devizna, otpad-vidovi-pakuvanje, otpad-mesechen-izv
 3. Пополнете **Назив** (на пример Евро палета), **Материјал** (дрвена палета е Дрво, картонска е Хартија), **Тежина на палета (кг)** — колку тежи празна палета, и **Фолија на палета (кг)** — стреч фолијата околу една палета. Фолијата се брои во Пластика.
 4. Кликнете **Зачувај**.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/600"><img src="/help-img/waste-vid-paleta.webp" alt="Вид палета: материјал, тежина и фолија" width="1280" height="600" loading="lazy" decoding="async"><span class="shot-ring" style="left:31.25%;top:48.50%;width:17.89%;height:6.33%"></span><span class="shot-tag is-above is-right" style="bottom:51.50%;left:40.20%">Кликнете тука</span></span><figcaption>Вид палета: материјал, тежина и фолија</figcaption></figure>
+
+
 Новата тежина (и фолија) важи веднаш за сите автоматски палети — и на минатите месеци. Палета внесена рачно на пратка (**Палети**) ги задржува своите вредности. Месец што е веќе пријавен ги задржува бројките со кои е пријавен — неговиот извештај ги покажува до **Сега**.
 
 Вид палета што се користи не се брише — архивирајте го со **Архивирај**. Колоната **Се користи** кажува колку видови пакување, добавувачи и пратки го користат.
@@ -32,7 +35,10 @@ related: [otpad-amballaza-na-devizna, otpad-vidovi-pakuvanje, otpad-mesechen-izv
 
 3. Кликнете **Зачувај**.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/560"><img src="/help-img/waste-dobavuvach.webp" alt="Како пристигнуваат пратките од еден добавувач" width="1280" height="560" loading="lazy" decoding="async"><span class="shot-ring" style="left:33.75%;top:26.07%;width:26.92%;height:7.50%"></span><span class="shot-tag is-above is-right" style="bottom:73.93%;left:47.21%">Кликнете тука</span></span><figcaption>Како пристигнуваат пратките од еден добавувач</figcaption></figure>
+
+
 Тука се избира само видот палета, не колку палети. Колку палети, пресметува секоја девизна фактура од своите ставки.
 
 ## 3. Колку собира една палета

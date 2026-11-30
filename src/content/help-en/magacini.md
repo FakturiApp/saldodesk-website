@@ -17,6 +17,7 @@ A warehouse is any place where you keep goods: the main warehouse, a shop, a ser
 5. Click **Add**.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/800"><img src="/help-img/en/products-magacini.webp" alt="The Warehouses window" width="1280" height="800" loading="lazy" decoding="async"><span class="shot-ring" style="left:64.52%;top:60.98%;width:3.45%;height:2.50%"></span><span class="shot-tag is-above is-left" style="bottom:39.02%;right:33.76%">Click here</span></span><figcaption>The Warehouses window</figcaption></figure>
+
 The same list is also in the settings: at the top right, click your name, then **Settings**, then **Warehouses**. It works there just as in the window.
 
 In the same window:

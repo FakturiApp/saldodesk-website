@@ -16,7 +16,10 @@ related: [partner-nov, partner-kartichka]
 3. Кликнете **Нова категорија**, напишете име и кликнете **Додади**. За следната, кликнете пак **Нова категорија**.
 4. Затворете го прозорецот со ×.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/560"><img src="/help-img/partners-kategorii.webp" alt="Прозорецот Категории на партнери" width="1280" height="560" loading="lazy" decoding="async"><span class="shot-ring" style="left:32.19%;top:46.23%;width:9.75%;height:3.57%"></span><span class="shot-tag is-above is-right" style="bottom:53.77%;left:37.06%">Кликнете тука</span></span><figcaption>Прозорецот Категории на партнери</figcaption></figure>
+
+
 Во истиот прозорец:
 - Клик на името на категоријата — за да ја преименувате.
 - ▲ и ▼ го менуваат редоследот.

@@ -12,8 +12,8 @@
 //    shoot-app.mjs, a ring and a „Кликнете тука" pointer on the thing to click, and the
 //    article's own words for the picture as its caption. A picture that was not taken is left
 //    out rather than shown broken;
-//  - [[slug|text]] links become normal links to the article's page; a link to a skipped
-//    article becomes plain text;
+//  - [[slug|text]] and [text](slug.md) links become normal links to the article's page; a link
+//    to a skipped article becomes plain text;
 //  - an Obsidian callout „> [!important] Важно" becomes a blockquote that starts with its
 //    title in bold, drawn as a callout box by the site.
 import { readdir, readFile, writeFile, rm, mkdir } from 'node:fs/promises'
@@ -35,7 +35,9 @@ const NOTES = {
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
 const pct = (v) => `${(v * 100).toFixed(2)}%`
 
-/** One picture as the site's figure, on ONE line (Markdown ends an HTML block at a blank line). */
+/** One picture as the site's figure, on ONE line. Markdown runs an HTML block on until the next
+ *  blank line, so the figure is always written with a blank line after it (and before it):
+ *  without one, the next step was swallowed into the HTML and shown as raw text, `**` and all. */
 function figure(file, alt) {
   const t = TARGETS[file]
   if (!t || !existsSync(path.join(root, 'public', 'help-img', t.img))) return ''
@@ -86,17 +88,20 @@ for (const f of files) {
   let body = text.slice(end + 4)
 
   body = body
-    .replace(/^(\s*)!\[([^\]]*)\]\(\.\.\/img\/([^)]+)\)\s*$/gm, (_, indent, alt, file) => {
+    // [ \t], not \s: \s also matches line ends, and so ate the blank line after the picture.
+    .replace(/^([ \t]*)!\[([^\]]*)\]\(\.\.\/img\/([^)]+)\)[ \t]*$/gm, (_, indent, alt, file) => {
       const fig = figure(file, alt)
       if (fig) pictures++
       else missing++
-      return fig ? `${indent}${fig}` : ''
+      return fig ? `\n${indent}${fig}\n` : ''
     })
     .replace(/!\[[^\]]*\]\([^)]*\)/g, '')
     .replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (_, s, label) => {
       const t = label ?? s
       return slugs.has(s) ? `[${t}](../${s}/)` : t
     })
+    // A plain Markdown link to another article, [text](slug.md), the same way.
+    .replace(/\[([^\]]+)\]\(([a-z0-9-]+)\.md\)/g, (_, t, s) => (slugs.has(s) ? `[${t}](../${s}/)` : t))
     .replace(/^> \[!(\w+)\]\s*(.*)$/gm, (_, kind, title) => `> **${title || kind}**`)
     .replace(/\n{3,}/g, '\n\n')
 

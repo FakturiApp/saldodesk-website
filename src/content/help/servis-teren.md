@@ -23,7 +23,10 @@ related: [servis-priem, servis-tabla, servis-naplata]
 
 Кога е штиклирано **Само денес**, се гледаат посетите закажани за денес и посетите без термин. Отштиклирајте го за да ги видите сите. Плочката **Денес на терен** ги брои истите посети.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/620"><img src="/help-img/service-teren.webp" alt="Таблата Терен и полето Само денес" width="1280" height="620" loading="lazy" decoding="async"><span class="shot-ring" style="left:1.88%;top:53.42%;width:7.70%;height:3.23%"></span><span class="shot-tag is-above is-right" style="bottom:46.58%;left:5.72%">Кликнете тука</span></span><figcaption>Таблата Терен и полето Само денес</figcaption></figure>
+
+
 ## На денот на посетата
 1. Отворете го налогот. Кога техничарот ќе тргне, кликнете **На терен**.
 2. Внесете **Дијагноза**, **Извршена работа** и деловите во **Ставки — делови и работа**.
@@ -35,5 +38,8 @@ related: [servis-priem, servis-tabla, servis-naplata]
 ## Уредот мора да дојде во сервис
 Ако на терен не може да се поправи, кликнете **Земено во сервис**.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/560"><img src="/help-img/service-zemeno.webp" alt="Копчето Земено во сервис" width="1280" height="560" loading="lazy" decoding="async"><span class="shot-ring" style="left:10.22%;top:51.30%;width:11.92%;height:6.79%"></span><span class="shot-tag is-above is-right" style="bottom:48.70%;left:16.18%">Кликнете тука</span></span><figcaption>Копчето Земено во сервис</figcaption></figure>
+
+
 Налогот го задржува истиот број и ставките, станува налог **Во сервис** со статус **Примено**, и оди на таблата **Работилница**. Законскиот рок почнува да тече од денот кога уредот стигнал кај вас.

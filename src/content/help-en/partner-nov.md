@@ -16,6 +16,7 @@ A partner is any customer or supplier. One partner can be both a customer and a 
 4. For a domestic company, enter the tax number in **Tax number** and click **Fill from UJP**. The name, address, number, city, postal code and municipality fill in by themselves, from the registry of UJP (the Public Revenue Office). **VAT obligor** is also ticked if the company is registered for VAT.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/620"><img src="/help-img/en/partners-nov-ujp.webp" alt="The tax number and the Fill from UJP button" width="1280" height="620" loading="lazy" decoding="async"><span class="shot-ring" style="left:73.36%;top:54.56%;width:8.94%;height:6.13%"></span><span class="shot-tag is-above is-left" style="bottom:45.44%;right:22.17%">Click here</span></span><figcaption>The tax number and the Fill from UJP button</figcaption></figure>
+
 5. Check **Country**, **City**, **Address (street)**, **Number** and **Postal code**. **Country** is required; MK is already chosen.
 6. Tick **Customer**, **Supplier** or both — at least one must be ticked. If it's a person and not a company, untick **Company**.
 7. Click **Save**. The new partner's card opens.

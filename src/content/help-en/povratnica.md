@@ -24,6 +24,7 @@ With a return note, the goods go back into stock and the customer's debt goes do
 7. Click **Make the return note**.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/sell-povratnica-nova.webp" alt="New return note and the Make the return note button" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:81.93%;top:84.34%;width:13.46%;height:5.00%"></span><span class="shot-tag is-above is-left" style="bottom:15.66%;right:11.34%">Click here</span></span><figcaption>New return note and the Make the return note button</figcaption></figure>
+
 The return note is issued right away. Under **Linked documents** you see the credit note (KO), and if you wrote off damaged goods, the write-off (TRB) too.
 
 You send that credit note to UJP (the Public Revenue Office) like any other: open it and click **Sign & send (UJP)** — see [How do I send an invoice to UJP?](../e-faktura-ujp/).

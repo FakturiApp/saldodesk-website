@@ -20,7 +20,10 @@ related: [podatoci-za-firmata, nacrt-ili-izdadena, izgled-pechateni, magacini]
 6. Во **Водечки нули** изберете дали бројот е 15, 015, 0015…
 7. Под нив пишува „Пример“: така ќе изгледа следниот број.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/640"><img src="/help-img/settings-numeracija.webp" alt="Изгледот на бројот на документите" width="1280" height="640" loading="lazy" decoding="async"><span class="shot-ring" style="left:31.95%;top:47.55%;width:9.78%;height:5.94%"></span><span class="shot-tag is-above is-right" style="bottom:52.45%;left:36.85%">Кликнете тука</span></span><figcaption>Изгледот на бројот на документите</figcaption></figure>
+
+
 8. Кликнете **Зачувај** на крајот од делот.
 
 ## Посебно за еден вид документ

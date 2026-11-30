@@ -14,7 +14,10 @@ related: [zaliha-na-proizvod, magacini, popis]
 2. Под насловот кликнете **Пресеци**.
 3. Горе изберете го датумот. До датумот пишува колку редови има пресекот.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/products-preseci.webp" alt="Пописен пресек на крајот од месецот" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:88.34%;top:29.62%;width:9.00%;height:5.00%"></span><span class="shot-tag is-above is-left" style="bottom:70.38%;right:7.16%">Кликнете тука</span></span><figcaption>Пописен пресек на крајот од месецот</figcaption></figure>
+
+
 4. Во табелата е секој производ што имал залиха: **Магацин**, **Количина**, **Набавна** и **Вредност**. Горе десно е **Вкупна вредност** на целата залиха тој ден. **Набавна**, **Вредност** и **Вкупна вредност** ги гледа само сметка со правото **Набавни цени и маржи**.
 5. За табелата во Excel, кликнете **Excel**.
 

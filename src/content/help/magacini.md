@@ -16,7 +16,10 @@ related: [prenos-megju-magacini, barania-od-magacin, zaliha-na-proizvod, niska-z
 4. Ако сакате, во полето до него напишете **Ознака** — од 1 до 5 букви или цифри, на пример М1.
 5. Кликнете **Додади**.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/800"><img src="/help-img/products-magacini.webp" alt="Прозорецот Магацини" width="1280" height="800" loading="lazy" decoding="async"><span class="shot-ring" style="left:62.64%;top:62.97%;width:5.33%;height:2.50%"></span><span class="shot-tag is-above is-left" style="bottom:37.03%;right:34.70%">Кликнете тука</span></span><figcaption>Прозорецот Магацини</figcaption></figure>
+
+
 Истиот список го има и во подесувањата: горе десно кликнете на вашето име, па **Подесувања**, па **Магацини**. Таму се работи исто како во прозорецот.
 
 Во истиот прозорец:

@@ -11,7 +11,7 @@ related: [servis-nalog, servis-teren, servis-otkazano, servis-prigovor]
 At the top, click **Service**. Tickets can be seen in three ways: **Workshop**, **On-site** and **List**.
 
 ## The tiles at the top
-- **In workshop**: how many client devices are with you. It counts the workshop tickets that are not finished, and the devices waiting for the client to pick them up.
+- **In the shop**: how many client devices are with you. It counts the workshop tickets that are not finished, and the devices waiting for the client to pick them up. A click on it leaves you on **Workshop**, where exactly those tickets are. The devices sorted by client open from the **In the shop** tile on **Home**.
 - **Overdue**: workshop tickets whose legal deadline has passed. When there are any, the tile is red.
 - **Due soon**: tickets whose deadline runs out in the next 5 days.
 - **Visits today**: the visits scheduled for today and the visits without a time slot.
@@ -20,6 +20,7 @@ At the top, click **Service**. Tickets can be seen in three ways: **Workshop**, 
 Click a tile to see exactly the tickets it counts.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/en/service-tabla.webp" alt="The Workshop board with the tiles at the top" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:25.98%;top:27.40%;width:23.16%;height:9.44%"></span><span class="shot-tag is-above is-right" style="bottom:72.60%;left:37.56%">Click here</span></span><figcaption>The Workshop board with the tiles at the top</figcaption></figure>
+
 ## Workshop
 Each column is one status: **Received**, **Diagnosing**, **Awaiting approval**, **Approved**, **Awaiting parts**, **In repair** and **Ready**. Click a card to open the ticket.
 

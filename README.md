@@ -55,8 +55,9 @@ Their output is committed, so nobody who only builds the site needs the app.
 ## Rules
 
 - **Nothing invented.** A value the owner has not supplied (prices, company details, contacts)
-  is a `<Todo>`: drawn in yellow with a dashed border, and marked `data-todo` so a pre-launch
-  check can refuse it.
+  is a `<Todo>`: drawn in yellow with a dashed border, and marked `data-todo` so the pre-launch
+  check refuses it: `npm run build && npm run check:launch` (it also refuses a `robots.txt` that
+  still blocks indexing, and a build with no sitemap). It is not in CI — until launch it fails.
 - **Short, plain words** (owner 2026-11-26): no slogans, no translated idioms.
 - **No third-party requests.** Fonts are self-hosted, and there are no external scripts.
 - **`robots.txt` blocks indexing** until launch.
@@ -66,7 +67,7 @@ Their output is committed, so nobody who only builds the site needs the app.
 - **W0–W2b (2026-11-16):** shell, themes, the first pages, the wiki.
 - **2026-11-26 (owner):** a simple site in plain Macedonian and English. Tabs: Почетна (a short
   overview), **Како работи** (the app's 12 areas: a real screen with numbered spots, then 45 tasks
-  whose every step has its own short video), Цени, Помош (124 guides, also in English), Контакт.
+  whose every step has its own short video), Цени, Помош (132 guides, also in English), Контакт.
   Real pictures from the app on the made-up company. Albanian is off until a native speaker
   writes it. Details and the Windows app bug: `docs/HANDOFF.md`.
 - **Open:** prices, contact and company details, legal texts (`<Todo>`s); SEO/analytics/

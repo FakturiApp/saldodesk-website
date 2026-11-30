@@ -23,7 +23,10 @@ related: [nov-proizvod, promeni-ceni, zaliha-na-proizvod, nabavna-nepoznata, dev
 
 Ако сакате цената без ДДВ да ја гледате со два децимали (84,75), во **Мој профил**, кај **Приказ на износи**, под **Цена без ДДВ** изберете **2 децимали**. Тоа го менува само вашиот приказ — зачуваната цена и цената со ДДВ остануваат исти.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/800"><img src="/help-img/products-ceni-forma.webp" alt="Цените на производот" width="1280" height="800" loading="lazy" decoding="async"><span class="shot-ring" style="left:34.77%;top:69.07%;width:10.00%;height:4.75%"></span><span class="shot-tag is-above is-right" style="bottom:30.93%;left:39.77%">Кликнете тука</span></span><figcaption>Цените на производот</figcaption></figure>
+
+
 Документите што веќе се направени ги задржуваат старите цени. Новата цена важи за следните документи. Кој и кога ја сменил цената — види [Кој и кога ја сменил цената или друго на производот?](../promeni-na-proizvod/).
 
 Ако дилерската цена е повисока од продажната, под неа пишува „Дилерската цена е повисока од продажната.“ Тоа е само предупредување — може да зачувате.
@@ -37,7 +40,10 @@ related: [nov-proizvod, promeni-ceni, zaliha-na-proizvod, nabavna-nepoznata, dev
 1. На фактурата изберете го производот.
 2. Под ставката се отвора лента со цените. Кликнете **Дилерска цена**.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/800"><img src="/help-img/products-dilerska-cena.webp" alt="Дилерската цена под ставката на фактурата" width="1280" height="800" loading="lazy" decoding="async"><span class="shot-ring" style="left:50.86%;top:78.41%;width:15.38%;height:2.88%"></span><span class="shot-tag is-above is-left" style="bottom:21.59%;right:41.45%">Кликнете тука</span></span><figcaption>Дилерската цена под ставката на фактурата</figcaption></figure>
+
+
 3. **Цена** на ставката станува дилерската. Ако лентата ја нема, кликнете ја стрелката ▾ до името на производот.
 
 ## Каде ја гледам набавната цена

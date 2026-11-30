@@ -19,6 +19,7 @@ The agreed discount is entered once, on the customer. After that it is offered b
 7. Click **Add rule**.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/en/partners-popusti.webp" alt="The Discounts tab and the Add rule button" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:53.16%;top:86.85%;width:6.76%;height:5.00%"></span><span class="shot-tag is-above is-left" style="bottom:13.15%;right:43.46%">Click here</span></span><figcaption>The Discounts tab and the Add rule button</figcaption></figure>
+
 ## Several rules
 A customer can have several rules, for example 10 % on everything and 15 % on one brand.
 - A rule for a category or brand also applies to all their subcategories and sub-brands.
@@ -28,6 +29,6 @@ A customer can have several rules, for example 10 % on everything and 15 % on on
 A rule is deleted with **Delete** in its row. The discount is then no longer offered.
 
 ## On the invoice
-When you choose a product on a new invoice for that customer, **Disc. %** fills in by itself. You can change the percentage by hand, on that line only. A fixed amount shows by itself below **Disc. %**, as "−amount ✕"; it can't be changed, only removed with ✕.
+When you choose a product on a new invoice for that customer, **Disc.** fills in by itself. You can change the percentage by hand, on that line only. A fixed amount shows by itself below **Disc.**, as "−amount ✕", and is removed with ✕. If you want to change it, click "%" next to the field: the amount goes into the field and can be changed. See [How do I make and issue an invoice?](../napravi-faktura/).
 
 The discount is offered only on sales. It is not offered on purchasing (goods receipt, incoming invoice), where the price from the supplier's invoice applies, nor on an export invoice.

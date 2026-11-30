@@ -20,7 +20,10 @@ related: [servis-prigovor, servis-pechatenje, servis-priem]
 - **Рокови за приговор**: **Дена за одговор** (најмногу 15), **Дена за решавање** (најмногу 30) и **Продолжување (дена)** (најмногу 8). Може пократко од законот, подолго не. Празно поле го враќа законскиот рок.
 3. Кликнете **Зачувај**.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/760"><img src="/help-img/service-postavki.webp" alt="Поставки на сервисот, Правила" width="1280" height="760" loading="lazy" decoding="async"><span class="shot-ring" style="left:3.83%;top:50.83%;width:15.00%;height:5.00%"></span><span class="shot-tag is-above is-right" style="bottom:49.17%;left:11.33%">Кликнете тука</span></span><figcaption>Поставки на сервисот, Правила</figcaption></figure>
+
+
 Повисок праг, или празно поле (без праг), може да зачува само сметка со правото **Изработка на документи**. Понизок праг може секој.
 
 > **Важно**

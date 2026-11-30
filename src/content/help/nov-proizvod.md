@@ -13,7 +13,10 @@ related: [ceni-na-proizvod, kategorii-i-brendovi, edinici-merka]
 1. Горе кликнете **Производи**.
 2. Кликнете **+ Нов производ**.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/products-nov-kopche.webp" alt="Копчето Нов производ" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:61.58%;top:20.60%;width:10.93%;height:5.00%"></span><span class="shot-tag is-above is-left" style="bottom:79.40%;right:32.96%">Кликнете тука</span></span><figcaption>Копчето Нов производ</figcaption></figure>
+
+
 3. Во **Назив** напишете го името на производот.
 4. Кликнете во **Шифра**. Ако ја притиснете стрелката → на тастатурата, апликацијата ја пополнува следната слободна шифра. Може да напишете и своја.
 5. Ако производот има баркод, напишете го или скенирајте го во **Баркод**. Ако нема, а сакате да има, кликнете **Генерирај**.
@@ -24,7 +27,10 @@ related: [ceni-na-proizvod, kategorii-i-brendovi, edinici-merka]
 10. Проверете го **ДДВ**.
 11. Кликнете **Зачувај**.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/products-nov-zachuvaj.webp" alt="Пополнет нов производ и копчето Зачувај" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:91.03%;top:33.24%;width:6.31%;height:5.00%"></span><span class="shot-tag is-above is-left" style="bottom:66.76%;right:5.81%">Кликнете тука</span></span><figcaption>Пополнет нов производ и копчето Зачувај</figcaption></figure>
+
+
 Се отвора картичката на новиот производ. Сега може да се користи на документите.
 
 Набавната цена не се внесува тука. Таа се пресметува сама од приемниците — види [Продажна, дилерска и набавна цена — која е која?](../ceni-na-proizvod/).

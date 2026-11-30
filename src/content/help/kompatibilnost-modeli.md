@@ -16,7 +16,10 @@ related: [nov-proizvod, zaliha-na-proizvod, kategorii-i-brendovi]
 3. Под **Компатибилно со** кликнете во **Додади модел…** и напишете го моделот на машината.
 4. Изберете го од листата. Ако го нема, кликнете **Создади нов** под листата.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/800"><img src="/help-img/products-kompatibilnost.webp" alt="Табот Компатибилност" width="1280" height="800" loading="lazy" decoding="async"><span class="shot-ring" style="left:3.83%;top:73.54%;width:35.00%;height:4.75%"></span><span class="shot-tag is-above is-right" style="bottom:26.46%;left:21.33%">Кликнете тука</span></span><figcaption>Табот Компатибилност</figcaption></figure>
+
+
 Еден производ може да има колку што сакате модели. Кај секој модел:
 - клик на името ги отвора во **Производи** сите производи за тој модел, со залихата и цените;
 - ✎ го преименува моделот;

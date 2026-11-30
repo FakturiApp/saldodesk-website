@@ -18,7 +18,7 @@ The **New selling prices** window opens by itself:
 
 Later you open it with the **New selling prices** button at the top of the document itself.
 
-1. In the window, each product from the document is in its own row. You see the **Previous cost** (the price from the last purchase before this one) and the **New cost** (the price from this document, with the costs, in denars).
+1. In the window, each product from the document is in its own row. You see the **Previous cost** (the price from the last purchase before this one; of two purchases with the same date, the previous one is the one entered earlier) and the **New cost** (the price from this document, with the costs, in denars).
 2. In the row, type a markup in the **Selling markup %** field, or type the price itself in the "Selling price — new" column. One fills in the other. The same goes for the dealer price. If the company has renamed the prices in **Settings** → **Fields**, the columns carry its name.
 3. For the same markup on all products, type it at the top in **Markup for all** and click **Fill**.
 4. If the product or its category already has a saved markup, click **From the product / category** — each row fills in from its own.
@@ -31,7 +31,7 @@ The price with VAT is rounded to whole denars, and the price without VAT is calc
 
 The price without VAT is kept with four decimals, so the price with VAT stays whole. For example, 100 with 18 % VAT becomes 84,7458 without VAT. Products, the label and the invoices then show exactly 100,00 with VAT.
 
-If you tick **Remember the markup on the products**, the markup you typed is saved on each product. Next time the window starts from it.
+If you tick **Remember the markup on the products**, the markup you typed is saved on each product. Next time the window starts from it. A product can remember a markup from −99,99 % to 9.999,99 %. If the price you typed gives a markup outside that (for example, a very cheap cost price), the row says "the markup cannot be remembered" and the window saves nothing. Change the price or untick the box.
 
 If someone has changed a price on one of the products in the meantime, nothing is saved. The window says which products and reads their prices again; what you typed stays. Click **Show** again, then save.
 

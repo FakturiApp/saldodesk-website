@@ -16,6 +16,7 @@ The collective operator (for example PAKOMAK) asks for seven figures every month
 5. Paste it into the operator's form (Ctrl+V). Repeat for each material.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/680"><img src="/help-img/en/waste-mesec.webp" alt="The month's seven figures and the Copy button" width="1280" height="680" loading="lazy" decoding="async"><span class="shot-ring" style="left:2.89%;top:56.37%;width:3.90%;height:4.41%"></span><span class="shot-tag is-above is-right" style="bottom:43.63%;left:4.84%">Click here</span></span><figcaption>The month's seven figures and the Copy button</figcaption></figure>
+
 The app does not send anything to the operator. You enter the figures yourself, in their form.
 
 ## Mark the month as reported

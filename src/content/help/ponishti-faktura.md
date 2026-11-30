@@ -2,10 +2,10 @@
 title: Како да поништам издадена фактура?
 topic: documents
 screens: [documents.view.invoice]
-refusals: [document.locked]
+refusals: [document.locked, document.invoice_deliveries_ask]
 module: null
 top: true
-related: [storno-ili-ko, nacrt-ili-izdadena, podnesen-ddv-period, najdi-dokument]
+related: [storno-ili-ko, nacrt-ili-izdadena, podnesen-ddv-period, najdi-dokument, faktura-od-ispratnica]
 ---
 <!-- Copied by scripts/sync-help.mjs from the app repo. Do not edit here. -->
 
@@ -14,10 +14,16 @@ related: [storno-ili-ko, nacrt-ili-izdadena, podnesen-ddv-period, najdi-dokument
 1. Отворете ја фактурата: во **Документи** кликнете на неа.
 2. Кликнете **Поништи** (долу лево).
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/ponishti-kopche.webp" alt="Копчето Поништи" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:3.83%;top:82.76%;width:7.46%;height:4.22%"></span><span class="shot-tag is-above is-right" style="bottom:17.24%;left:7.56%">Кликнете тука</span></span><figcaption>Копчето Поништи</figcaption></figure>
+
+
 3. Прочитајте ја пораката и кликнете **Потврди**.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/ponishti-potvrdi.webp" alt="Потврда на поништувањето" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:58.36%;top:27.50%;width:7.11%;height:5.28%"></span><span class="shot-tag is-above is-left" style="bottom:72.50%;right:38.09%">Кликнете тука</span></span><figcaption>Потврда на поништувањето</figcaption></figure>
+
+
 ## Што се случува
 - Фактурата добива статус **Поништен**. Не се брише: останува запишана, за секогаш да се гледа што се случило.
 - Стоката се враќа на залиха.
@@ -26,7 +32,19 @@ related: [storno-ili-ko, nacrt-ili-izdadena, podnesen-ddv-period, najdi-dokument
 
 Поништената фактура не е во обичната листа. Ја наоѓате во **Документи**, со копчето **Поништени**.
 
-Ако бројот останал, на поништената фактура има копче **Измени и издади повторно**. Со него фактурата ја поправате и ја издавате пак, под истиот број.
+Ако бројот останал, на поништената фактура има копче **Измени и издади повторно** (освен кај фактура направена од испратница — види подолу). Со него фактурата ја поправате и ја издавате пак, под истиот број.
+
+## Фактура направена од испратница
+Ако фактурата е направена од испратница, по **Поништи** апликацијата прво прашува што се поништува. Прозорецот ги именува испратниците од кои е направена фактурата.
+
+- **Само фактурата** — се поништува само фактурата. Испратницата останува издадена и стоката останува кај купувачот. Од испратницата потоа може да направите нова фактура — види [Како да направам фактура од испратница?](../faktura-od-ispratnica/).
+- **Фактурата и Испратницата** — се поништуваат фактурата и сите испратници од кои е направена. Стоката се враќа на залиха.
+
+Изберете едно, па кликнете **Потврди**. Во двата случаи уплатата на купувачот по фактурата се води како аванс.
+
+Ако фактурата наплатила помалку парчиња од испратницата, а дел од тие парчиња веќе се продадени, **Само фактурата** не оди: испратницата не може пак да ги има сите парчиња. Тогаш изберете **Фактурата и Испратницата**.
+
+Поништена фактура направена од испратница нема **Измени и издади повторно**. Направете нова фактура од испратницата.
 
 ## Кога копчето Поништи го нема или не работи
 - Фактурата е испратена во УЈП. Тогаш таа се поправа со **Сторно**, книжно одобрение или повратница, зависно од тоа што одлучил купувачот — види [Сторно или книжно одобрение — кога кое?](../storno-ili-ko/).

@@ -14,7 +14,10 @@ related: [iznajmuvanje-nova-mashina, iznajmuvanje-naplata, iznajmuvanje-obnova-k
 1. Во **Изнајмување** кликнете **Договори**, па кликнете на договорот.
 2. Горе десно кликнете **+ Додади машина**.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/640"><img src="/help-img/rentals-dogovor-dodadi.webp" alt="Копчето Додади машина на договорот" width="1280" height="640" loading="lazy" decoding="async"><span class="shot-ring" style="left:85.39%;top:25.51%;width:11.96%;height:5.63%"></span><span class="shot-tag is-above is-left" style="bottom:74.49%;right:8.63%">Кликнете тука</span></span><figcaption>Копчето Додади машина на договорот</figcaption></figure>
+
+
 3. Се отвора **Ново изнајмување** со клиентот и договорот веќе избрани. Цените се пополнети од последната машина на договорот.
 4. Изберете **Производ** и **Сериски број** на новата машина.
 5. Во **Датум на приклучување** внесете од кога машината е кај клиентот. Од тој месец се наплаќа — и месецот на приклучување е со цела кирија, не само за деновите.
@@ -24,7 +27,10 @@ related: [iznajmuvanje-nova-mashina, iznajmuvanje-naplata, iznajmuvanje-obnova-k
 
 Истото се добива и од **Ново изнајмување**: кога ќе изберете клиент што веќе има договор, се појавува полето **Договор**. Изберете го договорот, или оставете **Нов договор** за посебен договор.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/rentals-novo-na-dogovor.webp" alt="Полето Договор на Ново изнајмување" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:50.23%;top:65.73%;width:22.50%;height:4.33%"></span><span class="shot-tag is-above is-left" style="bottom:34.27%;right:38.52%">Кликнете тука</span></span><figcaption>Полето Договор на Ново изнајмување</figcaption></figure>
+
+
 ## Цени на една машина
 Во договорот, во табелата **Машини**, кај машината кликнете **Измени услови**. Се менуваат само цените на таа машина — види [Како се пресметува колку плаќа клиентот за изнајмувањето?](../iznajmuvanje-naplata/).
 

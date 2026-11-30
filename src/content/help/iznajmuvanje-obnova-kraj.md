@@ -18,7 +18,10 @@ related: [iznajmuvanje-vrati-mashina, iznajmuvanje-povekje-mashini]
 3. Проверете го датумот под **Нов крај**.
 4. Кликнете **Обнови**.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/1000"><img src="/help-img/rentals-obnovi.webp" alt="Делот Обнови договор и копчето Обнови" width="1280" height="1000" loading="lazy" decoding="async"><span class="shot-ring" style="left:88.70%;top:60.00%;width:6.70%;height:3.80%"></span><span class="shot-tag is-above is-left" style="bottom:40.00%;right:7.96%">Кликнете тука</span></span><figcaption>Делот Обнови договор и копчето Обнови</figcaption></figure>
+
+
 Сите машини што сè уште се на договорот добиваат ист нов крај. Вратените машини го задржуваат својот.
 
 Договор со **Автоматско обновување** или без крај нема што рачно да се обнови.

@@ -14,7 +14,8 @@ A payment is not deleted. A wrong amount, date or bank statement number is fixed
 ## Fix
 1. Open the payment: in **Documents** → **Payments**, click the row.
 2. Click **Edit**.
-3. Change what you need: **Amount**, **Date**, **Payment method**, **Statement no.** or **Reference**.
+3. Change what you need: **Amount**, **Date**, **Payment method**, **Statement no.** or **Reference**. A field you empty is saved empty.
+   - A payment entered on a bank account, but actually paid in cash: in **Payment method**, choose **Cash payment**. **Account** becomes "—", and the statement number is cleared.
 4. If you lower the amount, check **What this paid**: no more than the amount can be allocated to the invoices. In that case, lower the amount on the invoice.
 5. Click **Save**.
 

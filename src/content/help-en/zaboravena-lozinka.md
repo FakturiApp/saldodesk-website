@@ -23,7 +23,7 @@ Then you:
 3. In **New password** and **Repeat password**, enter your own, at least 8 characters.
 4. Click **Change and continue**.
 
-After the reset, every place where you were signed in is signed out, and your PIN is deleted. If you switched with a PIN, set a new one in **My profile** and ask the administrator to turn the PIN back on — see [How do I change my password, PIN, theme or language?](../moj-profil/).
+After the reset, every place where you were signed in is signed out, and your PIN and your recovery code are deleted. The old code is no longer valid — make a new one in **My profile**, as below. If you switched with a PIN, set a new one in **My profile** and ask the administrator to turn the PIN back on — see [How do I change my password, PIN, theme or language?](../moj-profil/).
 
 ## With the recovery code
 The account the company was set up with got a recovery code during setup. Any other account can make its own code in **My profile** — see below. The code is shown only once, so it can be printed. With it you get in without anyone else.
@@ -50,5 +50,7 @@ A new code replaces the old one — the old one is no longer valid.
 
 ## If it does not work
 - "The recovery code or username is not correct." — check the username (or e-mail) and the code.
+- If the **Company (tax number)** field is open too: "The recovery code, the username or the company tax number is not correct." — check the company's tax number too.
 - "Too many attempts. Wait a few minutes and try again." — after a few wrong attempts, sign-in waits a few minutes.
 - The main account does not have the recovery code: its password can be reset only by another account with the "Owner" role, as above. An administrator who does not have every permission cannot reset it, so keep the code — or make a new one in **My profile** while you still know the password.
+- Nobody in the company can help you (for example, yours is the only account) and you do not have the code: call SaldoDesk. Once we have checked that it is you, we give you a new recovery code, and you log in with it as above, in “With the recovery code”.

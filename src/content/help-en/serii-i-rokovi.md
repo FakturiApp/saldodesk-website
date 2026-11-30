@@ -21,6 +21,7 @@ In the window:
 3. Click **Save**.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/en/products-serii-vkluchi.webp" alt="The Enable batches / expiry window" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:31.25%;top:26.39%;width:36.72%;height:18.61%"></span><span class="shot-tag is-above is-right" style="bottom:73.61%;left:49.61%">Click here</span></span><figcaption>The Enable batches / expiry window</figcaption></figure>
+
 If the product has no stock, the window says "No stock — tracking is turned on right away." Just click **Save**.
 
 A service has no batches.

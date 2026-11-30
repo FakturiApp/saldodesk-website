@@ -27,6 +27,7 @@ Only an account with the **Manage accounts** right opens accounts, for example t
 6. If the person needs a little more or less than the role, click **Show every permission** and tick or untick the rights.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/600"><img src="/help-img/en/settings-nova-smetka-prava.webp" alt="The rights of the new account" width="1280" height="600" loading="lazy" decoding="async"><span class="shot-ring" style="left:66.82%;top:48.26%;width:9.84%;height:3.33%"></span><span class="shot-tag is-above is-left" style="bottom:51.74%;right:28.26%">Click here</span></span><figcaption>The rights of the new account</figcaption></figure>
+
 7. If you like, open **More details** (under the fields). There you find the email, the language, the default warehouse, the color and picture, and the PIN for quick switching. All of it can be filled in later too.
 8. In **More details**, under **First sign-in**, **Must change the password** is turned on. Leave it on: that way the person sets their own password at the first sign-in. Turn it off only if the person will work with the password you get now.
 9. Click **Add account**.

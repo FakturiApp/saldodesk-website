@@ -13,7 +13,10 @@ related: [ceni-na-proizvod, promeni-ceni, zaliha-na-proizvod]
 1. Во **Производи** кликнете на производот.
 2. Кликнете го табот **Промени**.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/products-promeni.webp" alt="Табот Промени на производот" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:48.64%;top:32.68%;width:7.00%;height:4.72%"></span><span class="shot-tag is-above is-left" style="bottom:67.32%;right:47.87%">Кликнете тука</span></span><figcaption>Табот Промени на производот</figcaption></figure>
+
+
 3. Најгоре е најновата промена. За секоја пишува што е направено (на пример **Изменет** или **Промени цени**), кој и кога. Под тоа е секое поле што се сменило: старата вредност → новата.
 4. Ако промените се многу, најдолу кликнете **Прикажи уште** за постарите.
 

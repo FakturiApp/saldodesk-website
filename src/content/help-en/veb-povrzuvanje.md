@@ -23,6 +23,7 @@ With the "Website" module, the app sends your WooCommerce store the name, code, 
 6. Here the app also checks whether the store accepts brands (WooCommerce 9.6 or newer), and then sends brands by itself. You only need **Test connection** if you want to check again.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/520"><img src="/help-img/webpage-povrzi.webp" alt="Website: the address, the keys and Test connection" width="1280" height="520" loading="lazy" decoding="async"><span class="shot-ring" style="left:10.45%;top:86.11%;width:10.11%;height:7.31%"></span><span class="shot-tag is-above is-right" style="bottom:13.89%;left:15.51%">Click here</span></span><figcaption>Website: the address, the keys and Test connection</figcaption></figure>
+
 If it says "Wrong keys" or "The store is unreachable", check the keys and the address. If it says "The store's currency is not MKD", change the currency in WooCommerce.
 
 Saved keys are not shown again — the fields say "The keys are saved".
@@ -49,6 +50,10 @@ Save sends nothing to the web. It saves the connection and checks it, and that i
 If something changes after the comparison — you enter a new product with **Show on web**, change a code, or the store changes — **Apply** does nothing and asks for a new comparison. Click **Compare with the store** again.
 
 From **Apply** on, every change goes to the web by itself, in less than a minute. This applies to every product with **Show on web**, and to one entered later: with its next change it is created on the web as a draft, or, if the store already has one product with the same code, it is linked to it. If two products on the web carry that code, the app does not guess: the product is not sent and sits in the **Errors** list with "Two products on the web carry this product's code". Fix the code on the web; the app tries again by itself.
+
+It is the same with categories and brands: if the store already has a category with the same name under the same parent category (or a brand with the same name), the app links it to that one — capital and small letters do not matter — and does not make a new one. If two categories (or two brands) in the app have the same name, only the first one is linked on the web; the other one sits in the **Errors** list until you change one of the two names.
+
+If the product on the web with this product's code is already linked to another product from the app (for example, you moved the code from a hidden product to a new one), the app does not take it over: the product sits in the **Errors** list. The nightly check puts the other product back in the store's trash, and after that this one is created as a draft.
 
 > **Note**
 > The buttons (**Save**, **Test connection**, **Compare with the store**, **Apply**, **Check everything**, **Fix everything**, **Retry**) and the choice in **What to do** are seen only by an account with the "Manage website" permission. An account with only "View sync" sees the lists and the choices, but changes nothing.

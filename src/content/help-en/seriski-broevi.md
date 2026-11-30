@@ -33,6 +33,7 @@ Under the line it says **Serial numbers** 0/1. In the field "search in stock…"
 2. Type or scan the number.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/en/products-seriski-baraj.webp" alt="Searching by serial number" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:26.02%;top:28.47%;width:6.13%;height:2.78%"></span><span class="shot-tag is-above is-right" style="bottom:71.53%;left:29.08%">Click here</span></span><figcaption>Searching by serial number</figcaption></figure>
+
 3. You see whether it is in stock and in which warehouse, which product it is, and which document it was received with. Click the number for more: where it went, with which document and to whom.
 
 All the serial numbers of a product are on its **Stock** tab, in the **Serial numbers** table.

@@ -14,7 +14,10 @@ related: [iznajmuvanje-vrati-mashina, iznajmuvanje-nova-mashina]
 2. Во **На датум** изберете за кој ден. Сам е денешниот.
 3. Горе, во **Вкупно за флотата**, се збировите за сите машини. **Преземи Excel** ја зема табелата во Excel.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/rentals-vrednost.webp" alt="Вредност и полето На датум" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:1.88%;top:29.90%;width:15.00%;height:5.28%"></span><span class="shot-tag is-above is-right" style="bottom:70.10%;left:9.38%">Кликнете тука</span></span><figcaption>Вредност и полето На датум</figcaption></figure>
+
+
 ## Од каде се бројките
 - **Набавна вредност** е набавната цена на машината од залиха, кога е изнајмена. Не се внесува рачно. Додека приемницата е без цена или машината уште не е примена, пишува „непозната“ — се пополнува сама кога ќе стигне цената, а дотогаш машината нема ни амортизација.
 - Стандардно машината се отпишува 25% годишно, праволиниски — за 4 години.

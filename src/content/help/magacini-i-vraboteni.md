@@ -15,7 +15,10 @@ related: [izveshtaj-po-period, izveshtaj-kupuvachi]
 3. Кликнете **Магацин** за прометот по магацин, или **Вработен** за прометот по вработен.
 4. Изберете редослед: **По промет**, **По документи**, **По добивка** или **Најниска маржа**.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/reports-magacini-vraboteni.webp" alt="Промет по вработен" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:9.12%;top:57.60%;width:7.03%;height:3.78%"></span><span class="shot-tag is-above is-right" style="bottom:42.40%;left:12.64%">Кликнете тука</span></span><figcaption>Промет по вработен</figcaption></figure>
+
+
 5. Кај **Магацин**, клик на ред го отвора **По период** само за тој магацин.
 6. **Извези во Excel** ја зема истата листа.
 

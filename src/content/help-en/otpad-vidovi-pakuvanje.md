@@ -27,6 +27,7 @@ A package type tells how much the packaging of one piece weighs, by material. Pr
 8. Click **Save**.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/1000"><img src="/help-img/waste-vid-nov.webp" alt="New package type with one component" width="1280" height="1000" loading="lazy" decoding="async"><span class="shot-ring" style="left:21.25%;top:63.74%;width:10.05%;height:3.80%"></span><span class="shot-tag is-above is-right" style="bottom:36.26%;left:26.28%">Click here</span></span><figcaption>New package type with one component</figcaption></figure>
+
 A type with no component at all is 0 kg on purpose — for example a part that travels in the machine's box.
 
 Then you give the type to the products — see [How do I give a package type to a product or a whole category?](../otpad-vid-na-proizvod/).

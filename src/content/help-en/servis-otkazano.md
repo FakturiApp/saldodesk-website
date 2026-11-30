@@ -2,6 +2,7 @@
 title: The client cancelled or the device cannot be repaired — what do I do?
 topic: service
 screens: [service.ticket.view, service.window.bad_ending, service.board.workshop]
+refusals: [service.draft_fiscal_sent, service.drop_draft_holds_fee]
 module: service
 top: false
 related: [servis-nalog, servis-naplata, servis-tabla]
@@ -25,15 +26,27 @@ This cannot be undone. A closed ticket can no longer be changed.
 ## If the fee has not been paid
 After you confirm, the app asks "The diagnostics … has not been paid. Bill it with an invoice?".
 - **Yes, bill it**: an invoice is issued with only the fee. If the ticket has a draft invoice, that very draft is issued, and the other lines are taken off it. The parts do not leave stock.
-- **No**: the fee is not charged. If the ticket has a draft invoice, the app then asks "Delete the draft invoice?".
+- **No**: the fee is not charged. If the ticket has a draft invoice, the app then asks whether to delete the draft (see below).
 
-The question does not appear if the fee is already on another document of the ticket (an issued invoice or a draft fiscal receipt). Only an account with the **Generate documents** permission sees it.
+After **Yes, bill it**, the app still asks about the draft fiscal receipt, if there is one: the fee is on the new invoice, and that draft can no longer be printed.
+
+The question does not appear if the fee is already on an issued invoice, or on a fiscal receipt that is printed or may be printed (printing is in progress or the device needs checking). A draft fiscal receipt does not count: it can be deleted when the ticket ends, so the question appears. A fiscal receipt whose printing failed does not count either: it printed nothing, and after the ticket ends it can no longer be printed, so the question appears. Only an account with the **Generate documents** permission sees it.
+
+## A draft invoice or a draft fiscal receipt
+**Cancelled** and **Unrepairable** charge nothing, so the ticket's draft can no longer be issued. If the ticket has a draft invoice or a draft fiscal receipt, the app asks "Delete the draft invoice?" or "Delete the draft fiscal receipt?" (if it has both, "Delete the draft invoice and the draft fiscal receipt?").
+- **Yes, delete**: the draft is deleted together with ending the ticket. The ticket's history says which draft was deleted.
+- **No**: the draft stays in **Documents**.
+
+Only an account with the **Generate documents** or **Delete & cancel** permission sees the question. An account that can delete, but does not bill, is not asked while the fee is unpaid: the draft may carry the fee, and that account was not asked about the fee. A draft fiscal receipt that was already sent to the fiscal device is not deleted — the app says so; end the ticket again and answer **No**.
 
 ## The device is still with you
 After **Unrepairable** or **Cancelled**, the device stays with you. The ticket says "The machine is still with us — waiting for the client to pick it up."
 1. When the client comes for the device, click **Handed back to the customer**.
 2. Write who is taking the machine and click **Confirm**.
-Until it is handed back, the machine is counted in the **In workshop** tile and sits in the **Awaiting pickup (unrepaired)** column on the **Workshop** board — see [Where do I see all the service tickets?](../servis-tabla/).
+
+<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/560"><img src="/help-img/en/service-predadeno.webp" alt="The Handed back to the customer button" width="1280" height="560" loading="lazy" decoding="async"><span class="shot-ring" style="left:52.33%;top:62.37%;width:17.20%;height:6.43%"></span><span class="shot-tag is-above is-left" style="bottom:37.63%;right:39.07%">Click here</span></span><figcaption>The Handed back to the customer button</figcaption></figure>
+
+Until it is handed back, the machine is counted in the **In the shop** tile and sits in the **Awaiting pickup (unrepaired)** column on the **Workshop** board — see [Where do I see all the service tickets?](../servis-tabla/).
 
 ## If the ticket has an issued invoice
 With **Cancelled** and **Unrepairable**, the window "The invoice still bills for the work" opens. Choose:

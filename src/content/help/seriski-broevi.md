@@ -24,7 +24,10 @@ related: [nov-proizvod, zaliha-na-proizvod, rezervacija, serii-i-rokovi]
 ## При прием (приемница)
 Кога ќе изберете таков производ, под ставката пишува **Сериски броеви** и колку се внесени, на пример 0/2. Во полето до тоа напишете или скенирајте го бројот и притиснете Enter. Повторете за секој уред.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/products-seriski-priem.webp" alt="Сериските броеви на ставка од приемница" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:26.83%;top:83.65%;width:11.25%;height:3.06%"></span><span class="shot-tag is-above is-right" style="bottom:16.35%;left:32.46%">Кликнете тука</span></span><figcaption>Сериските броеви на ставка од приемница</figcaption></figure>
+
+
 Ако на ставката пишува „(останатите — при продажба)“, вашата фирма прима уреди и без број. Тогаш бројот на уредот се впишува кога ќе се продава. Тоа се поставува во **Подесувања** → **Фирма**, кај **Сериски броеви при прием**.
 
 ## При продажба (фактура)
@@ -34,7 +37,10 @@ related: [nov-proizvod, zaliha-na-proizvod, rezervacija, serii-i-rokovi]
 1. Во **Производи** кликнете **Сериски број**.
 2. Напишете или скенирајте го бројот.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/products-seriski-baraj.webp" alt="Пребарување по сериски број" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:26.02%;top:28.47%;width:6.13%;height:2.78%"></span><span class="shot-tag is-above is-right" style="bottom:71.53%;left:29.08%">Кликнете тука</span></span><figcaption>Пребарување по сериски број</figcaption></figure>
+
+
 3. Се гледа дали е на залиха и во кој магацин, кој производ е и со кој документ е примен. Кликнете на бројот за повеќе: каде отишол, со кој документ и кај кого.
 
 Сите сериски броеви на еден производ се на неговиот таб **Залиха**, во табелата **Сериски броеви**.

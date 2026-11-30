@@ -14,7 +14,10 @@ related: [iznajmuvanje-otchituvanja, iznajmuvanje-presmetka-odnovo]
 2. Кликнете **Читања**.
 3. Кај погрешното читање кликнете на моливчето ✏ (**Поправи читање**).
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/1300"><img src="/help-img/rentals-popravi-chitanje.webp" alt="Моливчето Поправи читање кај читањата на машината" width="1280" height="1300" loading="lazy" decoding="async"><span class="shot-ring" style="left:91.97%;top:59.75%;width:2.34%;height:2.15%"></span><span class="shot-tag is-above is-left" style="bottom:40.25%;right:6.86%">Кликнете тука</span></span><figcaption>Моливчето Поправи читање кај читањата на машината</figcaption></figure>
+
+
 4. Поправете ги броилата, **Сервисни копии**, тонерот или забелешката.
 5. Кликнете **Зачувај**.
 

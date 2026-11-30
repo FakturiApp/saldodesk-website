@@ -15,6 +15,7 @@ The answer is in **Stock snapshots**. A snapshot is the stock recorded on a give
 3. At the top, choose the date. Next to the date it says how many rows the snapshot has.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/en/products-preseci.webp" alt="A stock snapshot at the end of the month" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:86.97%;top:29.62%;width:10.37%;height:5.00%"></span><span class="shot-tag is-above is-left" style="bottom:70.38%;right:7.84%">Click here</span></span><figcaption>A stock snapshot at the end of the month</figcaption></figure>
+
 4. The table has every product that had stock: **Warehouse**, **Quantity**, **Unit cost** and **Value**. At the top right is the **Total value** of all the stock that day. **Unit cost**, **Value** and **Total value** are visible only to an account with the **Costs & margins** permission.
 5. For the table in Excel, click **Excel**.
 

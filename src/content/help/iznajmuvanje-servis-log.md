@@ -16,7 +16,10 @@ related: [iznajmuvanje-otchituvanja, iznajmuvanje-obnova-kraj]
 3. Внесете **Датум** и **Белешка**.
 4. Кликнете **Додади**.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/800"><img src="/help-img/rentals-servis-log.webp" alt="Сервис-логот на машината и копчето Додади" width="1280" height="800" loading="lazy" decoding="async"><span class="shot-ring" style="left:89.58%;top:64.09%;width:6.44%;height:4.50%"></span><span class="shot-tag is-above is-left" style="bottom:35.91%;right:7.20%">Кликнете тука</span></span><figcaption>Сервис-логот на машината и копчето Додади</figcaption></figure>
+
+
 Записот се поправа со моливчето ✏ (**Уреди запис**), а се брише со ✕.
 
 ## На договорот

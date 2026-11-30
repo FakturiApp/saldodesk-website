@@ -50,9 +50,10 @@ If it says "Wrong current password.", the password is not right. For how to get 
 ## Theme and language
 In **Appearance and language**:
 - **Theme**: **Light**, **Dark** or **Follow Windows** (however the computer is set).
-- **Language**: Macedonian, English or Shqip.
+- **Language**: **Same as the company**, Macedonian, English or Shqip. With **Same as the company** you have no language of your own: the app is in the company's language (the one on the printed documents), also when the company changes it.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/600"><img src="/help-img/en/general-profil-izgled.webp" alt="Appearance and language, and Money format" width="1280" height="600" loading="lazy" decoding="async"><span class="shot-ring" style="left:14.07%;top:47.38%;width:10.65%;height:5.33%"></span><span class="shot-tag is-above is-right" style="bottom:52.62%;left:19.39%">Click here</span></span><figcaption>Appearance and language, and Money format</figcaption></figure>
+
 You can also change the theme quickly with the moon or sun button at the top, next to your name.
 
 The same card also has **Buttons and tabs** and **Text size in tables**. Below it are **Opening tab** and, at the bottom of the page, **Document colours** — see [How do I change the buttons, tables and colors on the screen?](../izgled-programa/).

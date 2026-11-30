@@ -17,6 +17,7 @@ Both are in **Reports** → **Products**: **Sold** shows what went out to custom
 4. Pick the order: **By turnover**, **By quantity**, **By profit** or **Lowest margin**.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/en/reports-proizvodi.webp" alt="Products in Reports" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:20.83%;top:57.60%;width:6.72%;height:3.78%"></span><span class="shot-tag is-above is-right" style="bottom:42.40%;left:24.19%">Click here</span></span><figcaption>Products in Reports</figcaption></figure>
+
 5. Click a product's name to open its card. A click on a category or brand shows the products in it.
 6. **Export to Excel** takes the same list, with the same filters.
 
@@ -32,6 +33,7 @@ What the rows mean:
 3. The partner field is now **Supplier** — pick one if you want only their goods.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/en/reports-primeno.webp" alt="Received in Reports" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:6.82%;top:55.82%;width:6.59%;height:3.78%"></span><span class="shot-tag is-above is-right" style="bottom:44.18%;left:10.11%">Click here</span></span><figcaption>Received in Reports</figcaption></figure>
+
 What counts:
 - Goods receipt, receipt invoice and import invoice, issued only.
 - Goods returned to a supplier (a received credit note with goods) are subtracted.

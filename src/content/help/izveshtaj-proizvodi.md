@@ -16,7 +16,10 @@ related: [izveshtaj-po-period, bavni-proizvodi, sporedba-na-periodi]
 3. Изберете како да се групира: **Производ**, **Категорија** или **Бренд**.
 4. Изберете редослед: **По промет**, **По количина**, **По добивка** или **Најниска маржа**.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/reports-proizvodi.webp" alt="Производи во Извештаи" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:26.13%;top:57.60%;width:7.71%;height:3.78%"></span><span class="shot-tag is-above is-right" style="bottom:42.40%;left:29.99%">Кликнете тука</span></span><figcaption>Производи во Извештаи</figcaption></figure>
+
+
 5. Кликнете на име на производ за да се отвори неговата картичка. Клик на категорија или бренд ги покажува производите од неа.
 6. **Извези во Excel** ја зема истата листа, со истите филтри.
 
@@ -31,7 +34,10 @@ related: [izveshtaj-po-period, bavni-proizvodi, sporedba-na-periodi]
 2. Изберете период и групирање, исто како погоре. Редослед: **По вредност** или **По количина**.
 3. Полето за партнер сега е **Добавувач** — изберете еден ако сакате само неговата стока.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/reports-primeno.webp" alt="Примено во Извештаи" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:10.35%;top:55.82%;width:7.00%;height:3.78%"></span><span class="shot-tag is-above is-right" style="bottom:44.18%;left:13.85%">Кликнете тука</span></span><figcaption>Примено во Извештаи</figcaption></figure>
+
+
 Што се брои:
 - Приемница, фактура — приемница и девизна фактура, само издадени.
 - Стоката вратена на добавувач (книжен примен со стока) се одзема.

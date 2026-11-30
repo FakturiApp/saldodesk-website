@@ -14,7 +14,7 @@ The **Low stock** screen and minimum stock are there only when the company has b
 
 ## How do I request
 From the **Low stock** screen:
-1. In **Products**, click **Low stock**.
+1. In **Products**, click **Low stock**. The same screen also opens when you click **Below minimum** on **Home**. The figure there counts the free stock — the stock without what is reserved — the same as this screen.
 2. Next to the product, click **Fetch from warehouse**. (The button is there only if another warehouse has free stock.)
 3. Under **From warehouse**, pick which warehouse — each one shows how much it has.
 4. Check the **Quantity**. If you want, write a **Note**.

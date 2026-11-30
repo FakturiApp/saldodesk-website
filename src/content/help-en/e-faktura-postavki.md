@@ -23,6 +23,7 @@ In **Settings** → **Company**, the tax number, the EPDD ID and the full addres
 6. Click **Save**.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/en/settings-e-faktura.webp" alt="E-invoicing start date" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:3.83%;top:53.92%;width:15.00%;height:5.28%"></span><span class="shot-tag is-above is-right" style="bottom:46.08%;left:11.33%">Click here</span></span><figcaption>E-invoicing start date</figcaption></figure>
+
 Without a start date, nothing goes to UJP. Nothing goes before that date either, and a document dated before the start is never an e-Invoice.
 
 > **Important**

@@ -18,7 +18,10 @@ related: [servis-priem, servis-naplata, servis-postavki]
 3. Се отвора хартијата. Кликнете **Печати**.
 4. Во прозорецот за печатење изберете печатач, или зачувајте ја како PDF.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/service-priemnica.webp" alt="Приемницата и копчето Печати" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:74.39%;top:16.59%;width:6.22%;height:4.00%"></span><span class="shot-tag is-below is-left" style="top:20.59%;right:22.50%">Кликнете тука</span></span><figcaption>Приемницата и копчето Печати</figcaption></figure>
+
+
 Се печати она што е зачувано на налогот. Ако сте менувале нешто, прво кликнете **Зачувај** во тој дел од налогот.
 
 ## Изгледот на хартиите

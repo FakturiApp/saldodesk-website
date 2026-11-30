@@ -20,7 +20,10 @@ related: [seriski-broevi, nov-proizvod, zaliha-na-proizvod]
 2. Збирот на количините мора да е точно колку што има во тој магацин. Инаку апликацијата не зачувува.
 3. Кликнете **Зачувај**.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/products-serii-vkluchi.webp" alt="Прозорецот Вклучи серии / рокови" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:31.25%;top:28.61%;width:36.72%;height:18.61%"></span><span class="shot-tag is-above is-right" style="bottom:71.39%;left:49.61%">Кликнете тука</span></span><figcaption>Прозорецот Вклучи серии / рокови</figcaption></figure>
+
+
 Ако производот нема залиха, во прозорецот пишува „Нема залиха — следењето се вклучува веднаш.“ Само кликнете **Зачувај**.
 
 Услуга нема серии.
@@ -44,6 +47,9 @@ related: [seriski-broevi, nov-proizvod, zaliha-na-proizvod]
 
 ## При продажба (фактура, испратница…)
 Под ставката пишува **Серија**, со листа. Апликацијата сама ја избира серијата што ја има на залиха и прва истекува. До секоја серија во листата пишува рокот и колку има. Ако стоката ја земате од друга серија, изберете ја неа.
+
+
+
 Истото е и на другите документи со кои стоката излегува, на пример на преносот.
 
 ## Каде да ги видам

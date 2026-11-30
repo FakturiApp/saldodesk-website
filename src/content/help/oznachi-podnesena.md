@@ -16,10 +16,16 @@ related: [ddv-04, podnesen-ddv-period, izlezna-kniga]
 3. Ако сте менувале бели полиња, прво кликнете **Зачувај**.
 4. Кликнете **Означи поднесена**.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/vat-oznachi-podnesena.webp" alt="Копчето Означи поднесена" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:85.09%;top:49.61%;width:12.26%;height:5.28%"></span><span class="shot-tag is-above is-left" style="bottom:50.39%;right:8.79%">Кликнете тука</span></span><figcaption>Копчето Означи поднесена</figcaption></figure>
+
+
 5. Прочитајте ја пораката и кликнете **Означи поднесена** во прозорецот.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/vat-oznachi-prashanje.webp" alt="Прозорецот Означи поднесена" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:53.21%;top:30.28%;width:12.26%;height:5.28%"></span><span class="shot-tag is-above is-left" style="bottom:69.72%;right:40.66%">Кликнете тука</span></span><figcaption>Прозорецот Означи поднесена</figcaption></figure>
+
+
 Под периодот сега пишува дека е поднесен и заклучен. Образецот останува како што е поднесен, и така се печати. Неговите полиња повеќе не се менуваат.
 
 > **Важно**

@@ -15,7 +15,7 @@ The message "VAT is filed up to …" means someone marked VAT-04 as filed. Every
 Issued documents that are in the VAT books, dated up to that day:
 - invoice, export invoice, fiscal receipt and advance invoice;
 - storno, credit note and debit note;
-- invoice — goods receipt, received credit note, cost invoice and import invoice.
+- invoice — goods receipt, received credit note, cost invoice, import cost invoice and import invoice.
 
 They can't be changed, cancelled or deleted. Their date can't be moved outside the locked period. No document can be issued with a date in that period, or be given a date in it.
 

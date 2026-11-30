@@ -17,6 +17,7 @@ Categories split partners into groups, for example "Wholesale" and "Retail". You
 4. Close the window with ×.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/560"><img src="/help-img/en/partners-kategorii.webp" alt="The Partner categories window" width="1280" height="560" loading="lazy" decoding="async"><span class="shot-ring" style="left:32.19%;top:46.23%;width:8.32%;height:3.57%"></span><span class="shot-tag is-above is-right" style="bottom:53.77%;left:36.35%">Click here</span></span><figcaption>The Partner categories window</figcaption></figure>
+
 In the same window:
 - Click the category's name to rename it.
 - ▲ and ▼ change the order.

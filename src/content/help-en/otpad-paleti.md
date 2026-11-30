@@ -18,6 +18,7 @@ The pallet (wood or cardboard) and the foil around it are packaging too. The app
 4. Click **Save**.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/600"><img src="/help-img/en/waste-vid-paleta.webp" alt="Pallet kind: material, weight and foil" width="1280" height="600" loading="lazy" decoding="async"><span class="shot-ring" style="left:31.25%;top:48.50%;width:17.89%;height:6.33%"></span><span class="shot-tag is-above is-right" style="bottom:51.50%;left:40.20%">Click here</span></span><figcaption>Pallet kind: material, weight and foil</figcaption></figure>
+
 The new weight (and foil) applies right away to all automatic pallets — on past months too. A pallet entered by hand on a shipment (**Pallets**) keeps its own values. A month that is already reported keeps the figures it was reported with — its report shows them next to **Now**.
 
 A pallet kind that is in use can't be deleted — archive it with **Archive**. The **In use** column tells you how many package types, suppliers and shipments use it.
@@ -33,6 +34,7 @@ A pallet kind that is in use can't be deleted — archive it with **Archive**. T
 3. Click **Save**.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/560"><img src="/help-img/en/waste-dobavuvach.webp" alt="How the shipments from one supplier arrive" width="1280" height="560" loading="lazy" decoding="async"><span class="shot-ring" style="left:33.75%;top:26.07%;width:21.48%;height:7.50%"></span><span class="shot-tag is-above is-right" style="bottom:73.93%;left:44.49%">Click here</span></span><figcaption>How the shipments from one supplier arrive</figcaption></figure>
+
 Here you choose only the pallet kind, not how many pallets. How many pallets is worked out by each import invoice from its own lines.
 
 ## 3. How many fit on one pallet

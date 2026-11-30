@@ -24,6 +24,7 @@ In **Service**, click **On-site**. The visits are split into two columns: **Sche
 When **Today only** is ticked, you see the visits scheduled for today and the visits without a time slot. Untick it to see all of them. The **Visits today** tile counts the same visits.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/620"><img src="/help-img/en/service-teren.webp" alt="The On-site board and the Today only box" width="1280" height="620" loading="lazy" decoding="async"><span class="shot-ring" style="left:1.88%;top:53.42%;width:7.07%;height:3.23%"></span><span class="shot-tag is-above is-right" style="bottom:46.58%;left:5.41%">Click here</span></span><figcaption>The On-site board and the Today only box</figcaption></figure>
+
 ## On the day of the visit
 1. Open the ticket. When the technician sets off, click **On-site**.
 2. Enter the **Diagnosis**, the **Work done** and the parts in **Lines — parts & labor**.

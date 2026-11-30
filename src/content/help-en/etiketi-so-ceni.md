@@ -20,6 +20,7 @@ A label usually has the name, the price with VAT, the code and a barcode that ca
 7. Click **Print**.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/en/products-etiketi.webp" alt="The labels page" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:74.75%;top:44.21%;width:4.86%;height:5.00%"></span><span class="shot-tag is-above is-left" style="bottom:55.79%;right:22.82%">Click here</span></span><figcaption>The labels page</figcaption></figure>
+
 8. The browser's print window opens. Pick the printer and print.
 
 ## For one product

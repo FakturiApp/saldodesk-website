@@ -14,6 +14,7 @@ Products are in **Products**. Every product must have a **Name** and a **Code**.
 2. Click **+ New product**.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/en/products-nov-kopche.webp" alt="The New product button" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:56.46%;top:20.60%;width:10.02%;height:5.00%"></span><span class="shot-tag is-above is-left" style="bottom:79.40%;right:38.52%">Click here</span></span><figcaption>The New product button</figcaption></figure>
+
 3. In **Name**, type the product's name.
 4. Click in **Code**. If you press the → arrow key on the keyboard, the app fills in the next free code. You can also type your own.
 5. If the product has a barcode, type it or scan it into **Barcode**. If it has none and you want one, click **Generate**.
@@ -25,6 +26,7 @@ Products are in **Products**. Every product must have a **Name** and a **Code**.
 11. Click **Save**.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/en/products-nov-zachuvaj.webp" alt="A filled-in new product and the Save button" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:92.55%;top:33.24%;width:4.79%;height:5.00%"></span><span class="shot-tag is-above is-left" style="bottom:66.76%;right:5.05%">Click here</span></span><figcaption>A filled-in new product and the Save button</figcaption></figure>
+
 The new product's card opens. It can now be used on documents.
 
 You do not enter the cost here. It is calculated by itself from the goods receipts — see [Selling, dealer and cost price — which is which?](../ceni-na-proizvod/).

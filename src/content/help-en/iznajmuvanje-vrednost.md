@@ -15,6 +15,7 @@ Machines lose value while they are rented out (depreciation). **Value** shows fo
 3. At the top, in **Fleet total**, are the totals for all machines. **Download Excel** takes the table to Excel.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/en/rentals-vrednost.webp" alt="Value and the As of field" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:1.88%;top:29.90%;width:15.00%;height:5.28%"></span><span class="shot-tag is-above is-right" style="bottom:70.10%;left:9.38%">Click here</span></span><figcaption>Value and the As of field</figcaption></figure>
+
 ## Where the numbers come from
 - The **Purchase value** is the machine's cost from stock when it was rented out. You do not enter it by hand. While the goods receipt has no price or the machine has not been received yet, it says "unknown" — it fills in by itself when the price arrives, and until then the machine has no depreciation either.
 - By default a machine is written down 25% a year, straight-line — over 4 years.

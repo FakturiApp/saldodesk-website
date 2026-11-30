@@ -18,6 +18,7 @@ An export invoice is a sale to a foreign customer, in a foreign currency (e.g. E
 6. Click **Save draft**.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/sell-izvozna-nova.webp" alt="A new export invoice and the Save draft button" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:85.77%;top:86.99%;width:9.63%;height:4.00%"></span><span class="shot-tag is-above is-left" style="bottom:13.01%;right:9.42%">Click here</span></span><figcaption>A new export invoice and the Save draft button</figcaption></figure>
+
 7. The draft opens. Click **Issue**.
 8. In **Rate (provisional)**, enter how many denars one unit of the currency is worth (e.g. 61,5 for 1 EUR). Click **Issue**.
 The invoice gets a number, and the goods leave stock. The customer's debt is kept in the invoice's currency, and payments are entered in that currency, with a rate.

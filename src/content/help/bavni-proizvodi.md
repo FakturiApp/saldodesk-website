@@ -14,7 +14,10 @@ related: [izveshtaj-proizvodi, izveshtaj-po-period]
 2. Изберете колку дена без продажба: 30, 60, 90, 180 или 365. Ако не изберете, се 90 дена.
 3. Ако сакате само дел, изберете **Категорија**, **Бренд** или **Магацин**.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/reports-bavni.webp" alt="Бавни производи" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:1.88%;top:33.12%;width:6.14%;height:3.78%"></span><span class="shot-tag is-above is-right" style="bottom:66.88%;left:4.94%">Кликнете тука</span></span><figcaption>Бавни производи</figcaption></figure>
+
+
 4. Горе пишува колку производи се бавни (**Бавни производи**), колку парчиња стојат (**Количина на залиха**) и колку вредат (**Вредност што стои**), со делот од целата залиха.
 5. Изберете редослед: **По вредност**, **Најдолго стојат** или **По количина**.
 6. Кликнете на производ за да се отвори неговата картичка.

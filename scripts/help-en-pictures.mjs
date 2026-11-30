@@ -1,7 +1,8 @@
 // Points the English wiki (src/content/help-en/) at the English pictures (public/help-img/en/,
 // `npm run shoot -- --lang en`), with the ring and the „Click here" tag placed from the English
 // click targets (src/data/shot-targets.en.json). A picture not yet taken in English keeps the
-// Macedonian one. Run after the English shoot:  node scripts/help-en-pictures.mjs
+// Macedonian one. Run after the English shoot, and after a new or updated translation:
+//   node scripts/help-en-pictures.mjs
 import { readdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs'
 import path from 'node:path'
 
@@ -27,11 +28,11 @@ function figure(t, alt, caption) {
     + (caption ? `<figcaption>${caption}</figcaption>` : '') + '</figure>'
 }
 
-let swapped = 0, kept = 0
+let swapped = 0, kept = 0, spaced = 0
 for (const f of readdirSync(dir).filter((x) => x.endsWith('.md'))) {
   const file = path.join(dir, f)
   const text = readFileSync(file, 'utf8')
-  const out = text.replace(/<figure class="shot">.*?<\/figure>/g, (fig) => {
+  let out = text.replace(/<figure class="shot">.*?<\/figure>/g, (fig) => {
     const img = fig.match(/<img src="\/help-img\/(?:en\/)?([^"]+)"/)?.[1]
     const t = img && byImg.get(img)
     if (!t || !existsSync(path.join(root, 'public', 'help-img', 'en', t.img))) { kept++; return fig }
@@ -40,6 +41,9 @@ for (const f of readdirSync(dir).filter((x) => x.endsWith('.md'))) {
     swapped++
     return figure(t, alt, caption)
   })
+  // Markdown runs an HTML block on until the next blank line: a step right under a figure was
+  // swallowed into it and shown as raw text, `**` and all. So a figure always ends its block.
+  out = out.replace(/(<figure class="shot">.*?<\/figure>)[ \t]*\r?\n(?=[ \t]*\S)/g, (_, fig) => { spaced++; return `${fig}\n\n` })
   if (out !== text) writeFileSync(file, out)
 }
-console.log(`help-en-pictures — ${swapped} pictures now English, ${kept} still Macedonian`)
+console.log(`help-en-pictures — ${swapped} pictures now English, ${kept} still Macedonian, ${spaced} blank lines put after a figure`)

@@ -19,7 +19,10 @@ related: [zaliha-na-proizvod, seriski-broevi]
 6. Ако сакате, напишете **Забелешка**.
 7. Кликнете **Резервирај**.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/800"><img src="/help-img/products-rezerviraj.webp" alt="Прозорецот Резервирај залиха" width="1280" height="800" loading="lazy" decoding="async"><span class="shot-ring" style="left:59.78%;top:52.86%;width:8.19%;height:4.50%"></span><span class="shot-tag is-above is-left" style="bottom:47.14%;right:36.13%">Кликнете тука</span></span><figcaption>Прозорецот Резервирај залиха</figcaption></figure>
+
+
 На табот **Залиха** сега пишува колку е резервирано и колку е слободно, а резервацијата е во листата: за кого, во кој магацин и до кога.
 
 Кај производ со сериски броеви може да ги означите и точните уреди што ги ветувате. Ако не означите ниту еден, се резервира само количина.

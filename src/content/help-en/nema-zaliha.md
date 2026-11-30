@@ -23,4 +23,5 @@ Click **Close** to go back to the document. When the goods arrive, open the draf
 When you pick a product, a bar opens under the line. It says **In stock**: **here** is how much there is in the document's warehouse, and **total** is how much there is in all warehouses together. If the bar is not there, click the ▾ arrow next to the product's name.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/en/nema-zaliha-lenta.webp" alt="The stock under the line" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:4.77%;top:87.61%;width:11.48%;height:2.22%"></span><span class="shot-tag is-above is-right" style="bottom:12.39%;left:10.50%">Click here</span></span><figcaption>The stock under the line</figcaption></figure>
+
 If **here** is less than the quantity you are selling, the document will not be issued. If the goods are in another warehouse, change the **Warehouse** at the top, or click **Bring here** to request goods from another warehouse.

@@ -19,7 +19,10 @@ related: [ceni-na-proizvod, promeni-ceni, nov-proizvod]
 6. Проверете ја **Големина** во милиметри (или кликнете една од готовите, на пример 60×40) и бројот на **Копии**.
 7. Кликнете **Печати**.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/products-etiketi.webp" alt="Страницата со етикети" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:73.39%;top:44.21%;width:6.22%;height:5.00%"></span><span class="shot-tag is-above is-left" style="bottom:55.79%;right:23.50%">Кликнете тука</span></span><figcaption>Страницата со етикети</figcaption></figure>
+
+
 8. Се отвора прозорецот за печатење на прелистувачот. Изберете го печатачот и печатете.
 
 ## За еден производ

@@ -19,6 +19,7 @@ It is all in **Reports** → **Customers**.
 4. Pick the order: **By turnover**, **By documents**, **By profit** or **Lowest margin**.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/en/reports-kupuvachi-izgubeni.webp" alt="Lost customers" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:10.92%;top:60.71%;width:4.24%;height:3.78%"></span><span class="shot-tag is-above is-right" style="bottom:39.29%;left:13.04%">Click here</span></span><figcaption>Lost customers</figcaption></figure>
+
 5. Click a customer's name to open their card.
 6. **Export to Excel** takes the same list, with the same filters.
 

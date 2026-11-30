@@ -24,6 +24,7 @@ A price you enter with VAT stays whole. For that, the price without VAT is kept 
 If you want to see the price without VAT with two decimals (84,75), in **My profile**, under **Money format**, pick **2 decimals** under **Price without VAT**. This changes only what you see — the saved price and the price with VAT stay the same.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/800"><img src="/help-img/en/products-ceni-forma.webp" alt="The product's prices" width="1280" height="800" loading="lazy" decoding="async"><span class="shot-ring" style="left:34.77%;top:69.07%;width:10.00%;height:4.75%"></span><span class="shot-tag is-above is-right" style="bottom:30.93%;left:39.77%">Click here</span></span><figcaption>The product's prices</figcaption></figure>
+
 Documents already made keep the old prices. The new price applies to the next documents. For who changed the price and when, see [Who changed the price or something else on the product, and when?](../promeni-na-proizvod/).
 
 If the dealer price is higher than the selling price, it says "The dealer price is higher than the selling price." under it. That is only a warning — you can save.
@@ -38,6 +39,7 @@ The markup on its own does not change any price. See [How do I change selling pr
 2. A strip with the prices opens under the line. Click **Dealer price**.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/800"><img src="/help-img/en/products-dilerska-cena.webp" alt="The dealer price under the invoice line" width="1280" height="800" loading="lazy" decoding="async"><span class="shot-ring" style="left:45.47%;top:78.41%;width:13.88%;height:2.88%"></span><span class="shot-tag is-above is-left" style="bottom:21.59%;right:47.59%">Click here</span></span><figcaption>The dealer price under the invoice line</figcaption></figure>
+
 3. The line's **Price** becomes the dealer price. If the strip is not there, click the ▾ arrow next to the product name.
 
 ## Where do I see the cost price

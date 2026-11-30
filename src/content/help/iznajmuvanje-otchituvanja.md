@@ -18,7 +18,10 @@ related: [iznajmuvanje-popravi-otchituvanje, iznajmuvanje-fakturiranje, iznajmuv
 6. Машините за кои немате нов број оставете ги празни.
 7. Кликнете **Зачувај читања**.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/760"><img src="/help-img/rentals-otchituvanja-zachuvaj.webp" alt="Табелата Отчитувања и копчето Зачувај читања" width="1280" height="760" loading="lazy" decoding="async"><span class="shot-ring" style="left:86.92%;top:28.59%;width:10.43%;height:4.74%"></span><span class="shot-tag is-above is-left" style="bottom:71.41%;right:7.87%">Кликнете тука</span></span><figcaption>Табелата Отчитувања и копчето Зачувај читања</figcaption></figure>
+
+
 Горе пишува колку читања се **Зачувани**, а колку **Одбиени**. Одбиеното читање останува напишано, а во редот на машината пишува зошто.
 
 ## Едно читање

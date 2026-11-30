@@ -2,6 +2,7 @@
 title: The same partner was entered twice — how do I merge them?
 topic: partners
 screens: [partners.duplicates]
+refusals: [partners.merge_list_too_long]
 module: null
 top: false
 related: [partner-nov, partner-kartichka]
@@ -17,7 +18,7 @@ If the same customer or supplier was entered twice, the two are merged into one.
 5. Click **Merge** and confirm.
 After the merge:
 - All documents, payments and other records of the other partner move to the one that stays.
-- The roles (customer, supplier), phones, emails and websites of both are combined. None of them is lost.
+- The roles (customer, supplier), phones, emails, websites and contact persons of both are combined. None of them is lost. Contact persons are not chosen in the table: the contact persons of the partner that stays come first, and the same person is saved only once. A partner can have at most 10 contact persons, 10 phones, 10 emails and 10 websites. If after the merge it would have more, the app does not merge them: first delete the extra ones on one of the two.
 - The other partner is deactivated. It is not deleted.
 
 > **Important**

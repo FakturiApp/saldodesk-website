@@ -25,7 +25,10 @@ related: [servis-postavki, servis-tabla]
 
 Приговорот добива број (на пример ПРГ-2026-0005) и два датума: **Одговор до** и **Решение до**. Приговор што стигнал по работното време се смета од следниот работен ден.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/service-prigovori.webp" alt="Листата Приговори и копчето Нов приговор" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:64.43%;top:24.37%;width:7.45%;height:6.22%"></span><span class="shot-tag is-above is-left" style="bottom:75.63%;right:31.85%">Кликнете тука</span></span><figcaption>Листата Приговори и копчето Нов приговор</figcaption></figure>
+
+
 ## Приговор од налогот
 Ако клиентот се жали на поправка, отворете го неговиот сервисен налог и горе, до копчињата за печатење, кликнете **Приговор**. Се отвора **Приговори** со формата, а **Клиент** и **Налог** се веќе пополнети. Продолжете од чекорот **Канал**.
 

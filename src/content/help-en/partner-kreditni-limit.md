@@ -28,12 +28,15 @@ When you make an **Invoice — Dispatch note** or a **Dispatch note** for that c
 The warning is at the top, right below the customer and the date, above the lines.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/960"><img src="/help-img/partners-limit-predupreduvanje.webp" alt="The credit limit warning on a new invoice" width="1280" height="960" loading="lazy" decoding="async"><span class="shot-ring" style="left:3.83%;top:49.09%;width:91.56%;height:3.96%"></span><span class="shot-tag is-above is-right" style="bottom:50.91%;left:49.61%">Click here</span></span><figcaption>The credit limit warning on a new invoice</figcaption></figure>
+
 While there is room, above the total it quietly shows **Up to the limit** and how much is left.
 
 Without blocking ticked, this is only a warning. The document can be issued.
 
 ## When blocking is ticked
 If the customer is over the limit, after **Issue** it says "The customer is over the credit limit — the document won't be issued until they pay". The document stays a draft. Nothing is lost.
+
+The same goes when you change the customer with **Edit** on an invoice or dispatch note that is already issued. If the new customer is over the limit, the change is not saved and the document stays on the old customer.
 
 Blocking applies to invoices, dispatch notes and export invoices. On an export invoice there is no warning while you write it — it is stopped only at **Issue**.
 

@@ -21,6 +21,7 @@ What goes to the web is the free stock: what is on the shelf, minus what is rese
 Only the warehouses in **Warehouses for web stock** (**Settings** → **Website**) count. Goods in another warehouse do not count.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/520"><img src="/help-img/webpage-magacini.webp" alt="Warehouses for web stock" width="1280" height="520" loading="lazy" decoding="async"><span class="shot-ring" style="left:3.20%;top:78.90%;width:9.13%;height:3.85%"></span><span class="shot-tag is-above is-right" style="bottom:21.10%;left:7.77%">Click here</span></span><figcaption>Warehouses for web stock</figcaption></figure>
+
 ## 3. What Website says
 In **Settings** → **Website**, once the store is connected, the figures are at the top:
 - **Pending** — changes that have not been sent yet;

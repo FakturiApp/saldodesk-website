@@ -2,9 +2,10 @@
 title: The customer has to pay extra — how do I make a debit note?
 topic: documents
 screens: [documents.new.knizen_izdaden, documents.view.knizen_izdaden]
+refusals: [document.credit_used]
 module: null
 top: false
-related: [storno-ili-ko, povratnica, e-faktura-ujp]
+related: [storno-ili-ko, povratnica, e-faktura-ujp, vnesi-plakjanje]
 ---
 <!-- English translation of src/content/help/knizno-zadolzhuvanje.md. Translate again when that file changes. -->
 
@@ -16,6 +17,7 @@ You make a debit note when the customer has to pay more than the invoice says: a
 3. Next to **Type**, click **Debit**. Leave **Mode** at **Correct an invoice**.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/800"><img src="/help-img/en/sell-kz-tip.webp" alt="Type Debit on the new credit/debit note" width="1280" height="800" loading="lazy" decoding="async"><span class="shot-ring" style="left:9.71%;top:32.65%;width:5.21%;height:4.00%"></span><span class="shot-tag is-above is-right" style="bottom:67.35%;left:12.32%">Click here</span></span><figcaption>Type Debit on the new credit/debit note</figcaption></figure>
+
 4. On the line you are fixing, enter either **Correction (qty)** — how many more pieces, or **Amount (money)** — how much more money, without VAT. Not both on the same line. The price, discount and VAT are taken from the invoice.
 5. Write a **Reason**.
 6. Click **Issue**.
@@ -35,6 +37,17 @@ A debit note made from an invoice is sent to UJP (the Public Revenue Office) jus
 A wrong debit note that has not been sent to UJP is cancelled with **Cancel**.
 
 If the customer has to pay less, you do the same with **Type** **Credit** — see [Storno or credit note — which one when?](../storno-ili-ko/).
+
+## A standalone credit note — how it is closed
+A standalone credit note (CN) — a bonus or a promotion with no invoice — is not paid, and on its own it does not lower any invoice. It is closed by setting it off against an invoice of the customer:
+
+- The customer deducted the CN from their payment: record the payment on the invoice with **Record a payment**. The CN is first in **Closes**, with a minus — see [How do I record a payment for an invoice?](../vnesi-plakjanje/).
+- Without money (the CN covers the invoice, or the customer paid earlier): open the CN and click **Set off**. The **Set-off** window opens, with the CN ticked and **Amount** 0. In **Closes**, check which invoices it closes, then click **Save**.
+
+In the CN's **Payments** section it says **Open**, **Partly used** or **Closed**, and how much is credited, set off and still open. Below that is each payment that set it off, with the invoices it closed. **Set off** is there while some of the CN is still open, for an account with the **Record & void payments** permission.
+
+> **Important**
+> A CN that has been set off (and also a received credit note from a supplier) is not cancelled and not changed — not the lines, not the date — while it is in a payment. If you click **Cancel**, nothing is cancelled: the message gives the dates of those payments. First take the CN off the payment: open the payment, click **Edit** and untick the CN (see [The payment closed the wrong invoice — how do I move it?](../premesti-plakjanje/)) — or void the payment. If the CN was set off in an offset, cancel the offset. After that, the CN can be cancelled or changed.
 
 ## A rejected or stornoed invoice
 A rejected invoice is fixed with a **Storno**, a return note for the goods and a new invoice — see [Storno or credit note — which one when?](../storno-ili-ko/).

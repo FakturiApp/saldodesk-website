@@ -10,7 +10,10 @@ related: [veb-povrzuvanje, veb-ne-se-obnovil]
 
 На веб оди само производ со штиклирано **Прикажи на веб** на картичката. Синхронизацијата е еднонасочна: апликацијата праќа, а од веб не чита ништо назад.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/800"><img src="/help-img/webpage-na-veb.webp" alt="Полето Прикажи на веб на картичката на производот" width="1280" height="800" loading="lazy" decoding="async"><span class="shot-ring" style="left:70.07%;top:48.70%;width:10.06%;height:2.50%"></span><span class="shot-tag is-above is-left" style="bottom:51.30%;right:24.90%">Кликнете тука</span></span><figcaption>Полето Прикажи на веб на картичката на производот</figcaption></figure>
+
+
 ## Што праќа апликацијата
 Овие полиња ги води апликацијата. Ако некој ги смени на веб, апликацијата ги враќа — при следната промена на производот или при ноќната проверка:
 - име;

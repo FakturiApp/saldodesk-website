@@ -11,6 +11,7 @@ related: [veb-povrzuvanje, veb-ne-se-obnovil]
 Only a product with **Show on web** ticked on its card goes to the web. The sync is one-way: the app sends, and reads nothing back from the web.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/800"><img src="/help-img/webpage-na-veb.webp" alt="The Show on web box on the product card" width="1280" height="800" loading="lazy" decoding="async"><span class="shot-ring" style="left:70.07%;top:48.70%;width:10.06%;height:2.50%"></span><span class="shot-tag is-above is-left" style="bottom:51.30%;right:24.90%">Click here</span></span><figcaption>The Show on web box on the product card</figcaption></figure>
+
 ## What the app sends
 The app is in charge of these fields. If someone changes them on the web, the app puts them back — at the product's next change or at the nightly check:
 - name;

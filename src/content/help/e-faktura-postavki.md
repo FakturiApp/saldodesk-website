@@ -22,7 +22,10 @@ related: [e-faktura-ujp, podatoci-za-firmata]
 5. Кај **Категорија** изберете **Правно лице**, **Буџетски корисник** или **Друго**.
 6. Кликнете **Зачувај**.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/settings-e-faktura.webp" alt="Почеток на е-фактурирање" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:3.83%;top:53.92%;width:15.00%;height:5.28%"></span><span class="shot-tag is-above is-right" style="bottom:46.08%;left:11.33%">Кликнете тука</span></span><figcaption>Почеток на е-фактурирање</figcaption></figure>
+
+
 Без датум на почеток ништо не оди во УЈП. Пред тој датум исто ништо не оди, а документ со датум пред почетокот никогаш не е е-фактура.
 
 > **Важно**

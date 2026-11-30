@@ -27,13 +27,15 @@ This too needs the **Manage permissions** permission. Without it the **Show ever
 2. Tick or untick the permission.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/600"><img src="/help-img/en/settings-nova-smetka-prava.webp" alt="The account's permissions" width="1280" height="600" loading="lazy" decoding="async"><span class="shot-ring" style="left:66.82%;top:48.26%;width:9.84%;height:3.33%"></span><span class="shot-tag is-above is-left" style="bottom:51.74%;right:28.26%">Click here</span></span><figcaption>The account's permissions</figcaption></figure>
+
 3. Click **Save** below the permissions.
 
 Such an account has "its own permissions", and that is written next to **Show every permission**. With **Back to the role**, it again gets only the role's permissions.
 
 ## Other things in editing
-- **Full name**: change it and click **Save**. The new name appears as "Prepared by" on all documents of that account, the old ones too. So only correct the name, for example a typo.
+- **Full name**: change it and click **Save**. The new name appears as "Prepared by" on all documents of that account, the old ones too. So only correct the name, for example a typo. The change is recorded in **Account history** under the editing: the old and the new name, who changed it and when. The color and the language are not recorded.
 - **Change username**: enter the **New username**, in **Confirm the current username** write the old one, and in **Your current password** your own password. The person then signs in with the new name.
+- **More details**: the account's email, language, warehouse, color, picture and PIN. On your own account, the email and the PIN are not changed here, but in **My profile**, with your password — see [How do I change my password, PIN, theme or language?](../moj-profil/).
 - **Switch mode**: what **Switch user** asks for on this account — see [How do I switch to another user on the same computer?](../smeni-korisnik/).
 
 When you're done, click **Close** in the row.

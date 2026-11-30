@@ -20,7 +20,10 @@ related: [izgled-pechateni, podatoci-za-firmata]
 - **Дел** — во кој дел од формата стои полето. **Горе** е делот што е секогаш отворен.
 - ▲▼ — го поместуваат полето погоре или подолу.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1600/760"><img src="/help-img/settings-polinja.webp" alt="Полињата на формата" width="1600" height="760" loading="lazy" decoding="async"><span class="shot-ring" style="left:3.06%;top:57.38%;width:44.56%;height:1.91%"></span><span class="shot-tag is-above is-right" style="bottom:42.62%;left:25.34%">Кликнете тука</span></span><figcaption>Полињата на формата</figcaption></figure>
+
+
 Секоја промена се зачувува сама, веднаш. Името се зачувува кога ќе кликнете надвор од полето.
 
 Кај поле со 🔒 сивите квадратчиња не се менуваат: без полето записот не се зачувува, УЈП го бара за е-фактура, или законот бара да се печати. Името секогаш може да се смени.

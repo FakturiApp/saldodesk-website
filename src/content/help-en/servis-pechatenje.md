@@ -19,6 +19,7 @@ Service has two papers:
 4. In the print window, choose a printer, or save it as a PDF.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/en/service-priemnica.webp" alt="The intake slip and the Print button" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:75.75%;top:16.59%;width:4.86%;height:4.00%"></span><span class="shot-tag is-below is-left" style="top:20.59%;right:21.82%">Click here</span></span><figcaption>The intake slip and the Print button</figcaption></figure>
+
 What prints is what is saved on the ticket. If you changed something, first click **Save** in that part of the ticket.
 
 ## How the papers look

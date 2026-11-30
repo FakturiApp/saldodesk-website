@@ -20,7 +20,10 @@ related: [partner-dolg, partner-popust, partner-nov, sporedi]
 - **+ Нов документ** отвора нов документ со овој партнер веќе избран.
 - **Спореди** го става партнерот во споредба со други — види [Како да споредам партнери, производи или документи?](../sporedi/).
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/640"><img src="/help-img/partners-kartichka.webp" alt="Картичката на партнерот и табовите" width="1280" height="640" loading="lazy" decoding="async"><span class="shot-ring" style="left:48.91%;top:43.02%;width:7.98%;height:5.31%"></span><span class="shot-tag is-above is-left" style="bottom:56.98%;right:47.10%">Кликнете тука</span></span><figcaption>Картичката на партнерот и табовите</figcaption></figure>
+
+
 ## Табовите
 - **Основно** — податоците на партнерот. Сменете што треба и кликнете **Зачувај**.
 - **Попусти** — договорените попусти. Види [Како да му дадам договорен попуст на купувач?](../partner-popust/).

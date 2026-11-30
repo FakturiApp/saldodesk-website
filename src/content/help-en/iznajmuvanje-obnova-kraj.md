@@ -19,6 +19,7 @@ A contract with **Auto-renew** (the ♻ sign) extends itself by 12 months at eac
 4. Click **Renew**.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/1000"><img src="/help-img/en/rentals-obnovi.webp" alt="The Renew contract section and the Renew button" width="1280" height="1000" loading="lazy" decoding="async"><span class="shot-ring" style="left:89.45%;top:60.00%;width:5.94%;height:3.80%"></span><span class="shot-tag is-above is-left" style="bottom:40.00%;right:7.58%">Click here</span></span><figcaption>The Renew contract section and the Renew button</figcaption></figure>
+
 All the machines still on the contract get the same new end. Returned machines keep their own.
 
 A contract with **Auto-renew** or with no end has nothing to renew by hand.

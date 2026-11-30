@@ -26,7 +26,10 @@ related: [otpad-vid-na-proizvod, otpad-paleti, otpad-mesechen-izveshtaj]
 7. Во **Како патува** изберете како стоката доаѓа на палети, и во **Колку собира една палета** колку парчиња собира една палета — види [Како се бројат палетите на увозот?](../otpad-paleti/).
 8. Кликнете **Зачувај**.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/1000"><img src="/help-img/waste-vid-nov.webp" alt="Нов вид со една компонента" width="1280" height="1000" loading="lazy" decoding="async"><span class="shot-ring" style="left:21.25%;top:63.74%;width:10.05%;height:3.80%"></span><span class="shot-tag is-above is-right" style="bottom:36.26%;left:26.28%">Кликнете тука</span></span><figcaption>Нов вид со една компонента</figcaption></figure>
+
+
 Вид без ниедна компонента е намерно 0 кг — на пример дел што патува во кутијата на машината.
 
 Потоа видот им се дава на производите — види [Како да му дадам вид на пакување на производ или на цела категорија?](../otpad-vid-na-proizvod/).

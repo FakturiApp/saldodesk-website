@@ -17,6 +17,7 @@ On every toner, cartridge or part you can write down which machine models it is 
 4. Pick it from the list. If it is not there, click **Create new** under the list.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/800"><img src="/help-img/en/products-kompatibilnost.webp" alt="The Compatibility tab" width="1280" height="800" loading="lazy" decoding="async"><span class="shot-ring" style="left:3.83%;top:73.54%;width:35.00%;height:4.75%"></span><span class="shot-tag is-above is-right" style="bottom:26.46%;left:21.33%">Click here</span></span><figcaption>The Compatibility tab</figcaption></figure>
+
 One product can have as many models as you like. On each model:
 - a click on the name opens, in **Products**, all the products for that model, with their stock and prices;
 - ✎ renames the model;

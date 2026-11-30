@@ -14,6 +14,7 @@ related: [napravi-faktura, nacrt-ili-izdadena, izgled-pechateni, najdi-dokument]
 4. Click **Print** at the top right.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/en/pechati-strana.webp" alt="The print page" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:75.75%;top:20.74%;width:4.86%;height:5.00%"></span><span class="shot-tag is-above is-left" style="bottom:79.26%;right:21.82%">Click here</span></span><figcaption>The print page</figcaption></figure>
+
 5. The browser's print window opens. Choose a printer and print. There you can also save the invoice as a PDF.
 
 A draft prints without a number, with DRAFT written across the sheet.

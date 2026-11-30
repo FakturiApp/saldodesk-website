@@ -16,6 +16,7 @@ You can delete a month's billing and do it again only while its invoice is a dra
 3. In the table, in the machine's row, in the **Invoice** column, click ✕ (**Delete period**).
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/800"><img src="/help-img/en/rentals-izbrishi-period.webp" alt="The button for deleting the billing in the Invoice column" width="1280" height="800" loading="lazy" decoding="async"><span class="shot-ring" style="left:82.88%;top:66.79%;width:1.52%;height:2.50%"></span><span class="shot-tag is-above is-left" style="bottom:33.21%;right:16.36%">Click here</span></span><figcaption>The button for deleting the billing in the Invoice column</figcaption></figure>
+
 4. Confirm. The billing is deleted, and the draft invoice with it. This cannot be undone.
 5. In **Mode**, pick **Draft** or **Issue** and click **Calculate**. The month is billed again, with the fixed meters and prices.
 
@@ -34,7 +35,7 @@ Cancel it — the month waits, and you decide whether to issue the same invoice 
 2. Open the invoice in **Documents** and click **Cancel**. In **Billing**, the month's row stays, marked **Cancelled — waiting**.
 3. Pick one of the two ways:
    - The same invoice: in **Documents**, click **Edit and issue again**, fix it and issue it. The month stays billed with it.
-   - A new billing: in **Rentals**, click **Billing**, pick the same **Year** and **Month**, in **Mode** pick **Draft** or **Issue** and click **Calculate**. The cancelled invoice is let go for good, the month is billed again with the fixed meters and prices, and a new invoice is made — for all the machines that were on the cancelled invoice.
+   - A new billing: in **Rentals**, click **Billing**, pick the same **Year** and **Month**, in **Mode** pick **Draft** or **Issue** and click **Calculate**. The cancelled invoice is let go for good, the month is billed again with the fixed meters and prices, and a new invoice is made — for all the machines that were on the cancelled invoice. Before that, the question tells you how many cancelled invoices from the month will be let go for good.
 
 A month is billed once, never twice: after **Calculate**, the cancelled invoice can no longer be issued, and an invoice issued again keeps its billing, so **Calculate** does not make a new one.
 

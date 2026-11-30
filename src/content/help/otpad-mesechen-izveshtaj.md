@@ -15,7 +15,10 @@ related: [otpad-amballaza-na-devizna, otpad-vid-na-proizvod, otpad-paleti]
 4. Кликнете **Копирај** под бројот. Бројот се копира како што се пишува во формуларот — со децимална запирка, без точка за илјадарки (на пример 1235,64).
 5. Залепете го во формуларот на операторот (Ctrl+V). Повторете за секој материјал.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/680"><img src="/help-img/waste-mesec.webp" alt="Седумте броја за месецот и копчето Копирај" width="1280" height="680" loading="lazy" decoding="async"><span class="shot-ring" style="left:2.89%;top:56.37%;width:5.25%;height:4.41%"></span><span class="shot-tag is-above is-right" style="bottom:43.63%;left:5.52%">Кликнете тука</span></span><figcaption>Седумте броја за месецот и копчето Копирај</figcaption></figure>
+
+
 Апликацијата не праќа ништо на операторот. Бројките ги внесувате вие, во неговиот формулар.
 
 ## Означете го месецот како пријавен

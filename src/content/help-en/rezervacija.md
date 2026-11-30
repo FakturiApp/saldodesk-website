@@ -20,6 +20,7 @@ A reservation holds stock for a customer. The goods stay in the warehouse, but t
 7. Click **Reserve**.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/800"><img src="/help-img/en/products-rezerviraj.webp" alt="The Reserve stock window" width="1280" height="800" loading="lazy" decoding="async"><span class="shot-ring" style="left:61.61%;top:52.86%;width:6.36%;height:4.50%"></span><span class="shot-tag is-above is-left" style="bottom:47.14%;right:35.21%">Click here</span></span><figcaption>The Reserve stock window</figcaption></figure>
+
 The **Stock** tab now shows how much is reserved and how much is free, and the reservation is in the list: for whom, in which warehouse and until when.
 
 For a product with serial numbers, you can also mark the exact devices you are promising. If you mark none, only a quantity is reserved.

@@ -17,6 +17,7 @@ Everyone sees only the tiles they have permission for. If on the default Home a 
 3. In the **Add a tile** window, click **Add** next to the tile you need. Where it says "already on Home", you already have that tile.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/en/general-pochetna.webp" alt="Home and the + Add button" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:84.05%;top:21.85%;width:4.39%;height:4.44%"></span><span class="shot-tag is-above is-left" style="bottom:78.15%;right:13.76%">Click here</span></span><figcaption>Home and the + Add button</figcaption></figure>
+
 ## Move a tile or change its size
 - To move a tile, grab it with the mouse and drag it to a new place. The other tiles move by themselves.
 - For a bigger or smaller tile, drag its bottom right corner.
@@ -29,6 +30,7 @@ Everyone sees only the tiles they have permission for. If on the default Home a 
 4. Click **Done**.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/general-plochka-podesi.webp" alt="The tile settings window" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:59.54%;top:88.06%;width:5.93%;height:5.00%"></span><span class="shot-tag is-above is-left" style="bottom:11.94%;right:37.50%">Click here</span></span><figcaption>The tile settings window</figcaption></figure>
+
 **Remove** takes the tile off Home. You can bring it back with **+ Add**.
 
 If you want ⚙ to be visible all the time, not only when you hover over the tile: **My profile** → **Windows and cards** → **⚙ on the home tiles** → **Always visible**.

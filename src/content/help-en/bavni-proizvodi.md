@@ -15,6 +15,7 @@ These are the slow sellers: they have stock, but they have not sold for a certai
 3. If you want only part of them, pick a **Category**, **Brand** or **Warehouse**.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/en/reports-bavni.webp" alt="Slow sellers" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:1.88%;top:33.12%;width:5.96%;height:3.78%"></span><span class="shot-tag is-above is-right" style="bottom:66.88%;left:4.86%">Click here</span></span><figcaption>Slow sellers</figcaption></figure>
+
 4. The top shows how many products are slow (**Slow sellers**), how many units are sitting (**Units in stock**) and what they are worth (**Value sitting idle**), with their share of all the stock.
 5. Pick an order: **By value**, **Idle longest** or **By quantity**.
 6. Click a product to open its card.

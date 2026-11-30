@@ -29,6 +29,7 @@ The new prices apply to the calculations you make from now on. A month already c
 In **Edit terms**, open **Charge model** and in **Model** pick:
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/1000"><img src="/help-img/en/rentals-model-naplata.webp" alt="The Charge model section in Edit terms" width="1280" height="1000" loading="lazy" decoding="async"><span class="shot-ring" style="left:3.91%;top:87.27%;width:91.41%;height:4.00%"></span><span class="shot-tag is-above is-right" style="bottom:12.73%;left:49.61%">Click here</span></span><figcaption>The Charge model section in Edit terms</figcaption></figure>
+
 - **Package (one price above the allowance)** — every copy above the allowance has the same price.
 - **Graduated (the price drops with volume)** — the more the customer prints, the lower the price.
 

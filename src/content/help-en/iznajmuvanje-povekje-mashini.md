@@ -15,6 +15,7 @@ One contract can cover several machines at the same customer. All the machines o
 2. At the top right, click **+ Add machine**.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/640"><img src="/help-img/en/rentals-dogovor-dodadi.webp" alt="The Add machine button on the contract" width="1280" height="640" loading="lazy" decoding="async"><span class="shot-ring" style="left:87.23%;top:25.51%;width:10.11%;height:5.63%"></span><span class="shot-tag is-above is-left" style="bottom:74.49%;right:7.71%">Click here</span></span><figcaption>The Add machine button on the contract</figcaption></figure>
+
 3. **New rental** opens with the customer and the contract already selected. The prices are filled in from the last machine on the contract.
 4. Pick the **Product** and **Serial number** of the new machine.
 5. In **Join date**, enter since when the machine is at the customer's. It is charged from that month — and the month it joins has the full rent, not just for the days.
@@ -25,6 +26,7 @@ One contract can cover several machines at the same customer. All the machines o
 You get the same from **New rental**: when you pick a customer who already has a contract, the **Contract** field appears. Pick the contract, or leave **New contract** for a separate contract.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/en/rentals-novo-na-dogovor.webp" alt="The Contract field on New rental" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:50.23%;top:65.73%;width:22.50%;height:4.33%"></span><span class="shot-tag is-above is-left" style="bottom:34.27%;right:38.52%">Click here</span></span><figcaption>The Contract field on New rental</figcaption></figure>
+
 ## Prices of one machine
 In the contract, in the **Machines** table, click **Edit terms** next to the machine. Only that machine's prices change — see [How is the amount the customer pays for the rental calculated?](../iznajmuvanje-naplata/).
 

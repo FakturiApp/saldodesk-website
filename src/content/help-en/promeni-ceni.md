@@ -27,13 +27,14 @@ For example: all toners from one brand go up 5 %. You don't have to change them 
 7. Enter the number and click **Show**. A list appears with the old and new price of each product.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/800"><img src="/help-img/en/products-promeni-ceni.webp" alt="The old and new prices before saving" width="1280" height="800" loading="lazy" decoding="async"><span class="shot-ring" style="left:67.96%;top:53.25%;width:6.26%;height:4.50%"></span><span class="shot-tag is-above is-left" style="bottom:46.75%;right:28.91%">Click here</span></span><figcaption>The old and new prices before saving</figcaption></figure>
+
 8. If it's all right, click **Save**. The button says how many products will change.
 
 The prices are without VAT. With **By a percentage** and **By an amount**, the new price is rounded to two decimals. A price made from a price with VAT (**With VAT to whole denars** and both markups) is kept with four decimals, so the price with VAT stays whole. With **By a percentage** and **By an amount**, a product that doesn't have that price isn't changed — the list says "no price — not changed". With **A new price**, such a product gets the new price too.
 
 Every change is recorded on the product itself, in the **Changes** tab.
 
-If someone changed the price of one of the selected products in the meantime, nothing is saved and the app tells you which ones. Click **Show** again.
+If someone changed the price of one of the selected products in the meantime, nothing is saved and the app tells you which ones. The same goes for both markups when the cost price changes in the meantime (for example, a new goods receipt arrived) or the markup changes: the new price is no longer the one you saw. Click **Show** again.
 
 You can come here from a purchase with the products already ticked — see [How do I change selling prices when a new delivery arrives?](../novi-ceni-od-nabavka/).
 

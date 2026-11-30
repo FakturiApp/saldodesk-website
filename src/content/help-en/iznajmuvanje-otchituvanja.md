@@ -19,6 +19,7 @@ How many copies the customer pays for is calculated from the machine's meters. S
 7. Click **Save readings**.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/760"><img src="/help-img/en/rentals-otchituvanja-zachuvaj.webp" alt="The Readings table and the Save readings button" width="1280" height="760" loading="lazy" decoding="async"><span class="shot-ring" style="left:87.99%;top:28.59%;width:9.36%;height:4.74%"></span><span class="shot-tag is-above is-left" style="bottom:71.41%;right:7.33%">Click here</span></span><figcaption>The Readings table and the Save readings button</figcaption></figure>
+
 The top shows how many readings were **Saved** and how many were **Rejected**. A rejected reading stays written in, and the machine's row says why.
 
 ## One reading

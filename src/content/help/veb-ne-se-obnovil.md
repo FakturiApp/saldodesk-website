@@ -20,7 +20,10 @@ related: [veb-shto-se-prakja, veb-povrzuvanje]
 
 Се бројат само магацините од **Магацини за веб-залиха** (**Подесувања** → **Веб-страница**). Стоката во друг магацин не се брои.
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/520"><img src="/help-img/webpage-magacini.webp" alt="Магацини за веб-залиха" width="1280" height="520" loading="lazy" decoding="async"><span class="shot-ring" style="left:3.20%;top:78.90%;width:9.13%;height:3.85%"></span><span class="shot-tag is-above is-right" style="bottom:21.10%;left:7.77%">Кликнете тука</span></span><figcaption>Магацини за веб-залиха</figcaption></figure>
+
+
 ## 3. Што пишува во Веб-страница
 Во **Подесувања** → **Веб-страница**, откако продавницата е поврзана, горе се бројките:
 - **Чекаат** — промени што уште не се пратени;

@@ -32,6 +32,7 @@ The type applies to all products and subcategories that don't have their own typ
 3. If there is a suggestion in **Suggestion** (the type of products with a similar name or from the same category), click **Accept**.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/1100"><img src="/help-img/en/waste-proizvodi-prifati.webp" alt="The Products list and the Accept button" width="1280" height="1100" loading="lazy" decoding="async"><span class="shot-ring" style="left:70.78%;top:72.55%;width:6.05%;height:3.45%"></span><span class="shot-tag is-above is-left" style="bottom:27.45%;right:26.19%">Click here</span></span><figcaption>The Products list and the Accept button</figcaption></figure>
+
 The choice "no own type (follows category)" removes the own type — the product takes the category's type again.
 
 You can do the same from the product card: the **Packaging** tab, the **Own type** field, then **Save**.

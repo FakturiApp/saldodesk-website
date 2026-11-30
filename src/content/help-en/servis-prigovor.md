@@ -26,6 +26,7 @@ Only an account that may see tickets sees **Ticket**. Without that field, the co
 The complaint gets a number (for example PRG-2026-0005) and two dates: **Answer by** and **Resolve by**. A complaint that arrived after working hours counts from the next working day.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/en/service-prigovori.webp" alt="The Complaints list and the New complaint button" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:64.33%;top:24.37%;width:7.55%;height:6.22%"></span><span class="shot-tag is-above is-left" style="bottom:75.63%;right:31.90%">Click here</span></span><figcaption>The Complaints list and the New complaint button</figcaption></figure>
+
 ## A complaint from the ticket
 If the client is complaining about a repair, open their service ticket and, at the top, next to the print buttons, click **Complaint**. **Complaints** opens with the form, and **Client** and **Ticket** are already filled in. Continue from the **Channel** step.
 

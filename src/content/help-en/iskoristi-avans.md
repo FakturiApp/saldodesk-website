@@ -28,7 +28,15 @@ An advance with an advance invoice issued for it is not offered under **Use it**
 4. Under the list you see **Total**, **Advance** and **To pay**.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/en/payments-avans-del.webp" alt="The Advance section on a new invoice" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:3.83%;top:53.07%;width:91.56%;height:20.44%"></span><span class="shot-tag is-above is-right" style="bottom:46.93%;left:49.61%">Click here</span></span><figcaption>The Advance section on a new invoice</figcaption></figure>
-5. Click **Issue**. The advance is deducted when the invoice is issued. If you issue the invoice without ticking the advance invoice, the advance is not deducted.
+
+5. Click **Issue**. The advance is deducted when the invoice is issued.
+
+If the customer has an advance invoice with unused money, and you have not ticked anything, **Issue** asks first. The window names the advance invoices and how much is left on each — the VAT for that money is already reported. Choose:
+- **Take the advance off** — the **Advance** section is ticked by itself, as much as the invoice needs. The invoice is not issued yet: check the amount, then click **Issue**. On a draft, **Issue** first saves what is ticked, then issues the invoice with that advance.
+- **Issue without advance** — the invoice is issued without an advance. The advance stays unused for the next invoice.
+- **Cancel** — nothing happens.
+
+**Make invoice** from an offer or a dispatch note asks the same question. There the invoice draft is already made when the question appears: **Cancel** and **Take the advance off** take you to that draft, not issued. A recurring invoice that the app issues by itself does not ask.
 
 On an invoice already saved as a draft: open it, tick in the **Advance** section and click **Save advance**.
 

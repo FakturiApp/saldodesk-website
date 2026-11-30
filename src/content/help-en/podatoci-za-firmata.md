@@ -13,15 +13,15 @@ The company's name, address and tax number are printed on every document and go 
 1. At the top right, click your name, then **Settings**. **Company** opens.
 2. If you know the company's number at UJP, enter it in **EPDD ID (eUJP ID)**. At UJP it is under Profile → User details; it is not the tax number.
 3. Enter the **Tax number**. Only the owner can change it.
-4. Click **Save**. The connection to UJP is checked with the saved tax number, so save first.
-5. Click **Test connection** — it should say "The connection works ✅". If it says "First enter and save the company's tax number.", the tax number isn't saved yet.
-6. Click **Fill from UJP**. The name and address fill in by themselves from UJP. The button works when both the tax number and the EPDD ID are entered.
+4. Click **Test connection** — it should say "The connection works ✅". The button takes the EPDD ID and the tax number as they are entered, so you don't have to click **Save** first. If it says "Enter the company ЕДБ.", the **Tax number** field is empty. The tax number must have exactly 13 digits.
+5. Click **Fill from UJP**. The name and address fill in by themselves from UJP. This button also works with the entered numbers, before **Save**, when both the tax number and the EPDD ID are entered.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/en/settings-firma.webp" alt="The company details and Fill from UJP" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:73.44%;top:57.82%;width:21.95%;height:5.28%"></span><span class="shot-tag is-above is-left" style="bottom:42.18%;right:15.59%">Click here</span></span><figcaption>The company details and Fill from UJP</figcaption></figure>
-7. Check **Company name**, **Address (street)**, **Number**, **Postal code** and **City**. The address is required for an e-Invoice.
-8. Enter **Phone** and **Email**. For another number or address, click **+ add**. The first one is the main one: it is printed first and goes to UJP.
-9. Under **Logo**, click **Choose image** and choose the picture from your computer. A big picture is fine — the app shrinks it by itself. If the logo already shows the company's name, tick **The logo contains the name**: the top right of the app then shows only the logo, without the name next to it.
-10. Click **Save** (at the top or the bottom).
+
+6. Check **Company name**, **Address (street)**, **Number**, **Postal code** and **City**. The address is required for an e-Invoice.
+7. Enter **Phone** and **Email**. For another number or address, click **+ add**. The first one is the main one: it is printed first and goes to UJP.
+8. Under **Logo**, click **Choose image** and choose the picture from your computer. A big picture is fine — the app shrinks it by itself. If the logo already shows the company's name, tick **The logo contains the name**: the top right of the app then shows only the logo, without the name next to it.
+9. Click **Save** (at the top or the bottom). Only then is everything kept, the EPDD ID and the tax number too.
 
 ## Bank accounts
 Below the form is the **Bank accounts** section. Each account is added separately and saved by itself, without **Save** from the form.

@@ -28,7 +28,10 @@ related: [iznajmuvanje-fakturiranje, iznajmuvanje-nova-mashina, iznajmuvanje-pov
 ## Цена по скали
 Во **Измени услови** отворете **Модел на наплата** и во **Модел** изберете:
 
+
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/1000"><img src="/help-img/rentals-model-naplata.webp" alt="Делот Модел на наплата во Измени услови" width="1280" height="1000" loading="lazy" decoding="async"><span class="shot-ring" style="left:3.91%;top:87.27%;width:91.41%;height:4.00%"></span><span class="shot-tag is-above is-right" style="bottom:12.73%;left:49.61%">Кликнете тука</span></span><figcaption>Делот Модел на наплата во Измени услови</figcaption></figure>
+
+
 - **Пакет (единечна цена над вклученото)** — секоја копија над вклученото има иста цена.
 - **Скалесто (цената паѓа со обемот)** — колку повеќе печати клиентот, толку пониска цена.
 

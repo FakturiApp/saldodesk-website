@@ -23,6 +23,7 @@ For this you need the **Email import & monitoring** permission.
 1. **Fetch now** has **From date** and **To date** — the last 30 days. Change them if needed. If you clear both, the new unread messages are taken. Click **Fetch emails**.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/600"><img src="/help-img/en/rentals-email-preuzemi.webp" alt="The Fetch now section and the Fetch emails button" width="1280" height="600" loading="lazy" decoding="async"><span class="shot-ring" style="left:39.37%;top:51.38%;width:8.63%;height:6.00%"></span><span class="shot-tag is-above is-right" style="bottom:48.62%;left:43.68%">Click here</span></span><figcaption>The Fetch now section and the Fetch emails button</figcaption></figure>
+
 2. The readings appear under **Pending readings**. Check them.
 3. Click **Accept** on one reading, or **Accept all matched** for all of them at once. An accepted reading is the same as one entered by hand, and the same meter rules apply to it.
 4. A wrong reading — click **Discard**.

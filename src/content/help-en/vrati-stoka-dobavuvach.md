@@ -4,7 +4,7 @@ topic: documents
 screens: [documents.new.knizen_primen, documents.view.knizen_primen]
 module: null
 top: false
-related: [faktura-od-dobavuvach, vnesi-priemnica]
+related: [faktura-od-dobavuvach, vnesi-priemnica, vnesi-plakjanje, knizno-zadolzhuvanje]
 ---
 <!-- English translation of src/content/help/vrati-stoka-dobavuvach.md. Translate again when that file changes. -->
 
@@ -22,6 +22,7 @@ When the supplier sends you a credit note — for goods you returned to them, fo
 8. Click **Save**.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/1000"><img src="/help-img/en/buy-vrati-stoka.webp" alt="The lines to return and the Returning column" width="1280" height="1000" loading="lazy" decoding="async"><span class="shot-ring" style="left:89.60%;top:61.22%;width:5.48%;height:3.80%"></span><span class="shot-tag is-above is-left" style="bottom:38.78%;right:7.66%">Click here</span></span><figcaption>The lines to return and the Returning column</figcaption></figure>
+
 The goods leave stock at the current cost price, and the debt to the supplier goes down. Returned goods always go with **Credit (we owe less)**.
 
 ## Money only — bonus, discount, price correction
@@ -32,10 +33,19 @@ The goods leave stock at the current cost price, and the debt to the supplier go
 
 If the credit note is not for a particular document, leave the **Document the goods arrived on** field empty and choose the **Supplier** by hand.
 
+## How the credit note is closed
+A credit note made from a **Receipt invoice** or a foreign-currency invoice reduces that invoice — there is nothing else to close.
+
+A credit note with no invoice behind it — **Money only** with an empty **Document the goods arrived on**, or a credit note for a goods receipt — stands on its own, with a minus. It is set off against an invoice from the supplier:
+- When you pay them, enter the payment on their invoice with **Record a payment**. The credit note is first in **Closes**, with a minus, and you pay only the difference — see [How do I record a payment for an invoice?](../vnesi-plakjanje/).
+- Without money: open the credit note and click **Set off**.
+
+While the credit note is set off in a payment, it cannot be voided and its **Receipt date** cannot be changed. If you click **Void**, nothing is voided: the message gives the dates of the payments it is set off in. First remove it from the payment — the same as with a CN, see [The customer has to pay extra — how do I make a debit note?](../knizno-zadolzhuvanje/).
+
 ## Good to know
 - The document is issued right away, with **Save**. There is no draft.
-- If you made a mistake, open it and click **Void**. The goods go back into stock, and the debt to the supplier is again as it was before.
-- Tick **VAT not deductible** only when the VAT on the document may not be deducted.
+- If you made a mistake, open it and click **Void**. The goods go back into stock, and the debt to the supplier is again as it was before. A credit note set off in a payment is first removed from the payment.
+- Tick **VAT not deductible** only when the VAT on the document may not be deducted. When you choose a document, the box is ticked if it is ticked on that document. You can change it.
 
 ## From a foreign-currency invoice — a foreign supplier
 If the goods came with a foreign-currency invoice, choose that invoice in **Document the goods arrived on**. Then:

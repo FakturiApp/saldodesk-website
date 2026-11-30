@@ -21,6 +21,7 @@ The service settings are in **Service**: click the gear button (**Settings**) to
 3. Click **Save**.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/760"><img src="/help-img/en/service-postavki.webp" alt="Service settings, Rules" width="1280" height="760" loading="lazy" decoding="async"><span class="shot-ring" style="left:3.83%;top:50.83%;width:15.00%;height:5.00%"></span><span class="shot-tag is-above is-right" style="bottom:49.17%;left:11.33%">Click here</span></span><figcaption>Service settings, Rules</figcaption></figure>
+
 A higher threshold, or an empty field (no threshold), can be saved only by an account with the **Generate documents** permission. Anyone can set a lower threshold.
 
 > **Important**

@@ -14,6 +14,7 @@ Turnover and profit for any period are in **Reports** → **By period**. It is t
 3. For another period, click **Custom period**, enter **From** and **To** and click **Show**.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/en/reports-po-period.webp" alt="Picking the period in Reports" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:32.44%;top:33.67%;width:9.53%;height:3.78%"></span><span class="shot-tag is-above is-right" style="bottom:66.33%;left:37.20%">Click here</span></span><figcaption>Picking the period in Reports</figcaption></figure>
+
 4. If you want only a part, pick in the fields below the period: **Customer**, **Product**, **Category** or **Brand**. Three fields appear only when there is something to pick: **Partner category** if the company keeps partner categories, **Warehouse** if there are two or more warehouses, and **Employee** (who prepared the document) if two or more people prepared documents. **Clear filters** brings them all back.
 5. At the top are the totals: **Turnover** (without and with VAT), **Profit**, **Margin** and **Documents**. Under each number it says how much it was in the previous period and the change in percent. For **This month**, that is last month up to the same day.
 6. Above the table, pick how to split it: **By day**, **By month** or **By year**. By day works for one year at most.
@@ -24,6 +25,7 @@ Turnover and profit for any period are in **Reports** → **By period**. It is t
 Tick **Compare with last year**. Next to each row, **Last year** and **Change** appear — the same day, month or year from last year.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/en/reports-po-period-lani.webp" alt="Compare with last year" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:18.60%;top:62.37%;width:12.92%;height:2.22%"></span><span class="shot-tag is-above is-right" style="bottom:37.63%;left:25.06%">Click here</span></span><figcaption>Compare with last year</figcaption></figure>
+
 ## What counts as turnover
 - Invoices, export invoices and printed fiscal receipts.
 - A storno is subtracted. A credit note is subtracted, a debit note is added.
