@@ -35,6 +35,39 @@ export const MODULES: { key: ModKey; icon: ModIcon; in: PackKey[]; addon?: numbe
   { key: 'rentals', icon: 'printer', in: [], addon: 900 },
 ]
 
+/** Package names joined the way people say them: „А", „А и Б", „А, Б и В". */
+export function joinPackNames(keys: PackKey[], lang: Lang): string {
+  const P = SITE[lang].prices
+  const names = keys.map((k) => P.packs[k].name)
+  return names.length < 2 ? names.join('') : `${names.slice(0, -1).join(', ')}${P.and}${names[names.length - 1]}`
+}
+
+/** Where a module stands, in the words Цени uses — the ONE badge „Како работи" and the wiki
+ *  wear too (review 2026-11-30: three lists said three different things about Набавки and
+ *  recurring invoices). null when the module is in every package: nothing to say.
+ *  To move a module, edit its `in` list above; every page follows. */
+export function moduleBadge(key: ModKey, lang: Lang): string | null {
+  const m = MODULES.find((x) => x.key === key)
+  if (!m) return null
+  const P = SITE[lang].prices
+  if (m.in.length === PACKS.length) return null
+  return m.in.length ? P.inPacks(joinPackNames(m.in, lang)) : P.addonAll
+}
+
+/** The offer the site promises on every page: the trial, no card, paying by invoice, the data
+ *  after the trial. The app must keep each promise before the site is public (review
+ *  2026-11-30: the app gives the core with no end date and a separate 30-day trial per add-on,
+ *  started by hand). Until the owner has checked them, every page carries a marker and
+ *  `npm run check:launch` refuses the build, listing them. Set it to true only when each
+ *  claim below is true in the app. */
+export const OFFER_CONFIRMED = false
+export const OFFER_CLAIMS = [
+  '30 дена бесплатно, со сите модули (секоја нова фирма, без да вклучува рачно)',
+  'Без картичка за пробата',
+  'Плаќање по фактура, со банкарски трансфер; ништо не се наплаќа автоматски',
+  'По пробата без плаќање: податоците остануваат за читање и извоз',
+]
+
 interface ModText { name: string; who: string; lines: string[] }
 
 const mk = {
@@ -43,14 +76,14 @@ const mk = {
     text: 'Програма за македонски фирми. Работи во прелистувач, без инсталација.',
     cta2: 'Погледнете како работи',
     note: '30 дена бесплатно · без картичка',
-    alt: 'Почетниот екран на SaldoDesk',
+    alt: 'Нова фактура во SaldoDesk: под ставката се залихата, набавната цена и последната платена цена.',
     whatTitle: 'Што можете да правите',
     allFeatures: 'Сè што може програмата',
     tourTitle: 'Прошетајте низ програмата',
     tourText: 'Секој дел од програмата, со вистински екрани и чекори за секоја работа.',
     tourCta: 'Како работи',
-    priceTitle: 'Од 500 ден. месечно',
-    priceText: 'Три плана, 30 дена бесплатно со сите модули. Плаќате по фактура.',
+    priceTitle: (from: string) => `Од ${from} ден. месечно`,
+    priceText: 'Три пакети, 30 дена бесплатно со сите модули. Плаќате по фактура.',
     priceCta: 'Погледнете ги цените',
   },
   kako: {
@@ -74,6 +107,8 @@ const mk = {
     yearBadge: '2 месеци бесплатно',
     perMonth: 'месечно',
     perYear: 'годишно',
+    yearAsMonth: (v: string) => `= ${v} ден. месечно`,
+    perMonthShort: '/мес.',
     users: (n: number) => `${n} корисници`,
     star: 'Препорачано',
     packs: {
@@ -88,6 +123,7 @@ const mk = {
     module: 'Модул',
     usersRow: 'Корисници',
     extraUser: 'Дополнителен корисник',
+    extraUserShort: 'Доп. корисник',
     included: 'Вклучено',
     legendIncluded: 'вклучено во пакетот',
     legendAddon: 'се додава, месечно',
@@ -138,14 +174,14 @@ const en: typeof mk = {
     text: 'Business software for companies in North Macedonia. Runs in your browser, nothing to install.',
     cta2: 'See how it works',
     note: '30 days free · no card needed',
-    alt: 'The SaldoDesk home screen',
+    alt: 'A new invoice in SaldoDesk: under the line, the stock, the cost price and the last price paid.',
     whatTitle: 'What you can do',
     allFeatures: 'Everything the program does',
     tourTitle: 'Walk through the program',
     tourText: 'Every part of the program, with real screens and the steps for each job.',
     tourCta: 'How it works',
-    priceTitle: 'From 500 MKD a month',
-    priceText: 'Three plans, 30 days free with every module. You pay by invoice.',
+    priceTitle: (from: string) => `From ${from} MKD a month`,
+    priceText: 'Three packages, 30 days free with every module. You pay by invoice.',
     priceCta: 'See pricing',
   },
   kako: {
@@ -169,6 +205,8 @@ const en: typeof mk = {
     yearBadge: '2 months free',
     perMonth: 'per month',
     perYear: 'per year',
+    yearAsMonth: (v: string) => `= ${v} MKD a month`,
+    perMonthShort: '/mo',
     users: (n: number) => `${n} users`,
     star: 'Recommended',
     packs: {
@@ -183,6 +221,7 @@ const en: typeof mk = {
     module: 'Module',
     usersRow: 'Users',
     extraUser: 'Extra user',
+    extraUserShort: 'Extra user',
     included: 'Included',
     legendIncluded: 'included in the package',
     legendAddon: 'added on, per month',
@@ -228,3 +267,45 @@ const en: typeof mk = {
 }
 
 export const SITE: Record<Lang, typeof mk> = { mk, en }
+
+/** What a search engine and a shared link show for each page (review 2026-11-30: every page had
+ *  the same description, and titles like „Цени — SaldoDesk" named no product). The page's own
+ *  heading stays as it is; `title` gets „ — SaldoDesk" added by the layout. */
+export const SEO: Record<Lang, Record<'kako-raboti' | 'ceni' | 'pomosh' | 'kontakt', { title: string; description: string }>> = {
+  mk: {
+    'kako-raboti': {
+      title: 'Како работи програмата за фактури и залиха',
+      description: 'Фактура, залиха, плаќања, ДДВ-04 и извештаи во SaldoDesk: вистински екрани и кратко видео за секој чекор.',
+    },
+    ceni: {
+      title: 'Цени на програмата за фактури и залиха',
+      description: 'Три пакети и модули по избор. 30 дена бесплатно, без картичка; потоа плаќате по фактура.',
+    },
+    pomosh: {
+      title: 'Упатства: фактура, сторно, ДДВ-04, залиха',
+      description: 'Упатства за SaldoDesk чекор по чекор: фактура, сторно, аванс, залиха, плаќања, ДДВ-04 и подесувања.',
+    },
+    kontakt: {
+      title: 'Контакт',
+      description: 'Јавете се или пишете: ќе ви ја покажеме програмата SaldoDesk за 15 минути.',
+    },
+  },
+  en: {
+    'kako-raboti': {
+      title: 'How the invoicing and stock software works',
+      description: 'Invoices, stock, payments, VAT-04 and reports in SaldoDesk: real screens and a short video for every step.',
+    },
+    ceni: {
+      title: 'Pricing for the invoicing and stock software',
+      description: 'Three packages and modules to choose from. 30 days free, no card; after that you pay by invoice.',
+    },
+    pomosh: {
+      title: 'Guides: invoices, credit notes, VAT-04, stock',
+      description: 'Step-by-step SaldoDesk guides: invoices, credit notes, advances, stock, payments, VAT-04 and settings.',
+    },
+    kontakt: {
+      title: 'Contact',
+      description: 'Call or write to us: we’ll show you SaldoDesk in 15 minutes.',
+    },
+  },
+}

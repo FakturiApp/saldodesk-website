@@ -9,14 +9,16 @@ import type { Shot } from './shots'
 import type { Task } from './tasks/types'
 import type { AppIconName } from '../components/AppIcon.astro'
 import { taskById } from './tasks'
+import type { ModKey } from './site'
 
 type T = Record<Lang, string>
 export interface Hotspot { x: number; y: number; label: T }
 export interface Area {
   id: string
   icon: AppIconName
-  /** Not in every plan: which plan, or an add-on. */
-  plan?: T
+  /** The module this whole part of the app is, when it is not in every package. The badge's
+   *  words come from site.ts `moduleBadge`, like Цени's. */
+  module?: ModKey
   title: T
   intro: T
   screen: Shot & { hotspots: Hotspot[] }
@@ -24,10 +26,6 @@ export interface Area {
   tasks: string[]
 }
 
-const STD: T = { mk: 'Во планот Стандард и Про', en: 'In the Standard and Pro plans' }
-const PRO: T = { mk: 'Во планот Про', en: 'In the Pro plan' }
-const ADDON: T = { mk: 'Додаток', en: 'Add-on' }
-void STD
 
 
 export const AREAS: Area[] = [
@@ -153,7 +151,7 @@ export const AREAS: Area[] = [
     tasks: ['ddv-04', 'podnesena', 'promet', 'kupuvachi-proizvodi', 'sporedba'],
   },
   {
-    id: 'servis', icon: 'wrench', plan: ADDON,
+    id: 'servis', icon: 'wrench', module: 'service',
     title: { mk: 'Сервис', en: 'Service' },
     intro: {
       mk: "Поправки на уредите на клиентите, од прием до фактура.",
@@ -173,7 +171,7 @@ export const AREAS: Area[] = [
     tasks: ['servis-priem', 'servis-tabla', 'servis-naplata'],
   },
   {
-    id: 'iznajmuvanje', icon: 'printer', plan: ADDON,
+    id: 'iznajmuvanje', icon: 'printer', module: 'rentals',
     title: { mk: 'Изнајмување', en: 'Rentals' },
     intro: {
       mk: "Изнајмени машини, отчитувања на броилата и месечни фактури.",
@@ -193,7 +191,7 @@ export const AREAS: Area[] = [
     tasks: ['iznajmuvanje-novo', 'otchituvanja', 'iznajmuvanje-fakturi'],
   },
   {
-    id: 'otpad', icon: 'leaf', plan: PRO,
+    id: 'otpad', icon: 'leaf', module: 'waste',
     title: { mk: 'Отпад', en: 'Packaging' },
     intro: {
       mk: "Месечниот извештај за амбалажа, за ПАКОМАК или друг оператор.",
@@ -213,7 +211,7 @@ export const AREAS: Area[] = [
     tasks: ['vidovi-pakuvanje', 'otpad-izveshtaj'],
   },
   {
-    id: 'uvoz-izvoz', icon: 'globe', plan: PRO,
+    id: 'uvoz-izvoz', icon: 'globe', module: 'import_export',
     title: { mk: 'Увоз и извоз', en: 'Import and export' },
     intro: {
       mk: "Девизни фактури, трошоци на увозот и извозни фактури.",
@@ -233,7 +231,7 @@ export const AREAS: Area[] = [
     tasks: ['devizna-faktura', 'izvozna-faktura'],
   },
   {
-    id: 'veb-prodavnica', icon: 'store', plan: ADDON,
+    id: 'veb-prodavnica', icon: 'store', module: 'webpage',
     title: { mk: 'Веб-продавница', en: 'Online store' },
     intro: {
       mk: "Цените и залихата одат сами во вашата WooCommerce продавница.",

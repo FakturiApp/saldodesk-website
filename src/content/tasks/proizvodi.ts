@@ -1,5 +1,5 @@
 // Производи и залиха — the tasks. Flows: scripts/flows/proizvodi.mjs.
-import { STD, PRO, type Task } from './types'
+import type { Task } from './types'
 
 export const TASKS: Task[] = [
   {
@@ -35,7 +35,7 @@ export const TASKS: Task[] = [
       { mk: 'Кликнете „Додај во нарачка“.', en: 'Click "Add to order".' },
       { mk: 'Во „Листа за нарачка“ производот чека кај својот добавувач.', en: 'In the "Order list", the product waits under its supplier.' },
     ],
-    plan: PRO,
+    module: 'purchasing',
     help: ['niska-zaliha', 'lista-za-narachka'],
   },
   {
@@ -88,7 +88,7 @@ export const TASKS: Task[] = [
       { mk: 'Кога ќе стигне, на преносот кликнете „Прими“.', en: 'When it arrives, click "Receive" on the transfer.' },
       { mk: 'Проверете колку стигнало и кликнете „Прими“.', en: 'Check how much arrived and click "Receive".' },
     ],
-    plan: STD,
+    module: 'warehouse',
     help: ['prenos-megju-magacini', 'magacini'],
   },
   {
@@ -107,7 +107,7 @@ export const TASKS: Task[] = [
       { mk: 'Кликнете „Издади“.', en: 'Click "Issue".' },
       { mk: 'Кликнете на серискиот број: се гледа каде е уредот.', en: 'Click a serial number to see where the device is.' },
     ],
-    plan: STD,
+    module: 'warehouse',
     help: ['seriski-broevi', 'vnesi-priemnica'],
   },
 ]

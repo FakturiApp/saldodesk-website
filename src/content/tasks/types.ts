@@ -4,6 +4,7 @@
 // scripts/flows/<area>.mjs one for one; the videos are public/rec/<lang>/<task id>/<n>.webm.
 
 import type { Lang } from '../../i18n/ui'
+import type { ModKey } from '../site'
 
 export type T = Record<Lang, string>
 
@@ -21,11 +22,10 @@ export interface Task {
   intro: T
   /** 3–6 steps, each ONE visible action, ≤ 14 words. */
   steps: T[]
-  /** Only when not in every plan (and not already said by the area). */
-  plan?: T
+  /** The module it needs, when that module is not in every package (and the area does not
+   *  already say so). The badge's words come from site.ts `moduleBadge`, like Цени's. */
+  module?: ModKey
   /** 1–3 wiki slugs (src/content/help/<slug>.md) to read more. */
   help: string[]
 }
 
-export const STD: T = { mk: 'Во планот Стандард и Про', en: 'In the Standard and Pro plans' }
-export const PRO: T = { mk: 'Во планот Про', en: 'In the Pro plan' }

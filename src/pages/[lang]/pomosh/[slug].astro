@@ -5,8 +5,8 @@ import { getCollection, render } from 'astro:content'
 import Base from '../../../layouts/Base.astro'
 import Arrow from '../../../components/Arrow.astro'
 import { HELP_TOPICS, planBadge } from '../../../content/helpMeta'
-import { HELP_COPY, helpArticles } from '../../../content/helpCopy'
-import { LANGS, type Lang, pageHref } from '../../../i18n/ui'
+import { HELP_COPY, articleDescription, helpArticles } from '../../../content/helpCopy'
+import { LANGS, type Lang, pageHref, signupUrl } from '../../../i18n/ui'
 
 export async function getStaticPaths() {
   const all = await getCollection('help')
@@ -23,8 +23,21 @@ const topic = HELP_TOPICS.find((x) => x.key === a.data.topic)
 const badge = planBadge(lang, a.id, a.data.module)
 const home = pageHref(lang, 'pomosh')
 const textLang = a.translated ? lang : 'mk'
+const description = articleDescription(a.entry.body) ?? C.describe(a.data.title)
+const site = Astro.site ?? new URL('https://saldodesk.mk')
+/** Помош › topic › article, for search results (schema.org BreadcrumbList). */
+const crumbs = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: C.title, item: new URL(home, site).href },
+    { '@type': 'ListItem', position: 2, name: topic?.name[lang] ?? C.title, item: new URL(`${home}#${a.data.topic}`, site).href },
+    { '@type': 'ListItem', position: 3, name: a.data.title, item: new URL(`${home}${a.id}/`, site).href },
+  ],
+})
 ---
-<Base lang={lang} page="pomosh" subpath={`pomosh/${a.id}/`} canonicalLang={a.translated ? undefined : 'mk'} title={a.data.title} description={C.describe(a.data.title)}>
+<Base lang={lang} page="pomosh" subpath={`pomosh/${a.id}/`} canonicalLang={a.translated ? undefined : 'mk'} title={a.data.title} description={description}>
+  <script is:inline type="application/ld+json" slot="head" set:html={crumbs} />
   <article class="wrap grid gap-10 pt-12 pb-16 md:pt-16 lg:grid-cols-[1fr_20rem]">
     <div class="min-w-0">
       <nav aria-label={C.crumbs} class="flex flex-wrap items-center gap-2 text-sm text-mut max-md:-my-2.5">
@@ -52,6 +65,13 @@ const textLang = a.translated ? lang : 'mk'
           </ul>
         </div>
       )}
+      {/* Someone reading how to do a thing is close to wanting it done (review 2026-11-30: the
+          wiki's 264 pages ended with „Контакт" and no way to try the program). */}
+      <div class="card p-6" data-wiki-trial>
+        <p class="font-bold">{C.tryTitle}</p>
+        <p class="mt-1 text-[0.9375rem] text-mut">{C.tryText}</p>
+        <a href={signupUrl(lang)} class="pill pill-accent pill-sm mt-4" data-event="cta_trial_click" data-section="wiki"><span>{C.tryCta}</span><span class="pill-arrow"><Arrow /></span></a>
+      </div>
       <div class="card p-6">
         <p class="font-bold">{C.notFound}</p>
         <p class="mt-1 text-[0.9375rem] text-mut">{C.notFoundText}</p>

@@ -34,7 +34,7 @@ export type Page = (typeof PAGES)[number]
 export const NAV: Page[] = ['kako-raboti', 'ceni', 'pomosh', 'kontakt']
 
 const mk = {
-  'site.title': 'SaldoDesk — програма за фактури, залиха и долгови',
+  'site.title': 'Програма за фактури, залиха и ДДВ — SaldoDesk',
   'site.description':
     'Фактури, залиха, долгови и ДДВ за македонски фирми. Работи во прелистувач. 30 дена бесплатно.',
   'skip': 'Прескокни до содржината',
@@ -72,7 +72,7 @@ const mk = {
 }
 
 const en: typeof mk = {
-  'site.title': 'SaldoDesk — invoices, stock and debts in one program',
+  'site.title': 'Invoicing, stock and VAT software for North Macedonia — SaldoDesk',
   'site.description':
     'Invoices, stock, debts and VAT for businesses in North Macedonia. Runs in your browser. Free for 30 days.',
   'skip': 'Skip to content',

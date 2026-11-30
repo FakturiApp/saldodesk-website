@@ -20,4 +20,6 @@ const C = SITE[lang].cta
 
 <style>
   .cta-night { background: #0d1220; color: #eef1f7; }
+  /* On the night page the night band would melt into it (review 2026-11-30): a mint edge. */
+  :global(html[data-theme='dark']) .cta-night { background: var(--surface); box-shadow: inset 0 0 0 2px var(--accent); }
 </style>

@@ -4,7 +4,7 @@ import Base from '../../layouts/Base.astro'
 import Icon from '../../components/Icon.astro'
 import Todo from '../../components/Todo.astro'
 import PageHead from '../../components/PageHead.astro'
-import { SITE } from '../../content/site'
+import { SEO, SITE } from '../../content/site'
 import { LANGS, type Lang, useT } from '../../i18n/ui'
 
 export function getStaticPaths() {
@@ -20,7 +20,7 @@ const WAYS = [
   { icon: 'history', t: C.hours, v: C.todoHours },
 ]
 ---
-<Base lang={lang} page="kontakt" title={C.title}>
+<Base lang={lang} page="kontakt" title={SEO[lang].kontakt.title} description={SEO[lang].kontakt.description}>
   <PageHead title={C.title} text={C.text} />
   <section class="wrap grid gap-5 pb-20 lg:grid-cols-[1.3fr_1fr]">
     <ul class="card space-y-6 p-7 md:p-10">

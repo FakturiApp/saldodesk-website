@@ -60,7 +60,14 @@ Their output is committed, so nobody who only builds the site needs the app.
   still blocks indexing, and a build with no sitemap). It is not in CI — until launch it fails.
 - **Short, plain words** (owner 2026-11-26): no slogans, no translated idioms.
 - **No third-party requests.** Fonts are self-hosted, and there are no external scripts.
-- **`robots.txt` blocks indexing** until launch.
+- **`robots.txt` blocks indexing** until launch. The sitemap (`src/pages/sitemap.xml.ts`) is built
+  already; at launch robots.txt gets `Allow: /` and `Sitemap: https://saldodesk.mk/sitemap.xml`.
+- **Which package has what is said in ONE place**: `MODULES` in `src/content/site.ts`. Цени, the
+  badges on „Како работи" and on every wiki article all read it (`moduleBadge`); move a module by
+  editing its `in` list (review 2026-11-30: three lists had drifted apart).
+- **The offer is a promise the app must keep.** `OFFER_CONFIRMED` in `src/content/site.ts` stays
+  `false` until the owner has checked each claim in `OFFER_CLAIMS` against the app; until then every
+  page carries a marker and `npm run check:launch` refuses the build, listing the claims.
 
 ## Status
 

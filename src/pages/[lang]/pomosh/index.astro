@@ -6,6 +6,7 @@ import Arrow from '../../../components/Arrow.astro'
 import BackToTop from '../../../components/BackToTop.astro'
 import { HELP_TOPICS } from '../../../content/helpMeta'
 import { HELP_COPY, helpArticles } from '../../../content/helpCopy'
+import { SEO } from '../../../content/site'
 import { LANGS, type Lang, pageHref } from '../../../i18n/ui'
 
 export function getStaticPaths() {
@@ -17,7 +18,7 @@ const all = (await helpArticles(lang)).sort((a, b) => a.data.title.localeCompare
 const groups = HELP_TOPICS.map((g) => ({ key: g.key, name: g.name[lang], items: all.filter((a) => a.data.topic === g.key) })).filter((g) => g.items.length)
 const href = (id: string) => `${pageHref(lang, 'pomosh')}${id}/`
 ---
-<Base lang={lang} page="pomosh" title={C.title}>
+<Base lang={lang} page="pomosh" title={SEO[lang].pomosh.title} description={SEO[lang].pomosh.description}>
   <section class="relative overflow-hidden">
     <div class="glow -right-32 -top-24 h-[28rem] w-[28rem]" style="background:var(--glow-a)" aria-hidden="true"></div>
     <div class="wrap relative pt-14 pb-8 md:pt-20">
@@ -35,7 +36,7 @@ const href = (id: string) => `${pageHref(lang, 'pomosh')}${id}/`
   <section class="wrap pb-16">
     <nav aria-label={C.topics} class="mb-10 flex flex-wrap gap-2" data-help-topics>
       {groups.map((g) => (
-        <a href={`#${g.key}`} class="rounded-full border border-line bg-surface px-4 py-2 text-sm font-semibold text-mut hover:border-tx hover:text-tx">{g.name} <span class="text-xs">{g.items.length}</span></a>
+        <a href={`#${g.key}`} class="inline-flex min-h-11 items-center gap-1 rounded-full border border-line bg-surface px-4 py-2 text-sm font-semibold text-mut hover:border-tx hover:text-tx">{g.name} <span class="text-xs">{g.items.length}</span></a>
       ))}
     </nav>
     <div class="columns-1 gap-5 md:columns-2 xl:columns-3">
@@ -45,7 +46,7 @@ const href = (id: string) => `${pageHref(lang, 'pomosh')}${id}/`
           <ul class="mt-4 space-y-1">
             {g.items.map((a) => (
               <li data-help-item data-text={`${a.data.title} ${g.name}`}>
-                <a href={href(a.id)} class="group flex items-start gap-2 rounded-xl px-2 py-1.5 text-[0.9375rem] leading-snug hover:bg-surface-2">
+                <a href={href(a.id)} class="group flex min-h-11 items-start gap-2 rounded-xl px-2 py-2.5 text-[0.9375rem] leading-snug hover:bg-surface-2">
                   <span class="flex-1" lang={a.translated ? undefined : 'mk'}>{a.data.title}</span>
                   <span class="mt-0.5 text-mut opacity-0 transition group-hover:opacity-100"><Arrow /></span>
                 </a>

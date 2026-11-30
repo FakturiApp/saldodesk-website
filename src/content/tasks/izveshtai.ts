@@ -1,5 +1,5 @@
 // Извештаи — the tasks. Flows: scripts/flows/izveshtai.mjs.
-import { STD, type Task } from './types'
+import type { Task } from './types'
 
 export const TASKS: Task[] = [
   {
@@ -69,7 +69,6 @@ export const TASKS: Task[] = [
       { mk: 'Кликнете „Категорија“ за збир по категорија.', en: 'Click "Category" for totals by category.' },
       { mk: 'Кликнете „Извези во Excel“ за истата листа.', en: 'Click "Export to Excel" for the same list.' },
     ],
-    plan: { mk: 'Извештајот „Купувачи“: во планот Стандард и Про', en: 'The Customers report: Standard and Pro plans' },
     help: ['izveshtaj-kupuvachi', 'izveshtaj-proizvodi'],
   },
   {
@@ -88,7 +87,6 @@ export const TASKS: Task[] = [
       { mk: 'Долу се купувачите и производите што најмногу пораснале и паднале.', en: 'Below are the customers and products that grew and fell the most.' },
       { mk: 'Кликнете „Извези во Excel“ за истата споредба.', en: 'Click "Export to Excel" for the same comparison.' },
     ],
-    plan: STD,
     help: ['sporedba-na-periodi', 'izveshtaj-po-period'],
   },
 ]

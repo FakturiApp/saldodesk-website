@@ -1,5 +1,5 @@
 // Документи (3) — the tasks. Flows: scripts/flows/dokumenti-3.mjs.
-import { STD, type Task } from './types'
+import type { Task } from './types'
 
 export const TASKS: Task[] = [
   {
@@ -69,7 +69,6 @@ export const TASKS: Task[] = [
       { mk: 'Под „Ставки“ изберете производ.', en: 'Under "Lines", choose a product.' },
       { mk: 'Кликнете „Зачувај“.', en: 'Click "Save".' },
     ],
-    plan: STD,
     help: ['povtoruvachki-fakturi', 'nacrt-ili-izdadena'],
   },
 ]

@@ -4,6 +4,7 @@ import Header from '../components/Header.astro'
 import Footer from '../components/Footer.astro'
 import MobileCta from '../components/MobileCta.astro'
 import { LANGS, type Lang, type Page, useT, pageHref } from '../i18n/ui'
+import { OFFER_CLAIMS, OFFER_CONFIRMED, SITE } from '../content/site'
 
 interface Props {
   lang: Lang
@@ -15,8 +16,10 @@ interface Props {
   subpath?: string
   /** The language whose copy search engines should index (the wiki is Macedonian text). */
   canonicalLang?: Lang
+  /** A page no search engine should list (the 404): no canonical, no language links. */
+  noindex?: boolean
 }
-const { lang, page, title, description, subpath, canonicalLang } = Astro.props
+const { lang, page, title, description, subpath, canonicalLang, noindex = false } = Astro.props
 const t = useT(lang)
 const site = Astro.site ?? new URL('https://saldodesk.mk')
 const fullTitle = title ? `${title} — SaldoDesk` : t('site.title')
@@ -31,9 +34,11 @@ const canonical = new URL(hrefFor(canonicalLang ?? lang), site).href
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>{fullTitle}</title>
     <meta name="description" content={desc} />
-    <link rel="canonical" href={canonical} />
-    {!canonicalLang && LANGS.map((l) => <link rel="alternate" hreflang={l} href={new URL(hrefFor(l), site).href} />)}
-    {!canonicalLang && <link rel="alternate" hreflang="x-default" href={new URL(hrefFor('mk'), site).href} />}
+    {noindex && <meta name="robots" content="noindex" />}
+    {!noindex && <link rel="canonical" href={canonical} />}
+    {!noindex && !canonicalLang && LANGS.map((l) => <link rel="alternate" hreflang={l} href={new URL(hrefFor(l), site).href} />)}
+    {!noindex && !canonicalLang && <link rel="alternate" hreflang="x-default" href={new URL(hrefFor('mk'), site).href} />}
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta name="theme-color" content="#0d1220" media="(prefers-color-scheme: dark)" />
     <meta name="theme-color" content="#f5ebd3" media="(prefers-color-scheme: light)" />
@@ -53,7 +58,14 @@ const canonical = new URL(hrefFor(canonicalLang ?? lang), site).href
     <meta property="og:description" content={desc} />
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content={{ mk: 'mk_MK', en: 'en_US' }[lang]} />
-    <meta property="og:image" content={new URL('/shots/pochetna.webp', site).href} />
+    {/* 1200x630 JPEG, the size Facebook, Viber and LinkedIn draw whole (scripts/crop-shots.mjs). */}
+    <meta property="og:image" content={new URL(`/og/${lang}.jpg`, site).href} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={SITE[lang].home.alt} />
+    <meta name="twitter:card" content="summary_large_image" />
+    {!OFFER_CONFIRMED && <meta name="sd-offer-unconfirmed" content={OFFER_CLAIMS.join(' | ')} data-offer-unconfirmed />}
+    <slot name="head" />
   </head>
   <body class="flex min-h-dvh flex-col">
     <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded-lg focus:bg-surface focus:px-4 focus:py-2 focus:shadow">{t('skip')}</a>

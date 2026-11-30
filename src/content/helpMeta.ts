@@ -1,5 +1,6 @@
 // How the wiki groups and labels the app's help articles, in both languages.
 import type { Lang } from '../i18n/ui'
+import { MODULES, joinPackNames, moduleBadge, type ModKey } from './site'
 
 /** The `topic` of an article → its heading on the wiki, in the app's order. */
 export const HELP_TOPICS: { key: string; name: Record<Lang, string> }[] = [
@@ -18,30 +19,23 @@ export const HELP_TOPICS: { key: string; name: Record<Lang, string> }[] = [
   { key: 'webpage', name: { mk: 'Веб-продавница', en: 'Online store' } },
 ]
 
-const STD = { mk: 'Во планот Стандард и Про', en: 'In the Standard and Pro plans' }
-const PRO = { mk: 'Во планот Про', en: 'In the Pro plan' }
-const ADDON = { mk: 'Додаток за секој план', en: 'Add-on for any plan' }
-
-/** The app's module code → which plan or add-on has it (brief 04 §2). */
-const MODULE_BADGE: Record<string, Record<Lang, string>> = {
-  warehouse: STD, import_export: PRO, waste: PRO, finance: PRO, purchasing: PRO,
-  webpage: ADDON, service: ADDON, rentals: ADDON,
+/** Articles about a module whose own `module` field is empty (the app files them under the
+ *  core): the module the website sells them in. */
+const SLUG_MODULE: Record<string, ModKey> = {
+  'prenos-megju-magacini': 'warehouse', 'magacini-i-vraboteni': 'warehouse', 'seriski-broevi': 'warehouse',
 }
 
-/** Core functions the owner moved to Стандард (16.11) — their articles say module: null. */
-const STANDARD_SLUGS = new Set([
-  'sporedi', 'povtoruvachki-fakturi', 'polinja', 'sporedba-na-periodi', 'bavni-proizvodi', 'izveshtaj-kupuvachi',
-  'prenos-megju-magacini', 'magacini-i-vraboteni', 'seriski-broevi',
-])
-
-/** Articles whose answer differs by plan, said in their own words. */
-const OWN_BADGE: Record<string, Record<Lang, string>> = {
-  'partner-kreditni-limit': { mk: 'Предупредувањето: секој план · блокадата: план Про', en: 'The warning: every plan · the block: Pro plan' },
-}
-
-/** The badge an article wears: which plan or add-on has what it describes. */
+/** The badge an article wears: which package or add-on has what it describes — the words Цени
+ *  uses, from the one list (site.ts `MODULES` / `moduleBadge`). Until 30.11 the wiki kept its own
+ *  copy, and it said „Про" for Набавки and „Стандард" for recurring invoices while Цени said
+ *  otherwise (review 2026-11-30). */
 export function planBadge(lang: Lang, slug: string, module: string | null | undefined): string | null {
-  if (OWN_BADGE[slug]) return OWN_BADGE[slug][lang]
-  if (STANDARD_SLUGS.has(slug)) return STD[lang]
-  return module && MODULE_BADGE[module] ? MODULE_BADGE[module][lang] : null
+  if (slug === 'partner-kreditni-limit') {
+    const finance = MODULES.find((m) => m.key === 'finance')!
+    return lang === 'mk'
+      ? `Предупредувањето: во секој пакет · блокадата: ${joinPackNames(finance.in, lang)}`
+      : `The warning: every package · the block: ${joinPackNames(finance.in, lang)}`
+  }
+  const key = SLUG_MODULE[slug] ?? (module as ModKey | null | undefined)
+  return key && MODULES.some((m) => m.key === key) ? moduleBadge(key, lang) : null
 }

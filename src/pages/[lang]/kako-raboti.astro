@@ -10,7 +10,7 @@ import PageHead from '../../components/PageHead.astro'
 import CtaBand from '../../components/CtaBand.astro'
 import AppIcon from '../../components/AppIcon.astro'
 import ScreenExplorer from '../../components/ScreenExplorer.astro'
-import { SITE } from '../../content/site'
+import { SEO, SITE, moduleBadge } from '../../content/site'
 import { AREAS, tasksOf } from '../../content/areas'
 import { shotSrc } from '../../content/shots'
 import TaskCard from '../../components/TaskCard.astro'
@@ -25,7 +25,7 @@ const K = SITE[lang].kako
 const help = new Map((await helpArticles(lang)).map((a) => [a.id, a.data.title]))
 const labels = { steps: K.steps, more: K.more, next: K.next, replay: K.replay }
 ---
-<Base lang={lang} page="kako-raboti" title={K.title}>
+<Base lang={lang} page="kako-raboti" title={SEO[lang]['kako-raboti'].title} description={SEO[lang]['kako-raboti'].description}>
   <PageHead title={K.title} text={K.text} />
 
   <!-- Every part of the app, with its own symbol: the page's index. -->
@@ -88,7 +88,7 @@ const labels = { steps: K.steps, more: K.more, next: K.next, replay: K.replay }
         <span class="grid h-12 w-12 place-items-center rounded-2xl bg-accent text-accent-ink"><AppIcon name={a.icon} /></span>
         <div>
           <h2 class="flex flex-wrap items-center gap-3 text-3xl md:text-[2.5rem]">{a.title[lang]}
-            {a.plan && <a href={pageHref(lang, 'ceni')} class="rounded-full bg-hi px-3 py-1 text-sm font-bold text-hi-ink">{a.plan[lang]}</a>}
+            {a.module && moduleBadge(a.module, lang) && <a href={pageHref(lang, 'ceni')} class="rounded-full bg-hi px-3 py-1 text-sm font-bold text-hi-ink">{moduleBadge(a.module, lang)}</a>}
           </h2>
           <p class="mt-1 max-w-3xl text-base text-mut md:text-lg">{a.intro[lang]}</p>
         </div>
@@ -104,7 +104,7 @@ const labels = { steps: K.steps, more: K.more, next: K.next, replay: K.replay }
         <div class="mt-10 md:mt-14">
           <h3 class="text-sm font-bold uppercase tracking-wide text-mut">{K.tasks}</h3>
           <div class="mt-4 space-y-4 md:mt-5 md:space-y-6">
-            {tasksOf(a).map((f) => <TaskCard task={f} lang={lang} help={help} areaPlan={a.plan} labels={labels} />)}
+            {tasksOf(a).map((f) => <TaskCard task={f} lang={lang} help={help} areaModule={a.module} labels={labels} />)}
           </div>
         </div>
       )}

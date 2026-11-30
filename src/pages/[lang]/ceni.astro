@@ -9,7 +9,7 @@ import Icon from '../../components/Icon.astro'
 import Todo from '../../components/Todo.astro'
 import PageHead from '../../components/PageHead.astro'
 import CtaBand from '../../components/CtaBand.astro'
-import { EXTRA_USER, MODULES, PACKS, SITE, YEAR_MONTHS, type PackKey } from '../../content/site'
+import { EXTRA_USER, MODULES, PACKS, SEO, SITE, YEAR_MONTHS, joinPackNames, type PackKey } from '../../content/site'
 import { CURRENCY, LANGS, type Lang, fmtNum, signupUrl, useT } from '../../i18n/ui'
 
 export function getStaticPaths() {
@@ -21,11 +21,7 @@ const P = SITE[lang].prices
 const cur = CURRENCY[lang]
 const n = (v: number) => fmtNum(lang, v)
 
-/** „А", „А и Б", „А, Б и В" — package names joined the way people say them. */
-const joinNames = (keys: PackKey[]) => {
-  const names = keys.map((k) => P.packs[k].name)
-  return names.length < 2 ? names.join('') : `${names.slice(0, -1).join(', ')}${P.and}${names[names.length - 1]}`
-}
+const joinNames = (keys: PackKey[]) => joinPackNames(keys, lang)
 const core = MODULES.find((m) => m.key === 'core')!
 const extras = MODULES.filter((m) => m.key !== 'core')
 /** Where a module stands: which packages hold it, and for which it is an add-on. */
@@ -38,7 +34,7 @@ const standing = (m: (typeof MODULES)[number]) => {
   return { inText, addonText }
 }
 ---
-<Base lang={lang} page="ceni" title={P.title}>
+<Base lang={lang} page="ceni" title={SEO[lang].ceni.title} description={SEO[lang].ceni.description}>
   <PageHead title={P.title} text={P.text}>
     <p class="mt-3"><Todo lang={lang}>{P.todo}</Todo></p>
   </PageHead>
@@ -69,6 +65,7 @@ const standing = (m: (typeof MODULES)[number]) => {
                 <span class="price-month plan-mut ml-1 text-sm text-mut">{P.perMonth}</span>
                 <span class="price-year plan-mut ml-1 text-sm text-mut">{P.perYear}</span>
               </p>
+              <p class="price-year plan-mut mt-2 text-sm text-mut num">{P.yearAsMonth(n(Math.round((p.monthly * YEAR_MONTHS) / 12)))}</p>
               <p class="plan-mut mt-2 flex items-center gap-2 text-sm text-mut"><Icon name="users" class="h-4 w-4" />{P.users(p.users)}</p>
 
               <p class="plan-mut mt-6 border-t border-current/15 pt-5 text-xs font-bold tracking-wide text-mut uppercase">{P.includes}</p>
@@ -80,7 +77,7 @@ const standing = (m: (typeof MODULES)[number]) => {
                   </li>
                 ))}
               </ul>
-              {more > 0 && <a href="#moduli" class="plan-mut mt-4 self-start text-sm font-semibold text-mut underline decoration-dotted underline-offset-4 hover:text-tx">{P.canAdd(more)}</a>}
+              {more > 0 && <a href="#moduli" class="plan-mut mt-2 inline-flex min-h-11 items-center self-start text-sm font-semibold text-mut underline decoration-dotted underline-offset-4 hover:text-tx">{P.canAdd(more)}</a>}
               <span class="flex-1" aria-hidden="true"></span>
               <a href={signupUrl(lang)} class:list={['pill mt-7 justify-between', p.star ? 'pill-accent' : 'pill-solid']} data-event="cta_trial_click" data-section={`plan-${p.key}`}>
                 <span>{t('cta.trial')}</span><span class="pill-arrow"><Arrow /></span>
@@ -100,10 +97,10 @@ const standing = (m: (typeof MODULES)[number]) => {
         <table class="compare w-full table-fixed border-collapse text-left text-sm sm:table-auto sm:text-[0.9375rem]">
           <thead>
             <tr>
-              <th scope="col" class="first-col w-[36%] px-3 py-4 text-sm font-bold text-mut sm:w-auto sm:px-6">{P.module}</th>
+              <th scope="col" class="first-col w-[36%] px-3 py-4 text-sm font-bold text-mut max-[359px]:w-[41%] max-[359px]:px-2 sm:w-auto sm:px-6">{P.module}</th>
               {PACKS.map((p) => (
                 <th scope="col" class:list={['px-1 py-4 text-center align-bottom sm:px-3', p.star && 'star-col']}>
-                  <span class="block text-[0.75rem] font-extrabold tracking-tight sm:text-base sm:tracking-normal">{P.packs[p.key].name}</span>
+                  <span class="block text-[0.875rem] leading-tight font-extrabold tracking-tight sm:text-base sm:tracking-normal">{P.packs[p.key].name}</span>
                   <span class="num hidden text-sm font-semibold text-mut sm:block">
                     <span class="price-month">{n(p.monthly)}</span><span class="price-year">{n(p.monthly * YEAR_MONTHS)}</span> {cur}
                   </span>
@@ -134,7 +131,7 @@ const standing = (m: (typeof MODULES)[number]) => {
                     {m.in.includes(p.key)
                       ? <span class="tick" title={P.included}><Icon name="check" class="h-4 w-4" /><span class="sr-only">{P.included}</span></span>
                       : m.addon != null
-                        ? <span class="addon num">+{n(m.addon)}</span>
+                        ? <span class="addon num">+{n(m.addon)}<span class="addon-unit">{P.perMonthShort}</span></span>
                         : <span class="text-mut">—</span>}
                   </td>
                 ))}
@@ -142,9 +139,9 @@ const standing = (m: (typeof MODULES)[number]) => {
             ))}
             <tr>
               <th scope="row" class="first-col px-3 py-3.5 font-semibold sm:px-6">
-                <span class="flex items-center gap-3"><span class="mod-tile"><Icon name="plus" class="h-[1.15rem] w-[1.15rem]" /></span>{P.extraUser}</span>
+                <span class="flex items-center gap-3"><span class="mod-tile"><Icon name="plus" class="h-[1.15rem] w-[1.15rem]" /></span><span class="max-sm:hidden">{P.extraUser}</span><span class="sm:hidden">{P.extraUserShort}</span></span>
               </th>
-              {PACKS.map((p) => <td class:list={['px-1 py-3.5 text-center sm:px-3', p.star && 'star-col']}><span class="addon num">+{n(EXTRA_USER)}</span></td>)}
+              {PACKS.map((p) => <td class:list={['px-1 py-3.5 text-center sm:px-3', p.star && 'star-col']}><span class="addon num">+{n(EXTRA_USER)}<span class="addon-unit">{P.perMonthShort}</span></span></td>)}
             </tr>
           </tbody>
         </table>
@@ -232,6 +229,8 @@ const standing = (m: (typeof MODULES)[number]) => {
   [data-plans][data-period='year'] [data-set-period='year'] { background: var(--tx); color: var(--bg); }
   /* The recommended plan is the night card in both themes. */
   .plan-star { background: #0d1220; color: #eef1f7; box-shadow: var(--shadow); }
+  /* On the night page the night card would melt into it: a mint edge keeps it a card. */
+  :global(html[data-theme='dark']) .plan-star { background: var(--surface); box-shadow: 0 0 0 2px var(--accent), var(--shadow); }
   .plan-star .plan-mut { color: #a6b0c3; }
   .plan-star .plan-tick { color: #3fe0ad; }
 
@@ -260,8 +259,11 @@ const standing = (m: (typeof MODULES)[number]) => {
   .addon {
     display: inline-block; border-radius: 999px; padding: 0.2rem 0.6rem;
     border: 1px dashed var(--line); background: var(--surface-2);
-    font-size: 0.8125rem; font-weight: 700; white-space: nowrap;
+    font-size: 0.875rem; font-weight: 700; white-space: nowrap;
   }
+  .addon-unit { font-weight: 600; opacity: 0.75; }
+  /* At 320 px three price chips and a long module name share one row: the unit goes. */
+  @media (max-width: 359px) { .compare .addon-unit { display: none; } .compare .addon { padding: 0.2rem 0.4rem; } }
 
   /* Where a module stands. */
   .chip-in {
