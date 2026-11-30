@@ -31,8 +31,8 @@ const CHROME = process.env.SHOTS_CHROME
   ?? (existsSync('C:/Program Files/Google/Chrome/Application/chrome.exe') ? 'C:/Program Files/Google/Chrome/Application/chrome.exe' : PW_CHROMIUM)
 const { chromium } = require('playwright-core')
 
-export const APP = 'http://localhost:5170'   // the audit copy of the app (data/mobile-audit.db)
-export const SITE = 'http://localhost:4321'  // the website dev server
+export const APP = process.env.PHONE_AUDIT_APP ?? 'http://localhost:5170'   // the audit copy of the app (data/mobile-audit.db)
+export const SITE = process.env.PHONE_AUDIT_SITE ?? 'http://localhost:4321'  // the website dev server
 export const SHOTS = path.join(import.meta.dirname, 'shots')
 mkdirSync(SHOTS, { recursive: true })
 

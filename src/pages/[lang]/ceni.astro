@@ -100,10 +100,10 @@ const standing = (m: (typeof MODULES)[number]) => {
         <table class="compare w-full table-fixed border-collapse text-left text-sm sm:table-auto sm:text-[0.9375rem]">
           <thead>
             <tr>
-              <th scope="col" class="first-col w-[40%] px-3 py-4 text-sm font-bold text-mut sm:w-auto sm:px-6">{P.module}</th>
+              <th scope="col" class="first-col w-[36%] px-3 py-4 text-sm font-bold text-mut sm:w-auto sm:px-6">{P.module}</th>
               {PACKS.map((p) => (
                 <th scope="col" class:list={['px-1 py-4 text-center align-bottom sm:px-3', p.star && 'star-col']}>
-                  <span class="block text-[0.8125rem] font-extrabold sm:text-base">{P.packs[p.key].name}</span>
+                  <span class="block text-[0.75rem] font-extrabold tracking-tight sm:text-base sm:tracking-normal">{P.packs[p.key].name}</span>
                   <span class="num hidden text-sm font-semibold text-mut sm:block">
                     <span class="price-month">{n(p.monthly)}</span><span class="price-year">{n(p.monthly * YEAR_MONTHS)}</span> {cur}
                   </span>
