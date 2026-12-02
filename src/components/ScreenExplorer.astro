@@ -27,7 +27,7 @@ const PAN = 1000 // px the screen is drawn at on a phone: the app's own text at 
       ))}
     </AppShot>
     <button type="button" data-minimap aria-hidden="true" tabindex="-1"
-            class="minimap absolute right-2.5 bottom-2.5 w-[6.5rem] overflow-hidden rounded-lg border-2 border-white bg-white shadow-lg md:hidden"
+            class="minimap absolute right-2.5 bottom-2.5 w-[6.5rem] overflow-hidden rounded-lg border-2 border-white bg-white shadow-lg max-[359px]:w-[5rem] md:hidden"
             style={`aspect-ratio:${w}/${h}`}>
       <img src={src} alt="" width={w} height={h} loading="lazy" decoding="async" class="block h-full w-full" draggable="false" />
       <span data-minimap-rect class="absolute rounded-[2px] border-2 border-[#3fe0ad] bg-[#3fe0ad]/20"></span>
@@ -44,9 +44,11 @@ const PAN = 1000 // px the screen is drawn at on a phone: the app's own text at 
         <button type="button" data-phone-prev aria-label={t('spot.prev')} class="grid h-12 w-12 shrink-0 place-items-center rounded-full border border-line text-tx active:bg-surface-2">
           <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
         </button>
+        {/* Each dot's button takes its share of the row, up to 44 px wide: at 14 px a thumb
+            hit its neighbour (review 2026-11-30). The drawn dot stays small. */}
         <div class="flex min-w-0 flex-1 items-center justify-center">
           {spots.map((_, i) => (
-            <button type="button" data-dot={i} aria-label={`${i + 1} ${t('spot.of')} ${spots.length}`} class="grid h-11 place-items-center px-[3px]">
+            <button type="button" data-dot={i} aria-label={`${i + 1} ${t('spot.of')} ${spots.length}`} class="grid h-11 max-w-11 min-w-[0.875rem] flex-1 place-items-center px-[3px]">
               <span class="dot block h-2 rounded-full bg-line transition-all"></span>
             </button>
           ))}
