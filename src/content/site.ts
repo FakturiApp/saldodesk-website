@@ -15,6 +15,23 @@ export const PACKS: { key: PackKey; monthly: number; users: number; star?: boole
 ]
 export const EXTRA_USER = 150
 
+/** The till (owner 04.12): SaldoDesk Каса, the touch till — its own app, for a shop or a
+ *  café — and SaldoDesk Complete, Стандард with the till. In the app: backend/editions.py
+ *  (`kasa_shop` / `kasa_cafe`, and `complete` = Стандард's modules + the whole till).
+ *  Every line the cards say must stay true of the app. Example prices, like PACKS. */
+export type TillKey = 'kasa' | 'complete'
+export const TILL: { key: TillKey; monthly: number; icon: 'receipt' | 'store' }[] = [
+  { key: 'kasa', monthly: 500, icon: 'receipt' },
+  { key: 'complete', monthly: 1200, icon: 'store' },
+]
+/** What Complete costs against Стандард and Каса bought apart. */
+export function completeSaving(): { apart: number; saved: number } {
+  const standard = PACKS.find((p) => p.key === 'standard')!.monthly
+  const kasa = TILL.find((x) => x.key === 'kasa')!.monthly
+  const complete = TILL.find((x) => x.key === 'complete')!.monthly
+  return { apart: standard + kasa, saved: standard + kasa - complete }
+}
+
 /** The app's modules (backend/module_catalog.py; Brother is not sold on the site).
  *  `in` = the packages that include it; with any other package it can be added for
  *  `addon` a month. TO MOVE A MODULE BETWEEN PACKAGES, EDIT ITS `in` LIST: the package
@@ -145,6 +162,37 @@ const mk = {
       service: { name: 'Сервис', who: 'Кога поправате апарати', lines: ['Машините на купувачите', 'Сервисни налози во работилница и на терен', 'Понуди и фактурирање', 'Приговори'] },
       rentals: { name: 'Изнајмување', who: 'Кога изнајмувате копири и печатачи', lines: ['Договори за изнајмување', 'Читања на броилата', 'Месечно фактурирање'] },
     } as Record<ModKey, ModText>,
+    till: {
+      title: 'За продавница, кафуле и ресторан',
+      text: 'SaldoDesk Каса е каса на допир — своја програма. Ја користите сама, или заедно со канцеларијата во SaldoDesk Complete.',
+      kasa: {
+        name: 'SaldoDesk Каса',
+        who: 'Каса на допир за продавница или угостителство',
+        cta: 'Отворете Каса',
+        lines: [
+          'Продажба на допир: таблет, компјутер или телефон',
+          'Фискална сметка на фискален печатач',
+          'Маси, келнери и нарачки за кујна (угостителство)',
+          'Смена, пресек X и дневен извештај Z',
+          'Производи и цени, и увоз од Excel',
+          'Секој продава со свој ПИН; цените ги менува само администраторот',
+        ],
+      },
+      complete: {
+        name: 'SaldoDesk Complete',
+        who: 'Канцеларијата (Стандард) и Каса заедно',
+        cta: 'Пробајте бесплатно',
+        lines: [
+          'Сè од пакетот Стандард',
+          'Целата Каса, за продавница и угостителство',
+          'Секоја продажба на касата е документ во канцеларијата',
+          'Секоја нова залиха влегува со документ — нивелација',
+          'Една залиха: касата и канцеларијата ја гледаат истата',
+        ],
+      },
+      saving: (apart: string, saved: string) => `Одделно ${apart} ден. — заштедувате ${saved} ден. месечно`,
+      upgrade: 'Почнавте само со Каса? Кога ќе ви треба канцеларијата, преминувате на Complete — касата, производите и продажбите остануваат.',
+    },
     factsTitle: 'Како се плаќа',
     facts: [
       'Без картичка за пробата.',
@@ -243,6 +291,37 @@ const en: typeof mk = {
       service: { name: 'Service', who: 'When you repair equipment', lines: ['Your customers’ machines', 'Service orders in the workshop and on site', 'Quotes and invoicing', 'Complaints'] },
       rentals: { name: 'Rentals', who: 'When you rent out copiers and printers', lines: ['Rental agreements', 'Meter readings', 'Monthly invoicing'] },
     } as Record<ModKey, ModText>,
+    till: {
+      title: 'For shops, cafés and restaurants',
+      text: 'SaldoDesk Till is a touch till — an app of its own. Use it on its own, or together with the office in SaldoDesk Complete.',
+      kasa: {
+        name: 'SaldoDesk Till',
+        who: 'A touch till for a shop or a café',
+        cta: 'Open the Till',
+        lines: [
+          'Sell by touch: tablet, computer or phone',
+          'Fiscal receipts on a fiscal printer',
+          'Tables, waiters and kitchen orders (hospitality)',
+          'Shifts, X report and daily Z report',
+          'Products and prices, with import from Excel',
+          'Everyone sells with their own PIN; only the admin changes prices',
+        ],
+      },
+      complete: {
+        name: 'SaldoDesk Complete',
+        who: 'The office (Standard) and the Till together',
+        cta: 'Try it free',
+        lines: [
+          'Everything in the Standard package',
+          'The whole Till, for shops and hospitality',
+          'Every sale at the till is a document in the office',
+          'Every new stock quantity comes in with a document — a stock adjustment',
+          'One stock: the till and the office see the same',
+        ],
+      },
+      saving: (apart: string, saved: string) => `${apart} MKD apart — you save ${saved} MKD a month`,
+      upgrade: 'Started with the Till alone? When you need the office, move to Complete — the till, the products and the sales stay.',
+    },
     factsTitle: 'How payment works',
     facts: [
       'No card needed for the trial.',
@@ -279,7 +358,7 @@ export const SEO: Record<Lang, Record<'kako-raboti' | 'ceni' | 'pomosh' | 'konta
     },
     ceni: {
       title: 'Цени на програмата за фактури и залиха',
-      description: 'Три пакети и модули по избор. 30 дена бесплатно, без картичка; потоа плаќате по фактура.',
+      description: 'Три пакети и модули по избор, Каса на допир за продавница и кафуле, и Complete. 30 дена бесплатно, без картичка; потоа плаќате по фактура.',
     },
     pomosh: {
       title: 'Упатства: фактура, сторно, ДДВ-04, залиха',
@@ -297,7 +376,7 @@ export const SEO: Record<Lang, Record<'kako-raboti' | 'ceni' | 'pomosh' | 'konta
     },
     ceni: {
       title: 'Pricing for the invoicing and stock software',
-      description: 'Three packages and modules to choose from. 30 days free, no card; after that you pay by invoice.',
+      description: 'Three packages and modules to choose from, a touch till for shops and cafés, and Complete. 30 days free, no card; after that you pay by invoice.',
     },
     pomosh: {
       title: 'Guides: invoices, credit notes, VAT-04, stock',

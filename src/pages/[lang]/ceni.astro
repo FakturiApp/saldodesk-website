@@ -9,8 +9,8 @@ import Icon from '../../components/Icon.astro'
 import Todo from '../../components/Todo.astro'
 import PageHead from '../../components/PageHead.astro'
 import CtaBand from '../../components/CtaBand.astro'
-import { EXTRA_USER, MODULES, PACKS, SEO, SITE, YEAR_MONTHS, joinPackNames, type PackKey } from '../../content/site'
-import { CURRENCY, LANGS, type Lang, fmtNum, signupUrl, useT } from '../../i18n/ui'
+import { EXTRA_USER, MODULES, PACKS, SEO, SITE, TILL, YEAR_MONTHS, completeSaving, joinPackNames, type PackKey } from '../../content/site'
+import { CURRENCY, LANGS, type Lang, completeSignupUrl, fmtNum, kasaSignupUrl, signupUrl, useT } from '../../i18n/ui'
 
 export function getStaticPaths() {
   return LANGS.map((lang) => ({ params: { lang } }))
@@ -22,6 +22,7 @@ const cur = CURRENCY[lang]
 const n = (v: number) => fmtNum(lang, v)
 
 const joinNames = (keys: PackKey[]) => joinPackNames(keys, lang)
+const saving = completeSaving()
 const core = MODULES.find((m) => m.key === 'core')!
 const extras = MODULES.filter((m) => m.key !== 'core')
 /** Where a module stands: which packages hold it, and for which it is an add-on. */
@@ -86,6 +87,46 @@ const standing = (m: (typeof MODULES)[number]) => {
           )
         })}
       </ul>
+    </section>
+
+    <!-- ── The till: SaldoDesk Каса and SaldoDesk Complete (owner 04.12) ──── -->
+    <section id="kasa" class="wrap scroll-mt-24 pb-16" aria-labelledby="till-title">
+      <h2 id="till-title" class="text-[1.75rem] font-extrabold md:text-[2.25rem]">{P.till.title}</h2>
+      <p class="mt-3 max-w-3xl text-mut md:text-lg">{P.till.text}</p>
+      <ul class="mt-8 grid gap-6 sm:gap-5 lg:grid-cols-2">
+        {TILL.map((o) => {
+          const x = P.till[o.key]
+          return (
+            <li class="card flex flex-col rounded-[2rem] p-6 sm:p-7">
+              <div class="flex items-center gap-4">
+                <span class="mod-tile mod-tile-lg"><Icon name={o.icon} class="h-6 w-6" /></span>
+                <div>
+                  <p class="text-2xl font-extrabold">{x.name}</p>
+                  <p class="text-[0.9375rem] text-mut">{x.who}</p>
+                </div>
+              </div>
+              <p class="num mt-6">
+                <span class="price-month text-[2.5rem] font-extrabold leading-none sm:text-[2.75rem]">{n(o.monthly)}</span>
+                <span class="price-year text-[2.5rem] font-extrabold leading-none sm:text-[2.75rem]">{n(o.monthly * YEAR_MONTHS)}</span>
+                <span class="ml-1 text-sm font-semibold">{cur}</span>
+                <span class="price-month ml-1 text-sm text-mut">{P.perMonth}</span>
+                <span class="price-year ml-1 text-sm text-mut">{P.perYear}</span>
+              </p>
+              <p class="price-year mt-2 text-sm text-mut num">{P.yearAsMonth(n(Math.round((o.monthly * YEAR_MONTHS) / 12)))}</p>
+              {o.key === 'complete' && <p class="mt-2 text-sm font-semibold text-accent-tx num">{P.till.saving(n(saving.apart), n(saving.saved))}</p>}
+              <ul class="mt-6 flex-1 space-y-2 border-t border-line pt-5 text-[0.9375rem]">
+                {x.lines.map((l) => (
+                  <li class="flex gap-2.5"><Icon name="check" class="mt-0.5 h-[1.1rem] w-[1.1rem] shrink-0 text-accent-tx" />{l}</li>
+                ))}
+              </ul>
+              <a href={o.key === 'kasa' ? kasaSignupUrl(lang) : completeSignupUrl(lang)} class="pill pill-solid mt-7 justify-between" data-event="cta_trial_click" data-section={`plan-${o.key}`}>
+                <span>{x.cta}</span><span class="pill-arrow"><Arrow /></span>
+              </a>
+            </li>
+          )
+        })}
+      </ul>
+      <p class="mt-5 max-w-3xl text-mut">{P.till.upgrade}</p>
     </section>
 
     <!-- ── The comparison ───────────────────────────────────────────────── -->
