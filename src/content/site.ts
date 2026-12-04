@@ -15,7 +15,7 @@ export const PACKS: { key: PackKey; monthly: number; users: number; star?: boole
 ]
 export const EXTRA_USER = 150
 
-/** The till (owner 04.12): SaldoDesk Каса, the touch till — its own app, for a shop or a
+/** The till (owner 04.12): SaldoDesk Express, the touch till — its own app, for a shop or a
  *  café — and SaldoDesk Complete, Стандард with the till. In the app: backend/editions.py
  *  (`kasa_shop` / `kasa_cafe`, and `complete` = Стандард's modules + the whole till).
  *  Every line the cards say must stay true of the app. Example prices, like PACKS. */
@@ -24,7 +24,7 @@ export const TILL: { key: TillKey; monthly: number; icon: 'receipt' | 'store' }[
   { key: 'kasa', monthly: 500, icon: 'receipt' },
   { key: 'complete', monthly: 1200, icon: 'store' },
 ]
-/** What Complete costs against Стандард and Каса bought apart. */
+/** What Complete costs against Стандард and Express bought apart. */
 export function completeSaving(): { apart: number; saved: number } {
   const standard = PACKS.find((p) => p.key === 'standard')!.monthly
   const kasa = TILL.find((x) => x.key === 'kasa')!.monthly
@@ -164,11 +164,11 @@ const mk = {
     } as Record<ModKey, ModText>,
     till: {
       title: 'За продавница, кафуле и ресторан',
-      text: 'SaldoDesk Каса е каса на допир — своја програма. Ја користите сама, или заедно со канцеларијата во SaldoDesk Complete.',
+      text: 'SaldoDesk Express е каса на допир — своја програма. Ја користите сама, или заедно со канцеларијата во SaldoDesk Complete.',
       kasa: {
-        name: 'SaldoDesk Каса',
+        name: 'SaldoDesk Express',
         who: 'Каса на допир за продавница или угостителство',
-        cta: 'Отворете Каса',
+        cta: 'Отворете Express',
         lines: [
           'Продажба на допир: таблет, компјутер или телефон',
           'Фискална сметка на фискален печатач',
@@ -180,29 +180,29 @@ const mk = {
       },
       complete: {
         name: 'SaldoDesk Complete',
-        who: 'Канцеларијата (Стандард) и Каса заедно',
+        who: 'Канцеларијата (Стандард) и Express заедно',
         cta: 'Пробајте бесплатно',
         lines: [
           'Сè од пакетот Стандард',
-          'Целата Каса, за продавница и угостителство',
+          'Целиот Express, за продавница и угостителство',
           'Секоја продажба на касата е документ во канцеларијата',
           'Секоја нова залиха влегува со документ — нивелација',
           'Една залиха: касата и канцеларијата ја гледаат истата',
         ],
       },
       saving: (apart: string, saved: string) => `Одделно ${apart} ден. — заштедувате ${saved} ден. месечно`,
-      upgrade: 'Почнавте само со Каса? Кога ќе ви треба канцеларијата, преминувате на Complete — касата, производите и продажбите остануваат.',
+      upgrade: 'Почнавте само со Express? Кога ќе ви треба канцеларијата, преминувате на Complete — касата, производите и продажбите остануваат.',
     },
     /** SaldoDesk for Windows (owner 04.12): ONE installer, two icons, offline selling.
      *  The installer is handed out by the app to a signed-in administrator (it links the
      *  PC to the company's server) — the site says where, never a public file. Every line
-     *  must stay true of the app: Каса → Управување → Компјутери, Подесувања →
+     *  must stay true of the app: Express → Управување → Компјутери, Подесувања →
      *  Синхронизација → Компјутери, `OFFLINE_LIMIT_WORKING_DAYS` = 5. */
     desktop: {
       title: 'SaldoDesk за Windows — касата продава и без интернет',
-      text: 'Една инсталација за компјутерот на касата или во канцеларијата, со две икони: SaldoDesk и SaldoDesk Каса. Кога интернетот ќе падне, касата продолжува да продава и да печати фискални сметки, а сè се праќа само штом се врати врската.',
+      text: 'Една инсталација за компјутерот на касата или во канцеларијата, со две икони: SaldoDesk и SaldoDesk Express. Кога интернетот ќе падне, касата продолжува да продава и да печати фискални сметки, а сè се праќа само штом се врати врската.',
       lines: [
-        'Една инсталација, две икони: SaldoDesk и SaldoDesk Каса',
+        'Една инсталација, две икони: SaldoDesk и SaldoDesk Express',
         'Производите, цените, ДДВ и залихата се и на компјутерот',
         'Без интернет: продажба и фискална сметка на печатачот на тој компјутер',
         'Сметките се праќаат сами; бројот го дава серверот, ниедна не се брои двапати',
@@ -212,7 +212,7 @@ const mk = {
       howTitle: 'Каде се презема',
       how: [
         'Отворете сметка или најавете се.',
-        'Во Каса: Управување → Компјутери. Во канцеларијата: Подесувања → Синхронизација → Компјутери.',
+        'Во SaldoDesk Express: Управување → Компјутери. Во канцеларијата: Подесувања → Синхронизација → Компјутери.',
         '„Преземи SaldoDesk за Windows“, инсталирајте, па поврзете го компјутерот со кодот.',
       ],
       note: 'Windows 10 или 11 (64-битен). Без интернет компјутерот работи до 5 работни дена; масите, смената и извештаите X/Z чекаат на врската. Таблет и телефон работат преку прелистувач, со интернет.',
@@ -318,11 +318,11 @@ const en: typeof mk = {
     } as Record<ModKey, ModText>,
     till: {
       title: 'For shops, cafés and restaurants',
-      text: 'SaldoDesk Till is a touch till — an app of its own. Use it on its own, or together with the office in SaldoDesk Complete.',
+      text: 'SaldoDesk Express is a touch till — an app of its own. Use it on its own, or together with the office in SaldoDesk Complete.',
       kasa: {
-        name: 'SaldoDesk Till',
+        name: 'SaldoDesk Express',
         who: 'A touch till for a shop or a café',
-        cta: 'Open the Till',
+        cta: 'Open Express',
         lines: [
           'Sell by touch: tablet, computer or phone',
           'Fiscal receipts on a fiscal printer',
@@ -334,24 +334,24 @@ const en: typeof mk = {
       },
       complete: {
         name: 'SaldoDesk Complete',
-        who: 'The office (Standard) and the Till together',
+        who: 'The office (Standard) and Express together',
         cta: 'Try it free',
         lines: [
           'Everything in the Standard package',
-          'The whole Till, for shops and hospitality',
+          'All of Express, for shops and hospitality',
           'Every sale at the till is a document in the office',
           'Every new stock quantity comes in with a document — a stock adjustment',
           'One stock: the till and the office see the same',
         ],
       },
       saving: (apart: string, saved: string) => `${apart} MKD apart — you save ${saved} MKD a month`,
-      upgrade: 'Started with the Till alone? When you need the office, move to Complete — the till, the products and the sales stay.',
+      upgrade: 'Started with Express alone? When you need the office, move to Complete — the till, the products and the sales stay.',
     },
     desktop: {
       title: 'SaldoDesk for Windows — the till sells without the internet',
-      text: 'One installer for the till’s computer or the office, with two icons: SaldoDesk and SaldoDesk Till. When the internet goes down the till keeps selling and printing fiscal receipts, and everything is sent by itself once the link is back.',
+      text: 'One installer for the till’s computer or the office, with two icons: SaldoDesk and SaldoDesk Express. When the internet goes down the till keeps selling and printing fiscal receipts, and everything is sent by itself once the link is back.',
       lines: [
-        'One installer, two icons: SaldoDesk and SaldoDesk Till',
+        'One installer, two icons: SaldoDesk and SaldoDesk Express',
         'Products, prices, VAT and stock are on the computer too',
         'Without the internet: sales and fiscal receipts on that computer’s printer',
         'Receipts go up by themselves; the server numbers them, none is counted twice',
@@ -361,7 +361,7 @@ const en: typeof mk = {
       howTitle: 'Where to download it',
       how: [
         'Create an account or sign in.',
-        'In the Till: Manage → Computers. In the office: Settings → Synchronization → Computers.',
+        'In SaldoDesk Express: Manage → Computers. In the office: Settings → Synchronization → Computers.',
         '“Download SaldoDesk for Windows”, install it, then link the computer with the code.',
       ],
       note: 'Windows 10 or 11 (64-bit). Without the internet a computer works for up to 5 working days; tables, the shift and X/Z reports wait for the link. Tablets and phones work in the browser, online.',
@@ -403,7 +403,7 @@ export const SEO: Record<Lang, Record<'kako-raboti' | 'ceni' | 'pomosh' | 'konta
     },
     ceni: {
       title: 'Цени на програмата за фактури и залиха',
-      description: 'Три пакети и модули по избор, Каса на допир за продавница и кафуле, и Complete. 30 дена бесплатно, без картичка; потоа плаќате по фактура.',
+      description: 'Три пакети и модули по избор, SaldoDesk Express — каса на допир за продавница и кафуле, и Complete. 30 дена бесплатно, без картичка; потоа плаќате по фактура.',
     },
     pomosh: {
       title: 'Упатства: фактура, сторно, ДДВ-04, залиха',
@@ -421,7 +421,7 @@ export const SEO: Record<Lang, Record<'kako-raboti' | 'ceni' | 'pomosh' | 'konta
     },
     ceni: {
       title: 'Pricing for the invoicing and stock software',
-      description: 'Three packages and modules to choose from, a touch till for shops and cafés, and Complete. 30 days free, no card; after that you pay by invoice.',
+      description: 'Three packages and modules to choose from, SaldoDesk Express — a touch till for shops and cafés, and Complete. 30 days free, no card; after that you pay by invoice.',
     },
     pomosh: {
       title: 'Guides: invoices, credit notes, VAT-04, stock',
