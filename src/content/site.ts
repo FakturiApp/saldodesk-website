@@ -193,6 +193,31 @@ const mk = {
       saving: (apart: string, saved: string) => `Одделно ${apart} ден. — заштедувате ${saved} ден. месечно`,
       upgrade: 'Почнавте само со Каса? Кога ќе ви треба канцеларијата, преминувате на Complete — касата, производите и продажбите остануваат.',
     },
+    /** SaldoDesk for Windows (owner 04.12): ONE installer, two icons, offline selling.
+     *  The installer is handed out by the app to a signed-in administrator (it links the
+     *  PC to the company's server) — the site says where, never a public file. Every line
+     *  must stay true of the app: Каса → Управување → Компјутери, Подесувања →
+     *  Синхронизација → Компјутери, `OFFLINE_LIMIT_WORKING_DAYS` = 5. */
+    desktop: {
+      title: 'SaldoDesk за Windows — касата продава и без интернет',
+      text: 'Една инсталација за компјутерот на касата или во канцеларијата, со две икони: SaldoDesk и SaldoDesk Каса. Кога интернетот ќе падне, касата продолжува да продава и да печати фискални сметки, а сè се праќа само штом се врати врската.',
+      lines: [
+        'Една инсталација, две икони: SaldoDesk и SaldoDesk Каса',
+        'Производите, цените, ДДВ и залихата се и на компјутерот',
+        'Без интернет: продажба и фискална сметка на печатачот на тој компјутер',
+        'Сметките се праќаат сами; бројот го дава серверот, ниедна не се брои двапати',
+        'Колку компјутери ви требаат — секој се поврзува со свој код',
+        'Нова верзија се нуди сама и се проверува пред да се инсталира',
+      ],
+      howTitle: 'Каде се презема',
+      how: [
+        'Отворете сметка или најавете се.',
+        'Во Каса: Управување → Компјутери. Во канцеларијата: Подесувања → Синхронизација → Компјутери.',
+        '„Преземи SaldoDesk за Windows“, инсталирајте, па поврзете го компјутерот со кодот.',
+      ],
+      note: 'Windows 10 или 11 (64-битен). Без интернет компјутерот работи до 5 работни дена; масите, смената и извештаите X/Z чекаат на врската. Таблет и телефон работат преку прелистувач, со интернет.',
+      cta: 'Најавете се за преземање',
+    },
     factsTitle: 'Како се плаќа',
     facts: [
       'Без картичка за пробата.',
@@ -321,6 +346,26 @@ const en: typeof mk = {
       },
       saving: (apart: string, saved: string) => `${apart} MKD apart — you save ${saved} MKD a month`,
       upgrade: 'Started with the Till alone? When you need the office, move to Complete — the till, the products and the sales stay.',
+    },
+    desktop: {
+      title: 'SaldoDesk for Windows — the till sells without the internet',
+      text: 'One installer for the till’s computer or the office, with two icons: SaldoDesk and SaldoDesk Till. When the internet goes down the till keeps selling and printing fiscal receipts, and everything is sent by itself once the link is back.',
+      lines: [
+        'One installer, two icons: SaldoDesk and SaldoDesk Till',
+        'Products, prices, VAT and stock are on the computer too',
+        'Without the internet: sales and fiscal receipts on that computer’s printer',
+        'Receipts go up by themselves; the server numbers them, none is counted twice',
+        'As many computers as you need — each links with its own code',
+        'A new version is offered by itself and checked before it installs',
+      ],
+      howTitle: 'Where to download it',
+      how: [
+        'Create an account or sign in.',
+        'In the Till: Manage → Computers. In the office: Settings → Synchronization → Computers.',
+        '“Download SaldoDesk for Windows”, install it, then link the computer with the code.',
+      ],
+      note: 'Windows 10 or 11 (64-bit). Without the internet a computer works for up to 5 working days; tables, the shift and X/Z reports wait for the link. Tablets and phones work in the browser, online.',
+      cta: 'Sign in to download',
     },
     factsTitle: 'How payment works',
     facts: [
