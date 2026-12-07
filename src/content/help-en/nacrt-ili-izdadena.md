@@ -30,7 +30,7 @@ An issued invoice is a real invoice.
 ## Which button does what
 1. On **New document**, the **Save draft** button keeps the invoice as a draft.
 
-<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/en/nacrt-zachuvaj.webp" alt="The Save draft button" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:81.79%;top:80.10%;width:7.68%;height:4.22%"></span><span class="shot-tag is-above is-left" style="bottom:19.90%;right:14.37%">Click here</span></span><figcaption>The Save draft button</figcaption></figure>
+<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/en/nacrt-zachuvaj.webp" alt="The Save draft button" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:81.79%;top:79.84%;width:7.68%;height:4.22%"></span><span class="shot-tag is-above is-left" style="bottom:20.16%;right:14.37%">Click here</span></span><figcaption>The Save draft button</figcaption></figure>
 
 2. The **Issue** button issues it right away.
 3. You find the draft later in **Documents**: instead of a number it has a dash "—", and the row is grayer. Open it and click **Issue**.

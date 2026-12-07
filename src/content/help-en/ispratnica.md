@@ -18,7 +18,7 @@ You write a dispatch note when the goods leave for the customer before the invoi
 6. If the product has serial numbers, the app asks you to pick the pieces that are leaving.
 7. Click **Issue**.
 
-<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/en/sell-ispratnica-izdadi.webp" alt="A filled-in dispatch note and the Issue button" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:90.41%;top:92.77%;width:4.98%;height:4.00%"></span><span class="shot-tag is-above is-left" style="bottom:7.23%;right:7.10%">Click here</span></span><figcaption>A filled-in dispatch note and the Issue button</figcaption></figure>
+<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/en/sell-ispratnica-izdadi.webp" alt="A filled-in dispatch note and the Issue button" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:90.41%;top:92.51%;width:4.98%;height:4.00%"></span><span class="shot-tag is-above is-left" style="bottom:7.49%;right:7.10%">Click here</span></span><figcaption>A filled-in dispatch note and the Issue button</figcaption></figure>
 
 The dispatch note gets a number, and the goods leave stock. If "Not enough in stock" opens after **Issue**, see ["Not enough in stock" — what do I do?](../nema-zaliha/).
 

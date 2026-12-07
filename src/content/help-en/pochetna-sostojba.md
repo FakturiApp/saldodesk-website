@@ -15,7 +15,7 @@ The opening balance is the stock you have on the day you start with the app: how
 2. At the top right, click your name, then **Settings**, then **Import data**.
 3. In **What to import**, choose **Products**, and in **File**, choose the same file.
 
-<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/600"><img src="/help-img/en/documents-pochetna-vchitaj.webp" alt="Import data, with Products chosen" width="1280" height="600" loading="lazy" decoding="async"><span class="shot-ring" style="left:3.83%;top:69.02%;width:7.89%;height:6.50%"></span><span class="shot-tag is-above is-right" style="bottom:30.98%;left:7.77%">Click here</span></span><figcaption>Import data, with Products chosen</figcaption></figure>
+<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/600"><img src="/help-img/en/documents-pochetna-vchitaj.webp" alt="Import data, with Products chosen" width="1280" height="600" loading="lazy" decoding="async"><span class="shot-ring" style="left:3.83%;top:83.26%;width:7.89%;height:6.50%"></span><span class="shot-tag is-above is-right" style="bottom:16.74%;left:7.77%">Click here</span></span><figcaption>Import data, with Products chosen</figcaption></figure>
 
 4. In **Columns**, check which **Field in the app** each column goes into. Four matter for the opening balance: **Item code**, **Name**, **Quantity** (how much is in stock) and **Cost price**. For products with serial numbers or batches, also **Serial numbers**, **Batch** and **Expiry** — see below.
 5. In the **Opening balance** section, click **Set opening balance** and confirm.

@@ -25,7 +25,7 @@ You make an invoice in **Documents**. When you issue it, it gets a number, and t
 10. Check the amount at **Total incl. VAT**.
 11. Click **Issue**.
 
-<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/960"><img src="/help-img/en/faktura-izdaj.webp" alt="A filled-in invoice and the Issue button" width="1280" height="960" loading="lazy" decoding="async"><span class="shot-ring" style="left:90.41%;top:89.26%;width:4.98%;height:3.75%"></span><span class="shot-tag is-above is-left" style="bottom:10.74%;right:7.10%">Click here</span></span><figcaption>A filled-in invoice and the Issue button</figcaption></figure>
+<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/960"><img src="/help-img/en/faktura-izdaj.webp" alt="A filled-in invoice and the Issue button" width="1280" height="960" loading="lazy" decoding="async"><span class="shot-ring" style="left:90.41%;top:89.02%;width:4.98%;height:3.75%"></span><span class="shot-tag is-above is-left" style="bottom:10.98%;right:7.10%">Click here</span></span><figcaption>A filled-in invoice and the Issue button</figcaption></figure>
 
 The invoice opens, now with its own number. From here you can print it — see [How do I print the invoice?](../pechati-faktura/).
 

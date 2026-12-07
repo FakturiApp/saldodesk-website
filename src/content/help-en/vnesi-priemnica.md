@@ -23,7 +23,7 @@ You make the goods receipt as soon as the goods arrive, even before the supplier
 10. For another product, type in the empty row below it.
 11. Click **Issue**.
 
-<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/en/buy-priemnica-izdadi.webp" alt="A filled-in goods receipt and the Issue button" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:90.41%;top:91.50%;width:4.98%;height:4.00%"></span><span class="shot-tag is-above is-left" style="bottom:8.50%;right:7.10%">Click here</span></span><figcaption>A filled-in goods receipt and the Issue button</figcaption></figure>
+<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/en/buy-priemnica-izdadi.webp" alt="A filled-in goods receipt and the Issue button" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:90.41%;top:91.25%;width:4.98%;height:4.00%"></span><span class="shot-tag is-above is-left" style="bottom:8.75%;right:7.10%">Click here</span></span><figcaption>A filled-in goods receipt and the Issue button</figcaption></figure>
 
 The goods receipt gets a number, and the goods are in stock. For price labels for the goods that arrived, click **Print** on the goods receipt, then **Price labels** — see [How do I print price labels?](../etiketi-so-ceni/).
 

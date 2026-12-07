@@ -19,7 +19,7 @@ related: [storno-ili-ko, e-faktura-postavki, nacrt-ili-izdadena, ponishti-faktur
 3. Кликнете **Потпиши и испрати (УЈП)**.
 
 
-<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/sell-ujp-isprati.webp" alt="Копчето Потпиши и испрати (УЈП)" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:79.77%;top:80.70%;width:15.62%;height:4.00%"></span><span class="shot-tag is-above is-left" style="bottom:19.30%;right:12.42%">Кликнете тука</span></span><figcaption>Копчето Потпиши и испрати (УЈП)</figcaption></figure>
+<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/sell-ujp-isprati.webp" alt="Копчето Потпиши и испрати (УЈП)" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:64.44%;top:80.70%;width:15.62%;height:4.00%"></span><span class="shot-tag is-above is-left" style="bottom:19.30%;right:27.75%">Кликнете тука</span></span><figcaption>Копчето Потпиши и испрати (УЈП)</figcaption></figure>
 
 
 4. Ако фактурата е издадена на некој претходен ден, прво се отвора **Испраќање на подоцнежен ден**. Изберете:

@@ -21,7 +21,7 @@ related: [servis-priem, servis-nalog, servis-pechatenje, kompatibilnost-modeli]
 Горе пишува типот, марката, моделот, серискиот број и клиентот. Под **Посети во сервис** е секој налог на машината, најновиот прв, со описот на дефектот, дијагнозата и извршената работа. Кликнете на бројот на налогот за да го отворите.
 
 
-<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/760"><img src="/help-img/service-mashina.webp" alt="Картичката на машината и нејзините посети" width="1280" height="760" loading="lazy" decoding="async"><span class="shot-ring" style="left:1.88%;top:52.93%;width:70.00%;height:39.74%"></span><span class="shot-tag is-above is-right" style="bottom:47.07%;left:36.88%">Кликнете тука</span></span><figcaption>Картичката на машината и нејзините посети</figcaption></figure>
+<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/760"><img src="/help-img/service-mashina.webp" alt="Картичката на машината и нејзините посети" width="1280" height="760" loading="lazy" decoding="async"><span class="shot-ring" style="left:1.88%;top:61.09%;width:70.00%;height:28.75%"></span><span class="shot-tag is-above is-right" style="bottom:38.91%;left:36.88%">Кликнете тука</span></span><figcaption>Картичката на машината и нејзините посети</figcaption></figure>
 
 
 - **Измени**: го менува типот, марката, моделот, серискиот број, нашиот број, стандардната опрема и забелешката, и **Клиент** — кај кого е машината.

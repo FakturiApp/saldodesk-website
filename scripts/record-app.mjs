@@ -31,7 +31,7 @@ import { createRequire } from 'node:module'
 import { pathToFileURL } from 'node:url'
 import path from 'node:path'
 import sharp from 'sharp'
-import { setAppLang } from './app-lang.mjs'
+import { setAppLang, setAppTheme } from './app-lang.mjs'
 
 const root = path.resolve(import.meta.dirname, '..')
 const APP = path.resolve(root, process.env.SHOTS_APP ?? '../Business_M-main')
@@ -121,11 +121,13 @@ const require = createRequire(path.join(APP, 'frontend', 'package.json'))
 const { chromium } = require('playwright-core')
 // --lang: the browser's own words (a file field's button) follow the recording's language.
 const browser = await chromium.launch({ executablePath: CHROME, headless: true, args: [`--lang=${LANG === 'en' ? 'en-GB' : 'mk'}`] })
-const common = { viewport: SIZE, deviceScaleFactor: 1, locale: LANG === 'en' ? 'en-GB' : 'mk-MK', timezoneId: 'Europe/Skopje', colorScheme: 'light' }
+const common = { viewport: SIZE, deviceScaleFactor: 1, locale: LANG === 'en' ? 'en-GB' : 'mk-MK', timezoneId: 'Europe/Skopje', colorScheme: 'dark' }
 const clearDrafts = () => { try { for (const k of Object.keys(localStorage)) if (k.startsWith('bm.draft.')) localStorage.removeItem(k) } catch {} }
 
 let langBefore
 let langSet = false
+let themeBefore
+let themeSet = false
 let state
 let failures = 0
 try {
@@ -140,6 +142,9 @@ try {
   const me = await p.evaluate(async () => (await fetch('/api/me', { credentials: 'include' })).json())
   if (me?.tenant_name !== COMPANY) fail(`the signed-in company is not „${COMPANY}" — recordings are made on the fictional company only`)
   if (!DRY) { langBefore = await setAppLang(p, LANG); langSet = true }
+  // The dark theme, as the app opens by default (owner 07.12) — the account's own setting,
+  // which the app applies after sign-in over anything the browser holds.
+  if (!DRY) { themeBefore = await setAppTheme(p, 'dark'); themeSet = true }
   state = await auth.storageState()
   await auth.close()
 
@@ -269,11 +274,12 @@ try {
     console.log(`record-app — ${LANG}/${name}: ${steps.length} step videos (${steps.join('s, ')}s)`)
   }
 } finally {
-  if (langSet && state) {
+  if ((langSet || themeSet) && state) {
     const back = await browser.newContext({ ...common, storageState: state })
     const bp = await back.newPage()
     await bp.goto(`${BASE}/`).catch(() => {})
-    await setAppLang(bp, langBefore).catch(() => {})
+    if (langSet) await setAppLang(bp, langBefore).catch(() => {})
+    if (themeSet) await setAppTheme(bp, themeBefore).catch(() => {})
     await back.close()
   }
   await browser.close()

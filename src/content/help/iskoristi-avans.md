@@ -31,7 +31,7 @@ related: [avans-od-kupuvach, avansna-faktura, vnesi-plakjanje, premesti-plakjanj
 4. Под листата се гледа **Вкупно**, **Аванс** и **За плаќање**.
 
 
-<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/payments-avans-del.webp" alt="Делот Аванс на нова фактура" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:3.83%;top:53.07%;width:91.56%;height:20.44%"></span><span class="shot-tag is-above is-right" style="bottom:46.93%;left:49.61%">Кликнете тука</span></span><figcaption>Делот Аванс на нова фактура</figcaption></figure>
+<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/payments-avans-del.webp" alt="Делот Аванс на нова фактура" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:3.83%;top:53.03%;width:91.56%;height:20.44%"></span><span class="shot-tag is-above is-right" style="bottom:46.97%;left:49.61%">Кликнете тука</span></span><figcaption>Делот Аванс на нова фактура</figcaption></figure>
 
 
 5. Кликнете **Издади**. Авансот се одбива при издавањето.

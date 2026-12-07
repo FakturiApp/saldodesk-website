@@ -18,7 +18,7 @@ related: [faktura-od-ispratnica, nema-zaliha, napravi-faktura]
 6. Ако производот има сериски броеви, апликацијата бара да ги изберете парчињата што заминуваат.
 7. Кликнете **Издади**.
 
-<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/sell-ispratnica-izdadi.webp" alt="Пополнета испратница и копчето Издади" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:89.05%;top:92.77%;width:6.34%;height:4.00%"></span><span class="shot-tag is-above is-left" style="bottom:7.23%;right:7.78%">Кликнете тука</span></span><figcaption>Пополнета испратница и копчето Издади</figcaption></figure>
+<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/sell-ispratnica-izdadi.webp" alt="Пополнета испратница и копчето Издади" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:89.05%;top:92.51%;width:6.34%;height:4.00%"></span><span class="shot-tag is-above is-left" style="bottom:7.49%;right:7.78%">Кликнете тука</span></span><figcaption>Пополнета испратница и копчето Издади</figcaption></figure>
 
 Испратницата добива број, а стоката излегува од залиха. Ако по **Издади** се отвори „Нема доволно на залиха“, види [„Нема доволно на залиха“ — што да правам?](../nema-zaliha/).
 

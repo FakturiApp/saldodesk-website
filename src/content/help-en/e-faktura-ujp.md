@@ -18,7 +18,7 @@ An issued invoice does not go to UJP by itself. You send it with the **Sign & se
 2. Check it once more. After sending, the invoice can no longer be changed or cancelled.
 3. Click **Sign & send (UJP)**.
 
-<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/en/sell-ujp-isprati.webp" alt="The Sign & send (UJP) button" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:84.07%;top:80.70%;width:11.32%;height:4.00%"></span><span class="shot-tag is-above is-left" style="bottom:19.30%;right:10.27%">Click here</span></span><figcaption>The Sign & send (UJP) button</figcaption></figure>
+<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/en/sell-ujp-isprati.webp" alt="The Sign & send (UJP) button" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:71.57%;top:80.70%;width:11.32%;height:4.00%"></span><span class="shot-tag is-above is-left" style="bottom:19.30%;right:22.77%">Click here</span></span><figcaption>The Sign & send (UJP) button</figcaption></figure>
 
 4. If the invoice was issued on an earlier day, **Sending on a later day** opens first. Pick:
 

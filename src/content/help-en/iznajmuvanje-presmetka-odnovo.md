@@ -15,7 +15,7 @@ You can delete a month's billing and do it again only while its invoice is a dra
 2. In **Rentals**, click **Billing** and pick the **Year** and **Month**.
 3. In the table, in the machine's row, in the **Invoice** column, click ✕ (**Delete period**).
 
-<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/800"><img src="/help-img/en/rentals-izbrishi-period.webp" alt="The button for deleting the billing in the Invoice column" width="1280" height="800" loading="lazy" decoding="async"><span class="shot-ring" style="left:82.88%;top:66.79%;width:1.52%;height:2.50%"></span><span class="shot-tag is-above is-left" style="bottom:33.21%;right:16.36%">Click here</span></span><figcaption>The button for deleting the billing in the Invoice column</figcaption></figure>
+<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/800"><img src="/help-img/en/rentals-izbrishi-period.webp" alt="The button for deleting the billing in the Invoice column" width="1280" height="800" loading="lazy" decoding="async"><span class="shot-ring" style="left:79.66%;top:66.79%;width:1.52%;height:2.50%"></span><span class="shot-tag is-above is-left" style="bottom:33.21%;right:19.58%">Click here</span></span><figcaption>The button for deleting the billing in the Invoice column</figcaption></figure>
 
 4. Confirm. The billing is deleted, and the draft invoice with it. This cannot be undone.
 5. In **Mode**, pick **Draft** or **Issue** and click **Calculate**. The month is billed again, with the fixed meters and prices.

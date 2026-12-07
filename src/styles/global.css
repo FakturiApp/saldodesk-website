@@ -140,8 +140,11 @@
     -webkit-box-decoration-break: clone; box-decoration-break: clone;
     padding-inline: 0.06em;
   }
+  /* Night: a block behind the words, but only from the capitals' top down — a full-height
+     block climbed into the line above in a tight heading and hid its comma (07.12). */
   :root[data-theme='dark'] .marker {
-    background: var(--hi); border-radius: 0.18em; padding-inline: 0.15em;
+    background: linear-gradient(transparent 21%, var(--hi) 21%, var(--hi) 97%, transparent 97%);
+    padding-inline: 0.15em;
   }
 
   .kicker {
@@ -152,6 +155,9 @@
   .card { background: var(--surface); border: 1px solid var(--line); border-radius: 1.5rem; }
 
   .glow { pointer-events: none; position: absolute; border-radius: 999px; filter: blur(64px); }
+  /* The page head cut the blurred glow off in hard lines (07.12), at its foot and at its top under the
+     header: it fades out before both edges. */
+  .glow-fade { pointer-events: none; position: absolute; inset: 0; -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 5rem, #000 45%, transparent 100%); mask-image: linear-gradient(to bottom, transparent 0, #000 5rem, #000 45%, transparent 100%); }
 
   /* A value still to be supplied by the owner — impossible to miss. */
   .placeholder {
@@ -241,3 +247,20 @@
 }
 .mod-tile-lg { width: 3rem; height: 3rem; border-radius: 0.95rem; }
 .plan-star .mod-tile { background: rgb(255 255 255 / 0.08); color: #3fe0ad; }
+
+/* On paper (a help article printed for the counter, 07.12): black on white whatever the theme,
+   only the page's own content: no header, footer, menus, glows or calls to try it. */
+@media print {
+  :root, :root[data-theme='dark'] {
+    color-scheme: light;
+    --bg: #fff; --surface: #fff; --surface-2: #f1f1f1; --line: #c8c8c8; --tx: #000; --mut: #333;
+    --accent-tx: #0a6a4f; --info-tx: #24578f; --info-bg: #eef1f6; --warn-tx: #a3332b;
+    --hi: #f2d27a; --hi-ink: #000; --shadow: none; --invert-bg: #fff; --invert-tx: #000;
+  }
+  body > header, body > footer, #site-menu, [data-mobile-cta], [data-cta-band], [data-wiki-trial],
+  [data-rail], [data-chipbar], .glow, .glow-fade { display: none !important; }
+  html, body { background: #fff !important; color: #000; }
+  .card { box-shadow: none; break-inside: avoid; }
+  h1, h2, h3, h4 { break-after: avoid; }
+  img, figure, video, pre, table { break-inside: avoid; }
+}

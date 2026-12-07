@@ -20,7 +20,7 @@ related: [servis-nalog, servis-teren, servis-otkazano, servis-prigovor]
 Кликнете на плочка за да ги видите токму налозите што ги брои.
 
 
-<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/service-tabla.webp" alt="Таблата Работилница со плочките горе" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:25.98%;top:27.40%;width:23.16%;height:9.44%"></span><span class="shot-tag is-above is-right" style="bottom:72.60%;left:37.56%">Кликнете тука</span></span><figcaption>Таблата Работилница со плочките горе</figcaption></figure>
+<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/service-tabla.webp" alt="Таблата Работилница со плочките горе" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:21.16%;top:27.40%;width:18.34%;height:9.44%"></span><span class="shot-tag is-above is-right" style="bottom:72.60%;left:30.33%">Кликнете тука</span></span><figcaption>Таблата Работилница со плочките горе</figcaption></figure>
 
 
 ## Работилница

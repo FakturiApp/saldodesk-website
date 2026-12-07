@@ -22,7 +22,7 @@ A rented machine is a product from stock with its own serial number. With **New 
 9. In **Included copies & prices**, enter how many copies are included in the rent, and the **Overage price** — the price for each copy above them.
 10. Click **Save**.
 
-<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/1450"><img src="/help-img/en/rentals-novo-zachuvaj.webp" alt="A filled-in New rental and the Save button" width="1280" height="1450" loading="lazy" decoding="async"><span class="shot-ring" style="left:90.60%;top:96.51%;width:4.79%;height:2.48%"></span><span class="shot-tag is-above is-left" style="bottom:3.49%;right:7.01%">Click here</span></span><figcaption>A filled-in New rental and the Save button</figcaption></figure>
+<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/1450"><img src="/help-img/en/rentals-novo-zachuvaj.webp" alt="A filled-in New rental and the Save button" width="1280" height="1450" loading="lazy" decoding="async"><span class="shot-ring" style="left:90.60%;top:92.51%;width:4.79%;height:2.48%"></span><span class="shot-tag is-above is-left" style="bottom:7.49%;right:7.01%">Click here</span></span><figcaption>A filled-in New rental and the Save button</figcaption></figure>
 
 The machine leaves stock, the contract gets a number IZN-…, and the machine's page opens.
 

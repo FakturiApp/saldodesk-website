@@ -25,7 +25,7 @@ related: [skeniraj-stavki, nacrt-ili-izdadena, nema-zaliha, pechati-faktura, fak
 10. Проверете го износот кај **Вкупно со ДДВ**.
 11. Кликнете **Издади**.
 
-<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/960"><img src="/help-img/faktura-izdaj.webp" alt="Пополнета фактура и копчето Издади" width="1280" height="960" loading="lazy" decoding="async"><span class="shot-ring" style="left:89.05%;top:89.26%;width:6.34%;height:3.75%"></span><span class="shot-tag is-above is-left" style="bottom:10.74%;right:7.78%">Кликнете тука</span></span><figcaption>Пополнета фактура и копчето Издади</figcaption></figure>
+<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/960"><img src="/help-img/faktura-izdaj.webp" alt="Пополнета фактура и копчето Издади" width="1280" height="960" loading="lazy" decoding="async"><span class="shot-ring" style="left:89.05%;top:89.02%;width:6.34%;height:3.75%"></span><span class="shot-tag is-above is-left" style="bottom:10.98%;right:7.78%">Кликнете тука</span></span><figcaption>Пополнета фактура и копчето Издади</figcaption></figure>
 
 Фактурата се отвора, сега со свој број. Од тука може да ја испечатите — види [Како да ја испечатам фактурата?](../pechati-faktura/).
 

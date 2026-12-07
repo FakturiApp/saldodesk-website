@@ -98,9 +98,16 @@ const stepText = f.steps.map((s) => s[lang])
             </button>
           ))}
         </div>
-        <p data-caption class="mt-3 flex gap-2.5 max-md:mt-1 text-lg font-semibold leading-snug" aria-live="polite">
-          <span class="num text-accent-tx">1</span><span>{stepText[0]}</span>
-        </p>
+        {/* The step's words under the video. Every step's words sit (unseen) in the same cell, so
+            the cell is as tall as the longest and the page does not jump from step to step. */}
+        <div class="mt-3 grid text-lg font-semibold leading-snug max-md:mt-1">
+          {stepText.map((s, j) => (
+            <p aria-hidden="true" class="invisible col-start-1 row-start-1 flex gap-2.5"><span class="num">{j + 1}</span><span>{s}</span></p>
+          ))}
+          <p data-caption class="col-start-1 row-start-1 flex gap-2.5" aria-live="polite">
+            <span class="num text-accent-tx">1</span><span>{stepText[0]}</span>
+          </p>
+        </div>
       </div>
     )}
   </div>
@@ -117,9 +124,10 @@ const stepText = f.steps.map((s) => s[lang])
     font-size: 0.9375rem; font-weight: 700; color: var(--tx); white-space: nowrap;
   }
   .vid-btn[aria-pressed='true'] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+  /* Below lg the header and the row of chips (~4.3rem) sit on top; the video lands below them. */
+  @media (min-width: 768px) and (max-width: 1023px) { [data-video-box] { scroll-margin-top: 9.5rem; } }
   @media (max-width: 767px) {
-    /* Header (4rem) + the row of chips (~3.9rem) sit on top; the video lands just below them. */
-    [data-video-box] { scroll-margin-top: 8.5rem; }
+    [data-video-box] { scroll-margin-top: 8.75rem; }
     /* The step bar: the same thin bar, but a 24px strip for the finger. */
     .seg { position: relative; height: 1.5rem; overflow: visible; background: none; border-radius: 0; }
     .seg::before { content: ''; position: absolute; inset: 9px 0; border-radius: 999px; background: var(--line); }
@@ -145,7 +153,7 @@ const stepText = f.steps.map((s) => s[lang])
     const view = card.querySelector<HTMLElement>('[data-vid-view]')!
     const zoomBtn = card.querySelector<HTMLButtonElement>('[data-vid-zoom]')
     const fullBtn = card.querySelector<HTMLButtonElement>('[data-vid-full]')
-    const phone = matchMedia('(max-width: 767px)')
+    const below = matchMedia('(max-width: 1023px)') // phones and tablets: the steps sit under the video
     let now = 0
     let story = !still // play on through the steps
     let started = false
@@ -186,9 +194,9 @@ const stepText = f.steps.map((s) => s[lang])
     replay.addEventListener('click', () => { story = !still; show(0, true) })
     const pick = (i: number) => {
       started = true; story = !still; show(i, true)
-      // On a phone the steps are under the video: bring the video into view.
+      // Below lg the steps are under the video: bring the video into view.
       // It lands below the sticky header and the row of chips (its scroll-margin, set below).
-      if (phone.matches) {
+      if (below.matches) {
         const r = box.getBoundingClientRect()
         const cover = document.querySelector('[data-chipbar]')?.getBoundingClientRect().bottom ?? 70
         if (r.top < cover || r.bottom > innerHeight) box.scrollIntoView({ block: 'start', behavior: still ? 'auto' : 'smooth' })

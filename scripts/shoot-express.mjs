@@ -36,9 +36,9 @@ const { chromium } = require('playwright-core')
 
 const W = 1440, H = 900
 const browser = await chromium.launch({ executablePath: CHROME, headless: true })
-const context = await browser.newContext({ viewport: { width: W, height: H }, deviceScaleFactor: 1, locale: LANG === 'mk' ? 'mk-MK' : 'en-GB' })
+const context = await browser.newContext({ viewport: { width: W, height: H }, deviceScaleFactor: 1, locale: LANG === 'mk' ? 'mk-MK' : 'en-GB', colorScheme: 'dark' })
 await context.addInitScript((lang) => {
-  try { localStorage.setItem('bm:lang', lang); localStorage.setItem('bm:theme:last', 'light') } catch { /* first paint only */ }
+  try { localStorage.setItem('bm:lang', lang); localStorage.setItem('bm:theme:last', 'dark'); localStorage.setItem('bm:theme', 'dark') } catch { /* first paint only */ }
 }, LANG)
 const page = await context.newPage()
 mkdirSync(OUT, { recursive: true })
@@ -50,12 +50,13 @@ try {
   await page.keyboard.press('Enter')
   await page.waitForURL((u) => !u.pathname.startsWith('/login'), { timeout: 15000 })
 
-  // Language and theme through the account's own preferences (put back at the end).
+  // Language and theme through the account's own preferences (put back at the end). The theme is
+  // dark: the default of all our apps, and of every picture of them (owner 07.12).
   const before = await page.evaluate(async ({ lang }) => {
     const prefs = (await (await fetch('/api/preferences', { credentials: 'include' })).json()).data ?? {}
     const was = { lang: prefs.lang, theme: prefs.theme }
     await fetch('/api/preferences', { method: 'PUT', credentials: 'include', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ data: { ...prefs, lang, theme: 'light' } }) })
+      body: JSON.stringify({ data: { ...prefs, lang, theme: 'dark' } }) })
     return was
   }, { lang: LANG })
 
@@ -119,10 +120,8 @@ try {
     // a table picked, so its own settings show beside the plan
     await page.locator('button').filter({ hasText: /^13$/ }).first().click()
   })
-  await shot('express-podesuvanja', '/kasa/upravuvanje/podesuvanja', async () => {
-    await page.locator('#set-look').scrollIntoViewIfNeeded()
-    await page.evaluate(() => document.getElementById('set-look')?.scrollIntoView({ block: 'start' }))
-  })
+  // Подесувања (07.12: its own pages under ⚙): the till's look, with its live preview.
+  await shot('express-podesuvanja', '/kasa/podesuvanja/izgled')
   await shot('express-upatstvo', '/kasa/pomos')
 
   // the till's cart and the account's language and theme as they were

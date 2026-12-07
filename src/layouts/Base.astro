@@ -83,6 +83,11 @@ const canonical = new URL(hrefFor(canonicalLang ?? lang), site).href
         const a = (e.target as Element | null)?.closest?.('[data-lang-choice]')
         if (!a) return
         try { localStorage.setItem('sd-lang', a.getAttribute('data-lang-choice') ?? '') } catch {}
+        // The same page in the other language, at the same place (`?p=express`, `#part`).
+        // A help article's headings are named in its own language, so there only the page.
+        if (a instanceof HTMLAnchorElement && a.getAttribute('aria-current') !== 'true' && !location.pathname.includes('/pomosh/') && !location.pathname.includes('/help/')) {
+          a.href = a.href.split(/[?#]/)[0] + location.search + location.hash
+        }
       })
 
       // The theme switch: flips <html data-theme> and remembers the choice.

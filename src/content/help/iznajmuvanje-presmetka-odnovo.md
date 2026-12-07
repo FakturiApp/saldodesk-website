@@ -16,7 +16,7 @@ related: [iznajmuvanje-fakturiranje, iznajmuvanje-popravi-otchituvanje, storno-i
 3. Во табелата, во редот на машината, во колоната **Фактура** кликнете ✕ (**Избриши период**).
 
 
-<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/800"><img src="/help-img/rentals-izbrishi-period.webp" alt="Копчето за бришење на пресметката во колоната Фактура" width="1280" height="800" loading="lazy" decoding="async"><span class="shot-ring" style="left:82.93%;top:66.79%;width:1.52%;height:2.50%"></span><span class="shot-tag is-above is-left" style="bottom:33.21%;right:16.31%">Кликнете тука</span></span><figcaption>Копчето за бришење на пресметката во колоната Фактура</figcaption></figure>
+<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/800"><img src="/help-img/rentals-izbrishi-period.webp" alt="Копчето за бришење на пресметката во колоната Фактура" width="1280" height="800" loading="lazy" decoding="async"><span class="shot-ring" style="left:79.71%;top:66.79%;width:1.52%;height:2.50%"></span><span class="shot-tag is-above is-left" style="bottom:33.21%;right:19.53%">Кликнете тука</span></span><figcaption>Копчето за бришење на пресметката во колоната Фактура</figcaption></figure>
 
 
 4. Потврдете. Пресметката се брише, а со неа и нацрт-фактурата. Ова не може да се врати.

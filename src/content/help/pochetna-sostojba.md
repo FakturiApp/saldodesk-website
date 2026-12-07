@@ -16,7 +16,7 @@ refusals: [document.opening_already_entered, document.opening_locked]
 3. Во **Што внесувам** изберете **Производи**, а кај **Датотека** изберете ја истата датотека.
 
 
-<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/600"><img src="/help-img/documents-pochetna-vchitaj.webp" alt="Вчитај податоци, со избрани Производи" width="1280" height="600" loading="lazy" decoding="async"><span class="shot-ring" style="left:3.83%;top:69.02%;width:9.30%;height:6.50%"></span><span class="shot-tag is-above is-right" style="bottom:30.98%;left:8.48%">Кликнете тука</span></span><figcaption>Вчитај податоци, со избрани Производи</figcaption></figure>
+<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/600"><img src="/help-img/documents-pochetna-vchitaj.webp" alt="Вчитај податоци, со избрани Производи" width="1280" height="600" loading="lazy" decoding="async"><span class="shot-ring" style="left:3.83%;top:83.26%;width:9.30%;height:6.50%"></span><span class="shot-tag is-above is-right" style="bottom:16.74%;left:8.48%">Кликнете тука</span></span><figcaption>Вчитај податоци, со избрани Производи</figcaption></figure>
 
 
 4. Во **Колони** проверете во кое **Поле во апликацијата** оди секоја колона. За почетната состојба се важни четири: **Шифра**, **Назив**, **Количина** (колку има на залиха) и **Набавна цена**. За производи со сериски броеви или серии, и **Сериски броеви**, **Серија** и **Рок** — види подолу.

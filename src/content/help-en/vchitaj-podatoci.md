@@ -17,7 +17,7 @@ At the top of the screen are the three steps, in the order that is easiest: 1. *
 3. Click the step (or in **What to import**, choose **Partners** or **Products**).
 4. Under **File**, choose the Excel file. If you do not have one, click **Download template** and fill it in.
 
-<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/600"><img src="/help-img/en/settings-vchitaj.webp" alt="Import data" width="1280" height="600" loading="lazy" decoding="async"><span class="shot-ring" style="left:3.83%;top:69.02%;width:7.89%;height:6.50%"></span><span class="shot-tag is-above is-right" style="bottom:30.98%;left:7.77%">Click here</span></span><figcaption>Import data</figcaption></figure>
+<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/600"><img src="/help-img/en/settings-vchitaj.webp" alt="Import data" width="1280" height="600" loading="lazy" decoding="async"><span class="shot-ring" style="left:3.83%;top:83.26%;width:7.89%;height:6.50%"></span><span class="shot-tag is-above is-right" style="bottom:16.74%;left:7.77%">Click here</span></span><figcaption>Import data</figcaption></figure>
 
 5. **Columns** opens: for each column of the file, the **Field in the app** it goes into is already chosen. Fix the wrong ones. Leave a column you do not need on **— do not import —**. The choice is remembered for next time.
 6. Click **Preview**.

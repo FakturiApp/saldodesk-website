@@ -18,7 +18,7 @@ related: [storno-ili-ko, povratnica, pechati-faktura]
 6. Кликнете **Зачувај нацрт**.
 
 
-<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/sell-izvozna-nova.webp" alt="Нова извозна фактура и копчето Зачувај нацрт" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:85.77%;top:86.99%;width:9.63%;height:4.00%"></span><span class="shot-tag is-above is-left" style="bottom:13.01%;right:9.42%">Кликнете тука</span></span><figcaption>Нова извозна фактура и копчето Зачувај нацрт</figcaption></figure>
+<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/sell-izvozna-nova.webp" alt="Нова извозна фактура и копчето Зачувај нацрт" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:85.77%;top:86.95%;width:9.63%;height:4.00%"></span><span class="shot-tag is-above is-left" style="bottom:13.05%;right:9.42%">Кликнете тука</span></span><figcaption>Нова извозна фактура и копчето Зачувај нацрт</figcaption></figure>
 
 
 7. Се отвора нацртот. Кликнете **Издади**.

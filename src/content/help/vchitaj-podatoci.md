@@ -18,7 +18,7 @@ related: [podatoci-za-firmata, pochetna-sostojba]
 4. Кај **Датотека** изберете ја Excel датотеката. Ако немате, кликнете **Преземи шаблон** и пополнете го.
 
 
-<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/600"><img src="/help-img/settings-vchitaj.webp" alt="Вчитај податоци" width="1280" height="600" loading="lazy" decoding="async"><span class="shot-ring" style="left:3.83%;top:69.02%;width:9.30%;height:6.50%"></span><span class="shot-tag is-above is-right" style="bottom:30.98%;left:8.48%">Кликнете тука</span></span><figcaption>Вчитај податоци</figcaption></figure>
+<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/600"><img src="/help-img/settings-vchitaj.webp" alt="Вчитај податоци" width="1280" height="600" loading="lazy" decoding="async"><span class="shot-ring" style="left:3.83%;top:83.26%;width:9.30%;height:6.50%"></span><span class="shot-tag is-above is-right" style="bottom:16.74%;left:8.48%">Кликнете тука</span></span><figcaption>Вчитај податоци</figcaption></figure>
 
 
 5. Се отвора **Колони**: за секоја колона од датотеката е избрано во кое **Поле во апликацијата** оди. Поправете ги погрешните. Колона што не ви треба оставете на **— не внесувај —**. Изборот се памети за следниот пат.

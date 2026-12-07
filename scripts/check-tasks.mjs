@@ -42,6 +42,32 @@ for (const t of tasks) {
 }
 for (const id of listed) if (!ids.has(id)) problems.push(`${id}: listed in areas.ts but not written`)
 for (const id of Object.keys(flows)) if (!ids.has(id)) problems.push(`${id}: a flow with no task`)
+
+// SaldoDesk Express (content/expressTasks.ts ↔ scripts/flows-express): the same rules, its own ids.
+const xflows = (await import(pathToFileURL(path.join(root, 'scripts', 'flows-express', 'express.mjs')).href)).FLOWS
+const xsrc = readFileSync(path.join(root, 'src', 'content', 'expressTasks.ts'), 'utf8')
+  .replace(/^import .*$/gm, '')
+  .replace(/^export interface ExpressArea \{[\s\S]*?^\}$/m, '')
+  .replace(/: ExpressArea\[\]/, '')
+  .replace(/: Task\[\]/g, '')
+const xareas = (await import(`data:text/javascript;base64,${Buffer.from(xsrc).toString('base64')}`)).EXPRESS_AREAS
+const xtasks = xareas.flatMap((a) => a.tasks)
+for (const t of xtasks) {
+  if (!t.id.startsWith('x-')) problems.push(`${t.id}: an Express task id starts with „x-"`)
+  if (ids.has(t.id)) problems.push(`${t.id}: id used twice`)
+  ids.add(t.id)
+  const fl = xflows[t.id]
+  if (!fl) problems.push(`${t.id}: no Express flow`)
+  else if (fl.steps.length !== t.steps.length) problems.push(`${t.id}: ${t.steps.length} steps but the flow has ${fl.steps.length}`)
+  for (const [i, s] of t.steps.entries()) {
+    for (const l of ['mk', 'en']) {
+      if (!s[l]) problems.push(`${t.id} step ${i + 1}: no ${l}`)
+      else if (s[l].split(/\s+/).length > 16) problems.push(`${t.id} step ${i + 1} (${l}): ${s[l].split(/\s+/).length} words`)
+    }
+  }
+}
+for (const id of Object.keys(xflows)) if (!xtasks.some((t) => t.id === id)) problems.push(`${id}: an Express flow with no task`)
 console.log(`${tasks.length} tasks, ${tasks.reduce((n, t) => n + t.steps.length, 0)} steps, ${Object.keys(flows).length} flows`)
+console.log(`Express: ${xtasks.length} tasks, ${xtasks.reduce((n, t) => n + t.steps.length, 0)} steps, ${Object.keys(xflows).length} flows`)
 console.log(problems.length ? problems.join('\n') : 'all agree')
 process.exit(problems.length ? 1 : 0)

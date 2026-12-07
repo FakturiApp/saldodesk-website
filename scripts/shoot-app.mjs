@@ -23,7 +23,7 @@ import { createRequire } from 'node:module'
 import path from 'node:path'
 import sharp from 'sharp'
 import { SKIP } from './help-skip.mjs'
-import { setAppLang } from './app-lang.mjs'
+import { setAppLang, setAppTheme } from './app-lang.mjs'
 
 const root = path.resolve(import.meta.dirname, '..')
 const APP = path.resolve(root, process.env.SHOTS_APP ?? '../Business_M-main')
@@ -104,7 +104,7 @@ const browser = await chromium.launch({ executablePath: CHROME, headless: true }
 try {
   const context = await browser.newContext({
     viewport: { width: shots[0].width, height: shots[0].height },
-    deviceScaleFactor: SCALE, locale: LANG === 'en' ? 'en-GB' : 'mk-MK', timezoneId: 'Europe/Skopje', colorScheme: 'light',
+    deviceScaleFactor: SCALE, locale: LANG === 'en' ? 'en-GB' : 'mk-MK', timezoneId: 'Europe/Skopje', colorScheme: 'dark',
   })
   await context.addInitScript((lang) => {
     try {
@@ -146,6 +146,8 @@ try {
   const me = await first.evaluate(async () => (await fetch('/api/me', { credentials: 'include' })).json())
   if (me?.tenant_name !== COMPANY) fail(`the signed-in company is not „${COMPANY}" — pictures are taken on the fictional company only`)
   const langBefore = await setAppLang(first, LANG)
+  // Every picture in the dark theme, the default of all our apps (owner 07.12).
+  const themeBefore = await setAppTheme(first, 'dark')
   await first.reload()
   await first.waitForSelector('header[data-app-chrome]', { timeout: 20000 })
 
@@ -210,6 +212,7 @@ try {
   if (failed.length) console.log(`shoot-app — still skipped: ${failed.map((s) => s.file).join(', ')}`)
   writeFileSync(TARGETS, JSON.stringify(targets, null, 1) + '\n')
   await setAppLang(first, langBefore)
+  await setAppTheme(first, themeBefore)
   console.log(`shoot-app — ${n} of ${shots.length} pictures, targets in ${path.relative(root, TARGETS)}`)
 } finally {
   await browser.close()

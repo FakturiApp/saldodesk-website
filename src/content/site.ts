@@ -162,7 +162,7 @@ const mk = {
   },
   kako: {
     title: 'Како работи',
-    text: 'Програмата, дел по дел, онака како е подредена во менито. Сликите се од програмата, на измислена фирма.',
+    text: 'Изберете ја програмата, па одете дел по дел, онака како е подредена во менито. Сликите и видеата се од програмата, на измислена фирма.',
     explore: 'Разгледајте го екранот',
     exploreHint: 'Кликнете на број.',
     tasks: 'Што правите тука',
@@ -171,6 +171,12 @@ const mk = {
     top: 'Назад на врвот',
     next: 'Следен чекор',
     replay: 'Пушти повторно',
+    pick: 'Изберете програма',
+    officeIndex: 'Деловите на SaldoDesk',
+    tillIndex: 'Деловите на SaldoDesk Express',
+    railLabel: 'Брзо до дел',
+    office: { name: 'SaldoDesk', sub: 'Фактури, залиха, плаќања и извештаи' },
+    till: { name: 'SaldoDesk Express', sub: 'Каса на допир за продавница и кафуле' },
   },
   prices: {
     title: 'Цени',
@@ -329,6 +335,12 @@ const mk = {
     note: '30 дена бесплатно · без картичка · таблет, компјутер или телефон',
     alt: 'Брза продажба во SaldoDesk Express: сметка лево, производите по категории десно',
     stepsTitle: 'Како работи',
+    guide: {
+      title: 'SaldoDesk Express, чекор по чекор',
+      text: 'Касата, дел по дел. Секој чекор има кратко видео од самата каса, на измислено кафуле.',
+      link: 'Секој чекор на видео',
+      about: 'Што е SaldoDesk Express',
+    },
     steps: [
       { title: 'Подесете ја', text: 'Изберете продавница или угостителство. Express ви подготвува мени со категории, маси и печатач, а вие ги внесувате вашите цени.' },
       { title: 'Продавајте на допир', text: 'Допрете производ, скенирајте баркод или пребарајте. Количина, попуст и паркирана сметка се на едно допирање.' },
@@ -430,7 +442,7 @@ const en: typeof mk = {
   },
   kako: {
     title: 'How it works',
-    text: 'The program, part by part, in the order of its menu. The pictures are from the program, with a made-up company.',
+    text: 'Choose the program, then go part by part, in the order of its menu. The pictures and videos are from the program, with a made-up company.',
     explore: 'Explore the screen',
     exploreHint: 'Click a number.',
     tasks: 'What you do here',
@@ -439,6 +451,12 @@ const en: typeof mk = {
     top: 'Back to top',
     next: 'Next step',
     replay: 'Play again',
+    pick: 'Choose a program',
+    officeIndex: 'Parts of SaldoDesk',
+    tillIndex: 'Parts of SaldoDesk Express',
+    railLabel: 'Jump to a part',
+    office: { name: 'SaldoDesk', sub: 'Invoices, stock, payments and reports' },
+    till: { name: 'SaldoDesk Express', sub: 'A touch till for shops and cafés' },
   },
   prices: {
     title: 'Pricing',
@@ -586,6 +604,12 @@ const en: typeof mk = {
     note: '30 days free · no card needed · tablet, computer or phone',
     alt: 'Quick sale in SaldoDesk Express: the receipt on the left, the products by category on the right',
     stepsTitle: 'How it works',
+    guide: {
+      title: 'SaldoDesk Express, step by step',
+      text: 'The till, part by part. Every step has a short video from the till itself, in a made-up café.',
+      link: 'Every step on video',
+      about: 'What SaldoDesk Express is',
+    },
     steps: [
       { title: 'Set it up', text: 'Choose a shop or hospitality. Express prepares a menu with categories, tables and a printer, and you enter your own prices.' },
       { title: 'Sell by touch', text: 'Tap a product, scan a barcode or search. Quantity, discount and a parked receipt are one tap away.' },
@@ -651,7 +675,7 @@ export const SEO: Record<Lang, Record<'kako-raboti' | 'ceni' | 'pomosh' | 'konta
   mk: {
     'kako-raboti': {
       title: 'Како работи програмата за фактури и залиха',
-      description: 'Фактура, залиха, плаќања, ДДВ-04 и извештаи во SaldoDesk: вистински екрани и кратко видео за секој чекор.',
+      description: 'Фактура, залиха, плаќања, ДДВ-04 и извештаи во SaldoDesk, и касата SaldoDesk Express: вистински екрани и кратко видео за секој чекор.',
     },
     ceni: {
       title: 'Цени на програмата за фактури и залиха',
@@ -673,7 +697,7 @@ export const SEO: Record<Lang, Record<'kako-raboti' | 'ceni' | 'pomosh' | 'konta
   en: {
     'kako-raboti': {
       title: 'How the invoicing and stock software works',
-      description: 'Invoices, stock, payments, VAT-04 and reports in SaldoDesk: real screens and a short video for every step.',
+      description: 'Invoices, stock, payments, VAT-04 and reports in SaldoDesk, and the SaldoDesk Express till: real screens and a short video for every step.',
     },
     ceni: {
       title: 'Pricing for the invoicing and stock software',

@@ -27,7 +27,7 @@ An advance with an advance invoice issued for it is not offered under **Use it**
 3. Tick the advance invoice. The amount fills in by itself: how much is left, but not more than the invoice. You can change it, in whole denars.
 4. Under the list you see **Total**, **Advance** and **To pay**.
 
-<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/en/payments-avans-del.webp" alt="The Advance section on a new invoice" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:3.83%;top:53.07%;width:91.56%;height:20.44%"></span><span class="shot-tag is-above is-right" style="bottom:46.93%;left:49.61%">Click here</span></span><figcaption>The Advance section on a new invoice</figcaption></figure>
+<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/en/payments-avans-del.webp" alt="The Advance section on a new invoice" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:3.83%;top:53.03%;width:91.56%;height:20.44%"></span><span class="shot-tag is-above is-right" style="bottom:46.97%;left:49.61%">Click here</span></span><figcaption>The Advance section on a new invoice</figcaption></figure>
 
 5. Click **Issue**. The advance is deducted when the invoice is issued.
 

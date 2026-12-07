@@ -9,6 +9,7 @@ const { lang, page, subpath } = Astro.props
 const t = useT(lang)
 
 // The tabs (owner 2026-11-26): Функции, Преглед, Цени, Помош, Контакт.
+// „Express чекор по чекор" belongs to the Express tab.
 const NAV = TABS.map((p) => ({ href: pageHref(lang, p), label: t(`page.${p}`), current: p === page }))
 const langHref = (l: Lang) => (subpath ? `/${l}/${subpath}` : pageHref(l, page))
 const sun = '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>'
@@ -109,8 +110,9 @@ const moon = '<path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z"/>'
   :global(:root[data-theme='light']) .seg-light { background: var(--tx); color: var(--bg); }
 
   .site-menu:not([hidden]) { animation: menu-in 0.22s ease-out; }
-  /* On a phone the page behind the open menu stays still (a swipe on the menu used to scroll it). */
-  @media (max-width: 767px) {
+  /* The page behind the open menu stays still (a swipe on the menu used to scroll it): on a
+     phone and on a tablet, wherever the menu is shown. */
+  @media (max-width: 1023px) {
     :global(html.menu-open), :global(html.menu-open body) { overflow: hidden; }
     .site-menu nav { overscroll-behavior: contain; }
   }
@@ -129,6 +131,14 @@ const moon = '<path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z"/>'
       if (open) closer.focus()
       else opener.focus({ preventScroll: true })
     }
+    // Tab stays inside the open menu (it covers the whole screen), going round from the last to the first.
+    menu.addEventListener('keydown', (e) => {
+      if (e.key !== 'Tab') return
+      const items = Array.from(menu.querySelectorAll<HTMLElement>('a[href], button:not([disabled])')).filter((x) => x.offsetParent !== null)
+      const first = items[0], last = items[items.length - 1]
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus() }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus() }
+    })
     opener.addEventListener('click', () => set(true))
     closer.addEventListener('click', () => set(false))
     menu.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => { menu.hidden = true; document.documentElement.classList.remove('menu-open') }))

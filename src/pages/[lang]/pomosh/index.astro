@@ -20,7 +20,7 @@ const href = (id: string) => `${pageHref(lang, 'pomosh')}${id}/`
 ---
 <Base lang={lang} page="pomosh" title={SEO[lang].pomosh.title} description={SEO[lang].pomosh.description}>
   <section class="relative overflow-hidden">
-    <div class="glow -right-32 -top-24 h-[28rem] w-[28rem]" style="background:var(--glow-a)" aria-hidden="true"></div>
+    <div class="glow-fade" aria-hidden="true"><div class="glow -right-32 -top-24 h-[28rem] w-[28rem]" style="background:var(--glow-a)"></div></div>
     <div class="wrap relative pt-14 pb-8 md:pt-20">
       <h1 class="text-[2.4rem] md:text-[3.5rem]">{C.title}</h1>
       <p class="mt-4 max-w-3xl text-lg text-mut md:text-xl">{C.text(all.length)}</p>

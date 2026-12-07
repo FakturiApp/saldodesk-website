@@ -21,7 +21,7 @@ For each machine: **IP address**, **Last seen**, the pages counted, **Toner** an
 ## New agent
 1. In **SNMP agents**, click **+ New agent**.
 
-<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/1000"><img src="/help-img/en/rentals-monitoring-agent.webp" alt="The SNMP agents section and the New agent button" width="1280" height="1000" loading="lazy" decoding="async"><span class="shot-ring" style="left:86.91%;top:90.73%;width:9.11%;height:3.80%"></span><span class="shot-tag is-above is-left" style="bottom:9.27%;right:8.54%">Click here</span></span><figcaption>The SNMP agents section and the New agent button</figcaption></figure>
+<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/1000"><img src="/help-img/en/rentals-monitoring-agent.webp" alt="The SNMP agents section and the New agent button" width="1280" height="1000" loading="lazy" decoding="async"><span class="shot-ring" style="left:86.91%;top:80.13%;width:9.11%;height:3.80%"></span><span class="shot-tag is-above is-left" style="bottom:19.87%;right:8.54%">Click here</span></span><figcaption>The SNMP agents section and the New agent button</figcaption></figure>
 
 2. Enter the **Agent name**, and if you want, the **Partner** and **Subnet (optional)**.
 3. Click **+ New agent** under the fields.
