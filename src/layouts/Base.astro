@@ -18,8 +18,10 @@ interface Props {
   canonicalLang?: Lang
   /** A page no search engine should list (the 404): no canonical, no language links. */
   noindex?: boolean
+  /** Where the phone's bottom bar sends „Пробајте“ (default: the office's sign-up). */
+  ctaHref?: string
 }
-const { lang, page, title, description, subpath, canonicalLang, noindex = false } = Astro.props
+const { lang, page, title, description, subpath, canonicalLang, noindex = false, ctaHref } = Astro.props
 const t = useT(lang)
 const site = Astro.site ?? new URL('https://saldodesk.mk')
 /** A title that already names SaldoDesk (SaldoDesk Express) gets no second „SaldoDesk". */
@@ -70,12 +72,12 @@ const canonical = new URL(hrefFor(canonicalLang ?? lang), site).href
   </head>
   <body class="flex min-h-dvh flex-col">
     <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded-lg focus:bg-surface focus:px-4 focus:py-2 focus:shadow">{t('skip')}</a>
-    <Header lang={lang} page={page} subpath={subpath} />
+    <Header lang={lang} page={page} subpath={subpath} ctaHref={ctaHref} />
     <main id="main" class="flex-1">
       <slot />
     </main>
     <Footer lang={lang} />
-    <MobileCta lang={lang} />
+    <MobileCta lang={lang} href={ctaHref} />
     <script>
       // Remember a language the visitor picked, for the root page's one-time choice.
       // Storage may be blocked (private window): the site works the same without it.

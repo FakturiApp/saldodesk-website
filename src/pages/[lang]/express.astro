@@ -36,7 +36,7 @@ const CROP: Record<string, { x: number; y: number; w: number; h: number }> = {
 }
 const link = 'inline-flex min-h-11 items-center gap-2 font-bold underline decoration-hi decoration-4 underline-offset-4'
 ---
-<Base lang={lang} page="express" title={SEO[lang].express.title} description={SEO[lang].express.description}>
+<Base lang={lang} page="express" title={SEO[lang].express.title} description={SEO[lang].express.description} ctaHref={kasaSignupUrl(lang)}>
   <section class="relative -mt-16 overflow-hidden pt-24 pb-14 md:-mt-[4.75rem] md:pt-[8.5rem] md:pb-20">
     <div class="glow -right-40 -top-40 h-[36rem] w-[36rem]" style="background:var(--glow-a)" aria-hidden="true"></div>
     <div class="wrap relative grid items-center gap-12 lg:grid-cols-[1fr_1.35fr]">
@@ -182,5 +182,5 @@ const link = 'inline-flex min-h-11 items-center gap-2 font-bold underline decora
     <p class="mt-8"><a href={pageHref(lang, 'ceni')} class={link}>{E.compareLink} <Arrow /></a></p>
   </section>
 
-  <CtaBand lang={lang} section="express" />
+  <CtaBand lang={lang} section="express" href={kasaSignupUrl(lang)} />
 </Base>

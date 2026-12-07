@@ -117,7 +117,8 @@ export const FLOWS = {
       [{ hover: "main h2:text-is('Продажба и изглед')", on: true }, { pause: 600 }, { scroll: 320 }, { hover: "main h2:text-is('Вие и помош')", on: true }, { pause: 900 }],
       [{ click: `main nav a:text-is('${L('Податоци за фирмата', 'Company details')}')` }, { wait: "main label:has-text('Име на фирмата') input" }, { pause: 1300 }],
       [{ click: "main nav a:text-is('Овој уред')" }, { wait: "main [role=radio]:text-is('Темна')" }, { pause: 500 },
-        { click: "main [role=radio]:text-is('Темна')" }, { pause: 1300 }, { click: `main [role=radio]:text-is('${L('Светла', 'Light')}')` }, { pause: 900 }],
+        // Point at the other theme, then choose „Темна“: every video stays dark (owner 07.12).
+        { hover: `main [role=radio]:text-is('${L('Светла', 'Light')}')` }, { pause: 900 }, { click: "main [role=radio]:text-is('Темна')" }, { pause: 1300 }],
     ],
   },
   'x-izgled': {

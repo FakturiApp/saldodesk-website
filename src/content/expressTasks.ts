@@ -36,7 +36,7 @@ export const EXPRESS_AREAS: ExpressArea[] = [
         },
         steps: [
           { mk: 'Во горното мени допрете „Брза продажба“.', en: 'In the top menu, tap "Quick sale".' },
-          { mk: 'Допрете категорија, на пример „Топли напитоци“.', en: 'Tap a category, for example "Hot drinks".' },
+          { mk: 'Допрете категорија, на пример „Топли напитоци“.', en: 'Tap a category, for example the hot drinks.' },
           { mk: 'Допрете производ. Секој допир додава уште еден.', en: 'Tap a product. Every tap adds one more.' },
           { mk: 'Допрете „Наплати“.', en: 'Tap "Charge".' },
           { mk: 'Изберете брза банкнота. Кусурот се пресметува сам.', en: 'Pick a quick banknote. The change is worked out for you.' },
@@ -139,7 +139,7 @@ export const EXPRESS_AREAS: ExpressArea[] = [
     title: { mk: 'Управување', en: 'Management' },
     intro: {
       mk: 'Производите, цените и луѓето, на истиот таблет или на телефонот на сопственикот.',
-      en: 'Products, prices and people, on the same tablet or on the owner’s phone.',
+      en: 'Products, prices and people, on the same tablet or on the owner\'s phone.',
     },
     tasks: [
       {
@@ -213,7 +213,7 @@ export const EXPRESS_AREAS: ExpressArea[] = [
           en: 'Soft, strong or solid colours, shape and size; the preview follows at once.',
         },
         steps: [
-          { mk: 'Во „Подесувања“ допрете „Изглед на касата“.', en: 'In "Settings", tap "The till’s look".' },
+          { mk: 'Во „Подесувања“ допрете „Изглед на касата“.', en: 'In "Settings", tap "The till\'s look".' },
           { mk: 'Кај „Јачина на боите“ пробајте „Силни“, па „Полни“: прегледот горе се менува веднаш.', en: 'Under "Colour strength", try "Strong", then "Solid": the preview above changes at once.' },
           { mk: 'Изберете облик на копчињата, на пример „Многу заоблени“.', en: 'Choose the button shape, for example "Very rounded".' },
           { mk: 'Допрете „Зачувај“ и касата го добива новиот изглед.', en: 'Tap "Save" and the till takes the new look.' },

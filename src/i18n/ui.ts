@@ -41,7 +41,7 @@ export const NAV: Page[] = ['kako-raboti', 'express', 'ceni', 'pomosh', 'kontakt
 const mk = {
   'site.title': 'Програма за фактури, залиха и ДДВ — SaldoDesk',
   'site.description':
-    'Фактури, залиха, долгови и ДДВ за македонски фирми. Работи во прелистувач. 30 дена бесплатно.',
+    'Фактури, залиха, долгови и ДДВ за македонски фирми. Работи во прелистувач. Пробајте бесплатно.',
   'skip': 'Прескокни до содржината',
   'menu': 'Мени',
   'menu.close': 'Затвори мени',
@@ -52,7 +52,7 @@ const mk = {
   'video.zoom': 'Одблиску',
   'video.fit': 'Цел кадар',
   'video.full': 'На цел екран',
-  'cta.free': '30 дена бесплатно',
+  'cta.free': 'Бесплатно',
   'cta.noCard': 'без картичка',
   'lang.label': 'Јазик',
   'nav.main': 'Главно мени',
@@ -80,7 +80,7 @@ const mk = {
 const en: typeof mk = {
   'site.title': 'Invoicing, stock and VAT software for North Macedonia — SaldoDesk',
   'site.description':
-    'Invoices, stock, debts and VAT for businesses in North Macedonia. Runs in your browser. Free for 30 days.',
+    'Invoices, stock, debts and VAT for businesses in North Macedonia. Runs in your browser. Try it free.',
   'skip': 'Skip to content',
   'menu': 'Menu',
   'menu.close': 'Close menu',
@@ -91,7 +91,7 @@ const en: typeof mk = {
   'video.zoom': 'Close-up',
   'video.fit': 'Whole frame',
   'video.full': 'Full screen',
-  'cta.free': '30 days free',
+  'cta.free': 'Free',
   'cta.noCard': 'no card needed',
   'lang.label': 'Language',
   'nav.main': 'Main menu',

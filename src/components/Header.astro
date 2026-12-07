@@ -4,8 +4,10 @@ import LangSwitch from './LangSwitch.astro'
 import Arrow from './Arrow.astro'
 import { type Lang, type Page, NAV as TABS, LANGS, LANG_LABEL, LANG_NAME, useT, pageHref, signupUrl, loginUrl } from '../i18n/ui'
 
-interface Props { lang: Lang; page?: Page; subpath?: string }
-const { lang, page, subpath } = Astro.props
+/** `ctaHref`: where „Пробајте“ goes — the office sign-up unless the page says otherwise (Express → the till’s). */
+interface Props { lang: Lang; page?: Page; subpath?: string; ctaHref?: string }
+const { lang, page, subpath, ctaHref } = Astro.props
+const trialHref = ctaHref ?? signupUrl(lang)
 const t = useT(lang)
 
 // The tabs (owner 2026-11-26): Функции, Преглед, Цени, Помош, Контакт.
@@ -40,7 +42,7 @@ const moon = '<path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z"/>'
       </button>
       <a href={loginUrl(lang)} class="hidden whitespace-nowrap rounded-full px-3.5 py-2 text-[0.9375rem] font-semibold text-tx hover:bg-surface-2 lg:inline-block">{t('cta.login')}</a>
       <!-- On a phone the call to try it lives in the bar at the bottom (MobileCta). -->
-      <a href={signupUrl(lang)} class="pill pill-accent pill-sm hidden sm:inline-flex" data-event="cta_trial_click" data-section="header">
+      <a href={trialHref} class="pill pill-accent pill-sm hidden sm:inline-flex" data-event="cta_trial_click" data-section="header">
         <span>{t('cta.trial')}</span><span class="pill-arrow"><Arrow /></span>
       </a>
       <button type="button" data-menu-open aria-controls="site-menu" aria-expanded="false" aria-label={t('menu')}
@@ -82,7 +84,7 @@ const moon = '<path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z"/>'
     </div>
   </nav>
   <div class="shrink-0 space-y-2.5 border-t border-line px-4 pt-4 pb-[max(1.25rem,env(safe-area-inset-bottom))]">
-    <a href={signupUrl(lang)} class="pill pill-accent w-full justify-between" data-event="cta_trial_click" data-section="menu">
+    <a href={trialHref} class="pill pill-accent w-full justify-between" data-event="cta_trial_click" data-section="menu">
       <span>{t('cta.trial')}</span><span class="pill-arrow"><Arrow /></span>
     </a>
     <a href={loginUrl(lang)} class="pill pill-ghost w-full justify-center">{t('cta.login')}</a>

@@ -108,7 +108,7 @@ export function moduleBadge(key: ModKey, lang: Lang): string | null {
  *  claim below is true in the app. */
 export const OFFER_CONFIRMED = false
 export const OFFER_CLAIMS = [
-  '30 дена бесплатно, со сите модули (секоја нова фирма, без да вклучува рачно)',
+  'Бесплатна проба, со сите модули (секоја нова фирма, без да вклучува рачно)',
   'Без картичка за пробата',
   'Плаќање по фактура, со банкарски трансфер; ништо не се наплаќа автоматски',
   'По пробата без плаќање: податоците остануваат за читање и извоз',
@@ -121,7 +121,7 @@ const mk = {
     title: 'Фактури, залиха и долгови **на едно место.**',
     text: 'Програма за македонски фирми. Работи во прелистувач, без инсталација.',
     cta2: 'Погледнете како работи',
-    note: '30 дена бесплатно · без картичка',
+    note: 'Бесплатно · без картичка',
     alt: 'Нова фактура во SaldoDesk: под ставката се залихата, набавната цена и последната платена цена.',
     whatTitle: 'Што можете да правите',
     allFeatures: 'Сè што може програмата',
@@ -129,12 +129,12 @@ const mk = {
     tourText: 'Секој дел од програмата, со вистински екрани и чекори за секоја работа.',
     tourCta: 'Како работи',
     priceTitle: (from: string) => `Од ${from} ден. месечно`,
-    priceText: 'Express, Complete и Про, и два пакети само за канцеларија. 30 дена бесплатно. Плаќате по фактура.',
+    priceText: 'Express, Complete и Про, и два пакети само за канцеларија. Пробајте бесплатно. Плаќате по фактура.',
     priceCta: 'Погледнете ги цените',
     /** The three products, right under the hero (owner 07.12). */
     products: {
       title: 'Кој SaldoDesk ви треба?',
-      text: 'Касата, канцеларијата или сè заедно. Секој пакет го пробувате 30 дена бесплатно.',
+      text: 'Касата, канцеларијата или сè заедно. Секој пакет го пробувате бесплатно.',
       eyebrow: 'SaldoDesk',
       perMonth: 'ден. месечно',
       whoLabel: 'За кого',
@@ -180,7 +180,7 @@ const mk = {
   },
   prices: {
     title: 'Цени',
-    text: '30 дена бесплатно, со сите модули. Потоа плаќате по фактура.',
+    text: 'Пробајте бесплатно, со сите модули. Потоа плаќате по фактура.',
     todo: 'цените и составот на пакетите се примерни',
     month: 'Месечно',
     year: 'Годишно',
@@ -211,7 +211,7 @@ const mk = {
           'Маси, келнери и нарачки за кујна, за угостителство',
           'Смена, пресек X и дневен извештај Z',
           'Производи и цени, и увоз од Excel',
-          'Секој продава со свој ПИН, а цените ги менува само администраторот',
+          'Секој продава со свој ПИН, а цените ги менува само сопственикот',
         ],
         note: 'Само каса. Фактурите до фирми, залихата по документи и ДДВ книгите се во Complete и Про.',
       },
@@ -280,7 +280,7 @@ const mk = {
     /** SaldoDesk for Windows (owner 04.12): ONE installer, two icons, offline selling.
      *  The installer is handed out by the app to a signed-in administrator (it links the
      *  PC to the company's server); the site says where, never a public file. Every line
-     *  must stay true of the app: Express → Управување → Компјутери, Подесувања →
+     *  must stay true of the app: Express → Подесувања → Компјутери, Подесувања →
      *  Синхронизација → Компјутери, `OFFLINE_LIMIT_WORKING_DAYS` = 5. */
     desktop: {
       title: 'SaldoDesk за Windows: касата продава и без интернет',
@@ -296,10 +296,10 @@ const mk = {
       howTitle: 'Каде се презема',
       how: [
         'Отворете сметка или најавете се.',
-        'Во SaldoDesk Express: Управување → Компјутери. Во канцеларијата: Подесувања → Синхронизација → Компјутери.',
+        'Во SaldoDesk Express: Подесувања → Компјутери. Во канцеларијата: Подесувања → Синхронизација → Компјутери.',
         '„Преземи SaldoDesk за Windows“, инсталирајте, па поврзете го компјутерот со кодот.',
       ],
-      note: 'Windows 10 или 11 (64-битен). Без интернет компјутерот работи до 5 работни дена; масите, смената и извештаите X/Z чекаат на врската. Таблет и телефон работат преку прелистувач, со интернет.',
+      note: 'Windows 10 или 11 (64-битен). Без интернет компјутерот работи до 5 работни дена; масите, смената, влогот и подигањето и извештаите X/Z чекаат на врската. Таблет и телефон работат преку прелистувач, со интернет.',
       cta: 'Најавете се за преземање',
     },
     factsTitle: 'Како се плаќа',
@@ -322,7 +322,7 @@ const mk = {
     todoEmail: 'е-пошта',
     todoHours: 'денови и часови',
   },
-  cta: { title: 'Пробајте го на вашата фирма.', note: '30 дена бесплатно · без картичка' },
+  cta: { title: 'Пробајте го на вашата фирма.', note: 'Бесплатно · без картичка' },
   /** SaldoDesk Express's own page (owner 07.12): what it is, how it works, the two ways of
    *  selling, what you can make your own, who it is for, and how it stands next to Complete
    *  and Про. The pictures are the till's real screens on a made-up café. */
@@ -332,7 +332,7 @@ const mk = {
     text: 'Express е касата на SaldoDesk. Продавате на допир, печатите фискална сметка и ја затворате смената со дневен извештај. За киоск, пекара, продавница, кафуле или бар.',
     cta: 'Пробајте Express',
     priceLink: 'Цена и состав на Express',
-    note: '30 дена бесплатно · без картичка · таблет, компјутер или телефон',
+    note: 'Бесплатно · без картичка · таблет, компјутер или телефон',
     alt: 'Брза продажба во SaldoDesk Express: сметка лево, производите по категории десно',
     stepsTitle: 'Како работи',
     guide: {
@@ -342,7 +342,7 @@ const mk = {
       about: 'Што е SaldoDesk Express',
     },
     steps: [
-      { title: 'Подесете ја', text: 'Изберете продавница или угостителство. Express ви подготвува мени со категории, маси и печатач, а вие ги внесувате вашите цени.' },
+      { title: 'Подесете ја', text: 'Изберете продавница или угостителство. Express ви подготвува категории, а за угостителство и готово мени и маси. Производите и цените ги ставате по свое.' },
       { title: 'Продавајте на допир', text: 'Допрете производ, скенирајте баркод или пребарајте. Количина, попуст и паркирана сметка се на едно допирање.' },
       { title: 'Наплатете', text: 'Готовина, картичка или двете. Касата го пресметува кусурот и ја печати фискалната сметка.' },
       { title: 'Затворете ја смената', text: 'Пресек X во текот на денот. На крајот ја броите готовината и печатите дневен извештај Z.' },
@@ -366,7 +366,7 @@ const mk = {
       { img: 'express-kujna', title: 'Кујна и шанк', text: 'Секоја нарачка е картичка. По 10 минути добива жолт раб, по 15 црвен, а нова нарачка ѕвони. Минутите ги одредувате вие.' },
     ],
     makeTitle: 'Прилагодете ја по свое',
-    makeText: 'Сè се подесува од Управување, без повик до нас. Секоја промена на изгледот ја гледате однапред.',
+    makeText: 'Сè се подесува од Подесувања (⚙), без повик до нас. Секоја промена на изгледот ја гледате однапред.',
     make: [
       { img: 'express-raspored', title: 'Распоред на просториите', text: 'Нацртајте ја салата и терасата. Маси квадратни, правоаголни, тркалезни, овални или шанкерски, со столици, фотељи, столчиња или клупи. Додајте шанк, врати, прозорци, цвеќе и натписи.' },
       { img: 'express-podesuvanja', title: 'Изглед на касата', text: 'Големина, облик и боја на копчињата, слика на производот и поголем текст. Секој уред може да има светла или темна тема и свој јазик.' },
@@ -380,7 +380,7 @@ const mk = {
       { icon: 'history', title: 'Смена и промет', text: 'Пресек X, дневен извештај Z, промет по ден и месецот во Excel.' },
       { icon: 'doc', title: 'Цени од Excel', text: 'Производите и цените ги внесувате од табела, а многу цени менувате одеднаш.' },
       { icon: 'shield', title: 'Режим за обука', text: 'Нов вработен вежба на вистинската каса, без да печати и без да се запише продажба.' },
-      { icon: 'lock', title: 'Заклучен уред', text: 'Уредот во локалот останува во касата, а вработените не излегуваат од неа.' },
+      { icon: 'lock', title: 'Заклучен уред', text: 'Излезот од касата бара ПИН на менаџер, па уредот во локалот останува во касата.' },
       { icon: 'pin', title: 'Упатство во касата', text: 'Пребарливо упатство за секој екран, достапно од Подесувања.' },
     ],
     whoTitle: 'За кого е Express',
@@ -402,7 +402,7 @@ const en: typeof mk = {
     title: 'Invoices, stock and debts **in one place.**',
     text: 'Business software for companies in North Macedonia. Runs in your browser, nothing to install.',
     cta2: 'See how it works',
-    note: '30 days free · no card needed',
+    note: 'Free · no card needed',
     alt: 'A new invoice in SaldoDesk: under the line, the stock, the cost price and the last price paid.',
     whatTitle: 'What you can do',
     allFeatures: 'Everything the program does',
@@ -410,11 +410,11 @@ const en: typeof mk = {
     tourText: 'Every part of the program, with real screens and the steps for each job.',
     tourCta: 'How it works',
     priceTitle: (from: string) => `From ${from} MKD a month`,
-    priceText: 'Express, Complete and Pro, plus two packages for the office alone. 30 days free. You pay by invoice.',
+    priceText: 'Express, Complete and Pro, plus two packages for the office alone. Try it free. You pay by invoice.',
     priceCta: 'See pricing',
     products: {
       title: 'Which SaldoDesk do you need?',
-      text: 'The till, the office, or everything together. You can try every package free for 30 days.',
+      text: 'The till, the office, or everything together. You can try every package free.',
       eyebrow: 'SaldoDesk',
       perMonth: 'MKD a month',
       whoLabel: 'For',
@@ -460,7 +460,7 @@ const en: typeof mk = {
   },
   prices: {
     title: 'Pricing',
-    text: '30 days free, with every module. After that, you pay by invoice.',
+    text: 'Try it free, with every module. After that, you pay by invoice.',
     todo: 'example prices and package contents',
     month: 'Monthly',
     year: 'Yearly',
@@ -490,7 +490,7 @@ const en: typeof mk = {
           'Tables, waiters and kitchen orders, for hospitality',
           'Shifts, X report and daily Z report',
           'Products and prices, with import from Excel',
-          'Everyone sells with their own PIN, and only the admin changes prices',
+          'Everyone sells with their own PIN, and only the owner changes prices',
         ],
         note: 'The till alone. Invoices to businesses, stock by documents and the VAT books come with Complete and Pro.',
       },
@@ -568,10 +568,10 @@ const en: typeof mk = {
       howTitle: 'Where to download it',
       how: [
         'Create an account or sign in.',
-        'In SaldoDesk Express: Manage → Computers. In the office: Settings → Synchronization → Computers.',
+        'In SaldoDesk Express: Settings → Computers. In the office: Settings → Synchronization → Computers.',
         '“Download SaldoDesk for Windows”, install it, then link the computer with the code.',
       ],
-      note: 'Windows 10 or 11 (64-bit). Without the internet a computer works for up to 5 working days; tables, the shift and X/Z reports wait for the link. Tablets and phones work in the browser, online.',
+      note: 'Windows 10 or 11 (64-bit). Without the internet a computer works for up to 5 working days; tables, the shift, cash in and out, and X/Z reports wait for the link. Tablets and phones work in the browser, online.',
       cta: 'Sign in to download',
     },
     factsTitle: 'How payment works',
@@ -594,14 +594,14 @@ const en: typeof mk = {
     todoEmail: 'e-mail address',
     todoHours: 'days and hours',
   },
-  cta: { title: 'Try it on your own business.', note: '30 days free · no card needed' },
+  cta: { title: 'Try it on your own business.', note: 'Free · no card needed' },
   express: {
     eyebrow: 'SaldoDesk Express',
     title: 'A touch till, **quick and simple.**',
     text: 'Express is the SaldoDesk till. You sell by touch, print the fiscal receipt and close the shift with the daily report. For a kiosk, bakery, shop, café or bar.',
     cta: 'Try Express',
     priceLink: 'Express price and contents',
-    note: '30 days free · no card needed · tablet, computer or phone',
+    note: 'Free · no card needed · tablet, computer or phone',
     alt: 'Quick sale in SaldoDesk Express: the receipt on the left, the products by category on the right',
     stepsTitle: 'How it works',
     guide: {
@@ -611,7 +611,7 @@ const en: typeof mk = {
       about: 'What SaldoDesk Express is',
     },
     steps: [
-      { title: 'Set it up', text: 'Choose a shop or hospitality. Express prepares a menu with categories, tables and a printer, and you enter your own prices.' },
+      { title: 'Set it up', text: 'Choose a shop or hospitality. Express prepares the categories, and for hospitality a ready menu and tables too. You set your own products and prices.' },
       { title: 'Sell by touch', text: 'Tap a product, scan a barcode or search. Quantity, discount and a parked receipt are one tap away.' },
       { title: 'Take payment', text: 'Cash, card or both. The till works out the change and prints the fiscal receipt.' },
       { title: 'Close the shift', text: 'An X report during the day. At the end you count the cash and print the daily Z report.' },
@@ -635,7 +635,7 @@ const en: typeof mk = {
       { img: 'express-kujna', title: 'Kitchen and bar', text: 'Every order is a card. After 10 minutes it gets an amber edge, after 15 a red one, and a new order chimes. You choose the minutes.' },
     ],
     makeTitle: 'Make it your own',
-    makeText: 'Everything is set in Manage, without calling us. You see every change to the look before you save it.',
+    makeText: 'Everything is set in Settings (⚙), without calling us. You see every change to the look before you save it.',
     make: [
       { img: 'express-raspored', title: 'Room layout', text: 'Draw the room and the terrace. Square, long, round, oval or bar tables, with chairs, armchairs, stools or benches. Add the bar, doors, windows, plants and labels.' },
       { img: 'express-podesuvanja', title: 'The till\'s look', text: 'Button size, shape and colour, the product picture and larger text. Each device can have a light or dark theme and its own language.' },
@@ -649,7 +649,7 @@ const en: typeof mk = {
       { icon: 'history', title: 'Shift and turnover', text: 'X report, daily Z report, turnover by day and the month in Excel.' },
       { icon: 'doc', title: 'Prices from Excel', text: 'Enter products and prices from a spreadsheet, and change many prices at once.' },
       { icon: 'shield', title: 'Training mode', text: 'A new employee practises on the real till, without printing and without a sale being recorded.' },
-      { icon: 'lock', title: 'Locked device', text: 'The device in the venue stays on the till, and staff cannot leave it.' },
+      { icon: 'lock', title: 'Locked device', text: 'Leaving the till needs a manager\'s PIN, so the device in the venue stays on the till.' },
       { icon: 'pin', title: 'A guide in the till', text: 'A searchable guide to every screen, opened from Settings.' },
     ],
     whoTitle: 'Who Express is for',
@@ -679,7 +679,7 @@ export const SEO: Record<Lang, Record<'kako-raboti' | 'ceni' | 'pomosh' | 'konta
     },
     ceni: {
       title: 'Цени на програмата за фактури и залиха',
-      description: 'SaldoDesk Express е каса на допир за продавница и кафуле. Complete ги спојува канцеларијата и касата, а Про нуди сè во еден пакет. 30 дена бесплатно, без картичка, а потоа плаќате по фактура.',
+      description: 'SaldoDesk Express е каса на допир за продавница и кафуле. Complete ги спојува канцеларијата и касата, а Про нуди сè во еден пакет. Пробајте бесплатно, без картичка, а потоа плаќате по фактура.',
     },
     express: {
       title: 'SaldoDesk Express: каса на допир за продавница и кафуле',
@@ -701,7 +701,7 @@ export const SEO: Record<Lang, Record<'kako-raboti' | 'ceni' | 'pomosh' | 'konta
     },
     ceni: {
       title: 'Pricing for the invoicing and stock software',
-      description: 'SaldoDesk Express is a touch till for shops and cafés. Complete joins the office and the till, and Pro gives you everything in one package. 30 days free, no card, and after that you pay by invoice.',
+      description: 'SaldoDesk Express is a touch till for shops and cafés. Complete joins the office and the till, and Pro gives you everything in one package. Try it free, no card, and after that you pay by invoice.',
     },
     express: {
       title: 'SaldoDesk Express: a touch till for shops and cafés',

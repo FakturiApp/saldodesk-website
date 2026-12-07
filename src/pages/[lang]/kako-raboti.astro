@@ -17,7 +17,7 @@ import { EXPRESS_AREAS } from '../../content/expressTasks'
 import { shotSrc } from '../../content/shots'
 import TaskCard from '../../components/TaskCard.astro'
 import { helpArticles } from '../../content/helpCopy'
-import { LANGS, type Lang, kasaSignupUrl, pageHref } from '../../i18n/ui'
+import { LANGS, type Lang, kasaSignupUrl, pageHref, signupUrl } from '../../i18n/ui'
 
 export function getStaticPaths() {
   return LANGS.map((lang) => ({ params: { lang } }))
@@ -46,7 +46,8 @@ const PRODUCTS = [
 
   <PageHead title={K.title} text={K.text}>
     <!-- The switch: which program to walk through. -->
-    <div role="tablist" aria-label={K.pick} class="mt-7 grid max-w-3xl gap-3 sm:grid-cols-2" data-products>
+    <div role="tablist" aria-label={K.pick} class="mt-7 grid max-w-3xl gap-3 sm:grid-cols-2" data-products
+         data-signup-office={signupUrl(lang)} data-signup-express={kasaSignupUrl(lang)}>
       {PRODUCTS.map((p, i) => (
         <button type="button" role="tab" id={`tab-${p.key}`} aria-controls={`p-${p.key}`} data-prod-tab={p.key}
                 aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1}
@@ -265,8 +266,13 @@ const PRODUCTS = [
   // The switch between the two programs: tabs (click, ← →, Home/End); the choice is kept in the
   // address (`?p=express`) so a link or a reload opens the same program.
   const tabs = Array.from(document.querySelectorAll<HTMLButtonElement>('button[data-prod-tab]'))
+  // The bottom band and the phone's bar follow the switch: the till's sign-up on Express.
+  const doors = document.querySelector<HTMLElement>('[data-products]')?.dataset
+  const trials = document.querySelectorAll<HTMLAnchorElement>('[data-cta-band] a[data-event="cta_trial_click"], [data-mobile-cta] a[data-event="cta_trial_click"], a[data-event="cta_trial_click"][data-section="header"], a[data-event="cta_trial_click"][data-section="menu"]')
   const show = (key: string, focus = false) => {
     root.dataset.product = key
+    const door = key === 'express' ? doors?.signupExpress : doors?.signupOffice
+    if (door) trials.forEach((a) => (a.href = door))
     tabs.forEach((t) => {
       const on = t.dataset.prodTab === key
       t.setAttribute('aria-selected', String(on))
