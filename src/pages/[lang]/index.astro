@@ -1,13 +1,14 @@
 ---
-// Почетна — a short overview (owner 2026-11-26): what it is, what you can do (each card
-// opens its task on „Како работи"), a look at the program, the price, the closing call.
+// Почетна — a short overview (owner 2026-11-26): what it is, the three products (owner 07.12:
+// Express, Complete, Pro, so a visitor knows at once which one is theirs), what you can do
+// (each card opens its task on „Како работи"), a look at the program, the price, the closing call.
 import Base from '../../layouts/Base.astro'
 import Rich from '../../components/Rich.astro'
 import Arrow from '../../components/Arrow.astro'
 import Icon from '../../components/Icon.astro'
 import AppShot from '../../components/AppShot.astro'
 import CtaBand from '../../components/CtaBand.astro'
-import { PACKS, SITE } from '../../content/site'
+import { LADDER, PACKS, SITE } from '../../content/site'
 import Todo from '../../components/Todo.astro'
 import { shotSrc } from '../../content/shots'
 import AppIcon from '../../components/AppIcon.astro'
@@ -20,6 +21,8 @@ export function getStaticPaths() {
 const lang = Astro.params.lang as Lang
 const t = useT(lang)
 const H = SITE[lang].home
+const PR = H.products
+const names = SITE[lang].prices
 const cards = AREAS
 const look = AREAS.find((a) => a.id === 'dokumenti')!.screen
 const link = 'inline-flex items-center gap-2 font-bold underline decoration-hi decoration-4 underline-offset-4'
@@ -57,6 +60,49 @@ const app = JSON.stringify({
           showed mostly the half-done setup checklist). On a phone: the line and what is under it. */}
       <AppShot src={shotSrc({ img: "/shots/faktura.webp", w: 1600, h: 900, caption: { mk: "", en: "" } }, lang)} w={1600} h={900} alt={H.alt} eager crop={{ x: 0.27, y: 0.6, w: 820, h: 230 }} />
     </div>
+  </section>
+
+  {/* The three products (owner 07.12): what each is, who it is for, why you would pick it.
+      Pro is the recommended one, as on Цени. Prices are Цени's examples (the Todo below). */}
+  <section class="wrap py-14 md:py-20" aria-labelledby="products-title">
+    <h2 id="products-title" class="text-3xl md:text-[2.75rem]">{PR.title}</h2>
+    <p class="mt-4 max-w-2xl text-lg text-mut">{PR.text}</p>
+    <ul class="mt-10 grid gap-6 sm:gap-5 lg:grid-cols-3">
+      {LADDER.map((p) => {
+        const c = PR.cards[p.key as 'express' | 'complete' | 'pro']
+        return (
+          <li class:list={['relative flex flex-col rounded-[2rem] p-6 sm:p-7', p.star ? 'plan-star' : 'card']}>
+            {p.star && <p class="plan-star-badge">{names.star}</p>}
+            <div class="flex items-center gap-4">
+              <span class="mod-tile mod-tile-lg"><Icon name={p.icon} class="h-6 w-6" /></span>
+              <div>
+                <p class="plan-mut text-xs font-bold tracking-wide text-mut uppercase">{PR.eyebrow}</p>
+                <h3 class="text-2xl font-extrabold">{names.packs[p.key].name}</h3>
+              </div>
+            </div>
+            <p class="mt-4 num"><span class="text-xl font-extrabold">{fmtNum(lang, p.monthly)}</span> <span class="plan-mut text-sm text-mut">{PR.perMonth}</span></p>
+            <p class="mt-4 text-[0.9375rem]">{c.what}</p>
+            <dl class="mt-5 space-y-3 border-t border-current/15 pt-4 text-[0.9375rem]">
+              <div>
+                <dt class="plan-mut text-xs font-bold tracking-wide text-mut uppercase">{PR.whoLabel}</dt>
+                <dd class="mt-0.5 font-semibold">{c.who}</dd>
+              </div>
+              <div>
+                <dt class="plan-mut text-xs font-bold tracking-wide text-mut uppercase">{PR.whyLabel}</dt>
+                <dd class="mt-0.5">{c.why}</dd>
+              </div>
+            </dl>
+            <span class="flex-1" aria-hidden="true"></span>
+            <div class="mt-6 flex flex-col gap-2.5">
+              <a href={`${pageHref(lang, 'ceni')}#${p.key}`} class:list={['pill justify-between', p.star ? 'pill-accent' : 'pill-solid']} data-event="products_click" data-section={`home-${p.key}`}>
+                <span>{PR.priceLink}</span><span class="pill-arrow"><Arrow /></span>
+              </a>
+              {p.key === 'express' && <a href={pageHref(lang, 'express')} class="inline-flex min-h-11 items-center gap-2 self-start font-bold underline decoration-hi decoration-4 underline-offset-4">{PR.expressLink} <Arrow /></a>}
+            </div>
+          </li>
+        )
+      })}
+    </ul>
   </section>
 
   <section class="wrap py-14 md:py-20">

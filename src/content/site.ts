@@ -5,69 +5,98 @@
 
 import type { Lang } from '../i18n/ui'
 
-/** The packages. Example prices (owner 2026-11-16); yearly = 10 months. */
-export type PackKey = 'osnoven' | 'standard' | 'pro'
+/** The packages, as the app has them (backend/editions.py PLAN_MODULES). The owner's ladder
+ *  (07.12): SaldoDesk Express (the touch till alone, `kasa_shop` / `kasa_cafe`) → SaldoDesk
+ *  Complete (Стандард + the whole Express) → SaldoDesk Pro (everything, the whole Express too),
+ *  Pro the recommended one. Основен and Стандард are the office alone, without a till.
+ *  Example prices (owner 2026-11-16, 04.12); yearly = 10 months. The users are examples as
+ *  well: the app keeps them per plan version (services/plans.py), not per package. */
+export type PackKey = 'express' | 'complete' | 'pro' | 'osnoven' | 'standard'
+export type PackIcon = 'pin' | 'store' | 'globe' | 'doc' | 'warehouse'
 export const YEAR_MONTHS = 10
-export const PACKS: { key: PackKey; monthly: number; users: number; star?: boolean }[] = [
-  { key: 'osnoven', monthly: 500, users: 2 },
-  { key: 'standard', monthly: 1000, users: 5, star: true },
-  { key: 'pro', monthly: 1800, users: 10 },
+export const PACKS: { key: PackKey; monthly: number; users: number; icon: PackIcon; ladder?: true; star?: true }[] = [
+  { key: 'express', monthly: 500, users: 2, icon: 'pin', ladder: true },
+  { key: 'complete', monthly: 1200, users: 5, icon: 'store', ladder: true },
+  { key: 'pro', monthly: 1800, users: 10, icon: 'globe', ladder: true, star: true },
+  { key: 'osnoven', monthly: 500, users: 2, icon: 'doc' },
+  { key: 'standard', monthly: 1000, users: 5, icon: 'warehouse' },
 ]
 export const EXTRA_USER = 150
+/** The main choice: Express, Complete, Pro. */
+export const LADDER = PACKS.filter((p) => p.ladder)
+/** The office alone, without a till: Основен, Стандард. */
+export const OFFICE_ONLY = PACKS.filter((p) => !p.ladder)
+/** The packages with the office (its documents): every one but Express, which is the till
+ *  alone (editions.py: a Каса plan may not call the office). Add-ons are for these only. */
+export const WITH_OFFICE: PackKey[] = PACKS.filter((p) => p.key !== 'express').map((p) => p.key)
+export const pack = (key: PackKey) => PACKS.find((p) => p.key === key)!
 
-/** The till (owner 04.12): SaldoDesk Express, the touch till — its own app, for a shop or a
- *  café — and SaldoDesk Complete, Стандард with the till. In the app: backend/editions.py
- *  (`kasa_shop` / `kasa_cafe`, and `complete` = Стандард's modules + the whole till).
- *  Every line the cards say must stay true of the app. Example prices, like PACKS. */
-export type TillKey = 'kasa' | 'complete'
-export const TILL: { key: TillKey; monthly: number; icon: 'receipt' | 'store' }[] = [
-  { key: 'kasa', monthly: 500, icon: 'receipt' },
-  { key: 'complete', monthly: 1200, icon: 'store' },
-]
 /** What Complete costs against Стандард and Express bought apart. */
 export function completeSaving(): { apart: number; saved: number } {
-  const standard = PACKS.find((p) => p.key === 'standard')!.monthly
-  const kasa = TILL.find((x) => x.key === 'kasa')!.monthly
-  const complete = TILL.find((x) => x.key === 'complete')!.monthly
-  return { apart: standard + kasa, saved: standard + kasa - complete }
+  const apart = pack('standard').monthly + pack('express').monthly
+  return { apart, saved: apart - pack('complete').monthly }
+}
+
+/** What Pro holds that Complete does not, and what Complete would cost with the same:
+ *  its add-ons and the extra users. The honest reason Pro is the recommended one. */
+export function proValue(): { extra: ModKey[]; moreUsers: number; apart: number; saved: number } {
+  const complete = pack('complete')
+  const pro = pack('pro')
+  const extra = MODULES.filter((m) => m.in.includes('pro') && !m.in.includes('complete'))
+  const moreUsers = Math.max(0, pro.users - complete.users)
+  const apart = complete.monthly + extra.reduce((s, m) => s + (m.addon ?? 0), 0) + moreUsers * EXTRA_USER
+  return { extra: extra.map((m) => m.key), moreUsers, apart, saved: apart - pro.monthly }
 }
 
 /** The app's modules (backend/module_catalog.py; Brother is not sold on the site).
- *  `in` = the packages that include it; with any other package it can be added for
- *  `addon` a month. TO MOVE A MODULE BETWEEN PACKAGES, EDIT ITS `in` LIST: the package
- *  cards, the table and the module cards on Цени all follow. Example prices. */
+ *  `in` = the packages that include it, as editions.py PLAN_MODULES grants it; with any other
+ *  package that has the office it can be added for `addon` a month. TO MOVE A MODULE BETWEEN
+ *  PACKAGES, EDIT ITS `in` LIST (and the app's PLAN_MODULES): the cards, the table and the
+ *  module cards on Цени all follow. Example prices. */
 export type ModKey = 'core' | 'warehouse' | 'purchasing' | 'finance' | 'import_export' | 'waste'
   | 'webpage' | 'service' | 'rentals' | 'fiscal'
 export type ModIcon = 'doc' | 'warehouse' | 'cart' | 'money' | 'globe' | 'leaf' | 'store' | 'wrench' | 'printer' | 'receipt'
 export const MODULES: { key: ModKey; icon: ModIcon; in: PackKey[]; addon?: number }[] = [
-  { key: 'core', icon: 'doc', in: ['osnoven', 'standard', 'pro'] },
-  { key: 'warehouse', icon: 'warehouse', in: ['standard', 'pro'], addon: 400 },
-  { key: 'purchasing', icon: 'cart', in: ['standard', 'pro'], addon: 300 },
-  { key: 'finance', icon: 'money', in: ['pro'], addon: 300 },
+  { key: 'core', icon: 'doc', in: ['osnoven', 'standard', 'complete', 'pro'] },
+  { key: 'fiscal', icon: 'receipt', in: ['express', 'osnoven', 'standard', 'complete', 'pro'] },
+  { key: 'warehouse', icon: 'warehouse', in: ['standard', 'complete', 'pro'], addon: 400 },
+  { key: 'purchasing', icon: 'cart', in: ['standard', 'complete', 'pro'], addon: 300 },
+  { key: 'finance', icon: 'money', in: ['standard', 'complete', 'pro'], addon: 300 },
   { key: 'import_export', icon: 'globe', in: ['pro'], addon: 500 },
   { key: 'waste', icon: 'leaf', in: ['pro'], addon: 300 },
-  { key: 'fiscal', icon: 'receipt', in: [], addon: 300 },
-  { key: 'webpage', icon: 'store', in: [], addon: 400 },
+  { key: 'webpage', icon: 'store', in: ['pro'], addon: 400 },
   { key: 'service', icon: 'wrench', in: [], addon: 600 },
   { key: 'rentals', icon: 'printer', in: [], addon: 900 },
 ]
 
+/** The till's own parts, which the app sells only inside a package (module_catalog.py:
+ *  `kasa`, `kasa_tables` are customer-hidden; SaldoDesk for Windows comes with the till). */
+export type TillFeat = 'kasa' | 'tables' | 'offline'
+export const TILL_FEATS: { key: TillFeat; icon: 'pin' | 'cup' | 'monitor'; in: PackKey[] }[] = [
+  { key: 'kasa', icon: 'pin', in: ['express', 'complete', 'pro'] },
+  { key: 'tables', icon: 'cup', in: ['express', 'complete', 'pro'] },
+  { key: 'offline', icon: 'monitor', in: ['express', 'complete', 'pro'] },
+]
+
+/** The order names are said in: from the smallest to the largest. */
+const SAY_ORDER: PackKey[] = ['express', 'osnoven', 'standard', 'complete', 'pro']
+
 /** Package names joined the way people say them: „А", „А и Б", „А, Б и В". */
 export function joinPackNames(keys: PackKey[], lang: Lang): string {
   const P = SITE[lang].prices
-  const names = keys.map((k) => P.packs[k].name)
+  const names = [...keys].sort((a, b) => SAY_ORDER.indexOf(a) - SAY_ORDER.indexOf(b)).map((k) => P.packs[k].name)
   return names.length < 2 ? names.join('') : `${names.slice(0, -1).join(', ')}${P.and}${names[names.length - 1]}`
 }
 
 /** Where a module stands, in the words Цени uses — the ONE badge „Како работи" and the wiki
  *  wear too (review 2026-11-30: three lists said three different things about Набавки and
- *  recurring invoices). null when the module is in every package: nothing to say.
+ *  recurring invoices). null when every package with the office has it: nothing to say.
  *  To move a module, edit its `in` list above; every page follows. */
 export function moduleBadge(key: ModKey, lang: Lang): string | null {
   const m = MODULES.find((x) => x.key === key)
   if (!m) return null
   const P = SITE[lang].prices
-  if (m.in.length === PACKS.length) return null
+  if (WITH_OFFICE.every((k) => m.in.includes(k))) return null
   return m.in.length ? P.inPacks(joinPackNames(m.in, lang)) : P.addonAll
 }
 
@@ -100,8 +129,36 @@ const mk = {
     tourText: 'Секој дел од програмата, со вистински екрани и чекори за секоја работа.',
     tourCta: 'Како работи',
     priceTitle: (from: string) => `Од ${from} ден. месечно`,
-    priceText: 'Три пакети, 30 дена бесплатно со сите модули. Плаќате по фактура.',
+    priceText: 'Express, Complete и Про, и два пакети само за канцеларија. 30 дена бесплатно. Плаќате по фактура.',
     priceCta: 'Погледнете ги цените',
+    /** The three products, right under the hero (owner 07.12). */
+    products: {
+      title: 'Кој SaldoDesk ви треба?',
+      text: 'Касата, канцеларијата или сè заедно. Секој пакет го пробувате 30 дена бесплатно.',
+      eyebrow: 'SaldoDesk',
+      perMonth: 'ден. месечно',
+      whoLabel: 'За кого',
+      whyLabel: 'Зошто',
+      priceLink: 'Цена и состав',
+      expressLink: 'Повеќе за Express',
+      cards: {
+        express: {
+          who: 'Киоск, пекара, мала продавница, кафуле или бар.',
+          what: 'Брза каса на допир со фискална сметка, едноставна за секој продавач. Во угостителство: маси, келнери и нарачки за кујна.',
+          why: 'Продавате преку пулт или шанк и не ви треба канцеларија.',
+        },
+        complete: {
+          who: 'Трговска фирма со продавница, кафуле или ресторан.',
+          what: 'Канцеларијата и касата заедно: фактури, залиха, магацини, набавки и финансии, а касата продава од истата залиха.',
+          why: 'Продавате и на каса и на фирми, и сакате сè на едно место.',
+        },
+        pro: {
+          who: 'Увозник, извозник или поголема фирма.',
+          what: 'Сè што има SaldoDesk: канцеларијата и целиот Express, со увоз и извоз, амбалажа, веб-продавница и најмногу корисници.',
+          why: 'Најмногу можности за најдобра вкупна цена. Она што на Complete би го доплаќале, тука е веќе вклучено.',
+        },
+      } as Record<'express' | 'complete' | 'pro', { who: string; what: string; why: string }>,
+    },
   },
   kako: {
     title: 'Како работи',
@@ -128,27 +185,79 @@ const mk = {
     perMonthShort: '/мес.',
     users: (n: number) => `${n} корисници`,
     star: 'Препорачано',
+    eyebrow: 'SaldoDesk',
     packs: {
+      express: { name: 'Express', who: 'Каса на допир за продавница или кафуле' },
+      complete: { name: 'Complete', who: 'Канцеларијата и касата заедно' },
+      pro: { name: 'Про', who: 'Сè во еден пакет, за поголема фирма' },
       osnoven: { name: 'Основен', who: 'За мала фирма' },
       standard: { name: 'Стандард', who: 'За трговија' },
-      pro: { name: 'Про', who: 'За увоз и поголем промет' },
     } as Record<PackKey, { name: string; who: string }>,
+    /** The ladder: Express, Complete, Pro (owner 07.12). */
+    ladder: {
+      title: 'Изберете го вашиот SaldoDesk',
+      text: 'Express е касата. Complete е канцеларијата со касата. Про е сè што има SaldoDesk, во еден пакет.',
+      express: {
+        cta: 'Отворете Express',
+        lines: [
+          'Продажба на допир: таблет, компјутер или телефон',
+          'Фискална сметка на фискален печатач',
+          'Маси, келнери и нарачки за кујна, за угостителство',
+          'Смена, пресек X и дневен извештај Z',
+          'Производи и цени, и увоз од Excel',
+          'Секој продава со свој ПИН, а цените ги менува само администраторот',
+        ],
+        note: 'Само каса. Фактурите до фирми, залихата по документи и ДДВ книгите се во Complete и Про.',
+      },
+      complete: {
+        lines: [
+          'Сè од Стандард: документи, залиха, магацини, набавки и финансии',
+          'Целиот Express, за продавница и угостителство',
+          'Секоја продажба на касата е документ во канцеларијата',
+          'Новата залиха влегува со документ (нивелација)',
+          'Една залиха: касата и канцеларијата ја гледаат истата',
+        ],
+      },
+      pro: {
+        lead: 'Сè од Complete, со целиот Express. Плус:',
+        moreUsers: (pro: number, complete: number) => `${pro} корисници наместо ${complete}`,
+      },
+      saving: (apart: string, saved: string) => `Стандард и Express одделно: ${apart} ден. Заштедувате ${saved} ден. месечно.`,
+      proValue: (apart: string, saved: string) => `Complete со истите модули и корисници чини ${apart} ден. Со Про заштедувате ${saved} ден. месечно.`,
+      upgrade: 'Почнавте само со Express? Кога ќе ви треба канцеларијата, преминувате на Complete или Про. Касата, производите и продажбите остануваат.',
+    },
+    /** The office alone, without a till: Основен and Стандард. */
+    office: {
+      title: 'Само канцеларија, без каса',
+      text: 'За фирми што не продаваат преку каса на допир: фактури, залиха, плаќања и ДДВ. Ако подоцна ви треба каса, од Стандард преминувате на Complete.',
+    },
     includes: 'Вклучени модули',
     canAdd: (n: number) => `+ уште ${n} модули по избор`,
-    compareTitle: 'Што има во секој пакет',
-    compareText: 'Модулите се делови од програмата. Некои се во пакетот, другите ги додавате кога ќе ви затребаат.',
-    module: 'Модул',
+    compareTitle: 'Express, Complete и Про, еден до друг',
+    compareText: 'Модулите се делови од програмата. Некои се во пакетот, другите ги додавате кога ќе ви затребаат, во секој пакет со канцеларија.',
+    compareOffice: 'Основен и Стандард се погоре, под „Само канцеларија, без каса“.',
+    module: 'Можност',
     usersRow: 'Корисници',
+    feats: {
+      kasa: { name: 'Каса на допир', who: 'Скенирање, плочки и наплата' },
+      tables: { name: 'Маси, келнери и кујна', who: 'За кафуле, бар и ресторан' },
+      offline: { name: 'Каса без интернет', who: 'SaldoDesk за Windows' },
+    } as Record<TillFeat, { name: string; who: string }>,
+    /** The core's row in the comparison: „Основен пакет" there would read as the Основен package. */
+    coreRow: { name: 'Документи и залиха', who: 'Фактури, понуди, залиха, плаќања и ДДВ' },
     extraUser: 'Дополнителен корисник',
     extraUserShort: 'Доп. корисник',
     included: 'Вклучено',
+    notIncluded: 'Не е вклучено',
     legendIncluded: 'вклучено во пакетот',
     legendAddon: 'се додава, месечно',
+    legendNot: 'не е вклучено',
     modulesTitle: 'Модулите одблиску',
     inEvery: 'Во секој пакет',
+    inOffice: 'Во секој пакет со канцеларија',
     inPacks: (names: string) => `Во ${names}`,
     and: ' и ',
-    addonAll: 'Додаток за секој пакет',
+    addonAll: 'Додаток за секој пакет со канцеларија',
     addonOthers: (names: string) => `Додаток за ${names}`,
     mods: {
       core: { name: 'Основен пакет', who: 'Сè што ѝ треба на секоја фирма', lines: ['Партнери и производи', 'Фактура, понуда, испратница, приемница и другите документи', 'Залиха: пренос, попис, нивелација, требување', 'Плаќања, аванси и долгови', 'ДДВ книги и ДДВ-04', 'Промет и добивка', 'Фактури што се повторуваат', 'Свои полиња во формите', 'Премин од друга програма'] },
@@ -162,51 +271,20 @@ const mk = {
       service: { name: 'Сервис', who: 'Кога поправате апарати', lines: ['Машините на купувачите', 'Сервисни налози во работилница и на терен', 'Понуди и фактурирање', 'Приговори'] },
       rentals: { name: 'Изнајмување', who: 'Кога изнајмувате копири и печатачи', lines: ['Договори за изнајмување', 'Читања на броилата', 'Месечно фактурирање'] },
     } as Record<ModKey, ModText>,
-    till: {
-      title: 'За продавница, кафуле и ресторан',
-      text: 'SaldoDesk Express е каса на допир — своја програма. Ја користите сама, или заедно со канцеларијата во SaldoDesk Complete.',
-      kasa: {
-        name: 'SaldoDesk Express',
-        who: 'Каса на допир за продавница или угостителство',
-        cta: 'Отворете Express',
-        lines: [
-          'Продажба на допир: таблет, компјутер или телефон',
-          'Фискална сметка на фискален печатач',
-          'Маси, келнери и нарачки за кујна (угостителство)',
-          'Смена, пресек X и дневен извештај Z',
-          'Производи и цени, и увоз од Excel',
-          'Секој продава со свој ПИН; цените ги менува само администраторот',
-        ],
-      },
-      complete: {
-        name: 'SaldoDesk Complete',
-        who: 'Канцеларијата (Стандард) и Express заедно',
-        cta: 'Пробајте бесплатно',
-        lines: [
-          'Сè од пакетот Стандард',
-          'Целиот Express, за продавница и угостителство',
-          'Секоја продажба на касата е документ во канцеларијата',
-          'Секоја нова залиха влегува со документ — нивелација',
-          'Една залиха: касата и канцеларијата ја гледаат истата',
-        ],
-      },
-      saving: (apart: string, saved: string) => `Одделно ${apart} ден. — заштедувате ${saved} ден. месечно`,
-      upgrade: 'Почнавте само со Express? Кога ќе ви треба канцеларијата, преминувате на Complete — касата, производите и продажбите остануваат.',
-    },
     /** SaldoDesk for Windows (owner 04.12): ONE installer, two icons, offline selling.
      *  The installer is handed out by the app to a signed-in administrator (it links the
-     *  PC to the company's server) — the site says where, never a public file. Every line
+     *  PC to the company's server); the site says where, never a public file. Every line
      *  must stay true of the app: Express → Управување → Компјутери, Подесувања →
      *  Синхронизација → Компјутери, `OFFLINE_LIMIT_WORKING_DAYS` = 5. */
     desktop: {
-      title: 'SaldoDesk за Windows — касата продава и без интернет',
-      text: 'Една инсталација за компјутерот на касата или во канцеларијата, со две икони: SaldoDesk и SaldoDesk Express. Кога интернетот ќе падне, касата продолжува да продава и да печати фискални сметки, а сè се праќа само штом се врати врската.',
+      title: 'SaldoDesk за Windows: касата продава и без интернет',
+      text: 'Една инсталација за компјутерот на касата или во канцеларијата, со две икони: SaldoDesk и SaldoDesk Express. Кога интернетот ќе падне, касата продолжува да продава и да печати фискални сметки. Сè се праќа само штом се врати врската.',
       lines: [
         'Една инсталација, две икони: SaldoDesk и SaldoDesk Express',
         'Производите, цените, ДДВ и залихата се и на компјутерот',
         'Без интернет: продажба и фискална сметка на печатачот на тој компјутер',
-        'Сметките се праќаат сами; бројот го дава серверот, ниедна не се брои двапати',
-        'Колку компјутери ви требаат — секој се поврзува со свој код',
+        'Сметките се праќаат сами. Бројот го дава серверот, па ниедна не се брои двапати',
+        'Колку компјутери ви требаат, секој со свој код за поврзување',
         'Нова верзија се нуди сама и се проверува пред да се инсталира',
       ],
       howTitle: 'Каде се презема',
@@ -239,6 +317,12 @@ const mk = {
     todoHours: 'денови и часови',
   },
   cta: { title: 'Пробајте го на вашата фирма.', note: '30 дена бесплатно · без картичка' },
+  /** SaldoDesk Express's own page: a placeholder until it is built (07.12). */
+  express: {
+    title: 'SaldoDesk Express',
+    text: 'Каса на допир за киоск, пекара, продавница, кафуле или бар. Целата страница наскоро.',
+    priceLink: 'Цена и состав на Express',
+  },
 }
 
 const en: typeof mk = {
@@ -254,8 +338,35 @@ const en: typeof mk = {
     tourText: 'Every part of the program, with real screens and the steps for each job.',
     tourCta: 'How it works',
     priceTitle: (from: string) => `From ${from} MKD a month`,
-    priceText: 'Three packages, 30 days free with every module. You pay by invoice.',
+    priceText: 'Express, Complete and Pro, plus two packages for the office alone. 30 days free. You pay by invoice.',
     priceCta: 'See pricing',
+    products: {
+      title: 'Which SaldoDesk do you need?',
+      text: 'The till, the office, or everything together. You can try every package free for 30 days.',
+      eyebrow: 'SaldoDesk',
+      perMonth: 'MKD a month',
+      whoLabel: 'For',
+      whyLabel: 'Why',
+      priceLink: 'Price and contents',
+      expressLink: 'More about Express',
+      cards: {
+        express: {
+          who: 'A kiosk, bakery, small shop, café or bar.',
+          what: 'A fast touch till with fiscal receipts, simple for every cashier. For hospitality: tables, waiters and kitchen orders.',
+          why: 'You sell over a counter or a bar and don’t need an office.',
+        },
+        complete: {
+          who: 'A trading company with a shop, café or restaurant.',
+          what: 'The office and the till together: invoices, stock, warehouses, purchasing and finance, with the till selling from the same stock.',
+          why: 'You sell both at the till and to other businesses, and want it all in one place.',
+        },
+        pro: {
+          who: 'An importer, exporter or larger business.',
+          what: 'Everything SaldoDesk does: the office and all of Express, with import and export, packaging waste, an online store link and the most users.',
+          why: 'The most features for the best overall price. What you would pay extra for on Complete is already included.',
+        },
+      },
+    },
   },
   kako: {
     title: 'How it works',
@@ -282,27 +393,76 @@ const en: typeof mk = {
     perMonthShort: '/mo',
     users: (n: number) => `${n} users`,
     star: 'Recommended',
+    eyebrow: 'SaldoDesk',
     packs: {
+      express: { name: 'Express', who: 'A touch till for a shop or a café' },
+      complete: { name: 'Complete', who: 'The office and the till together' },
+      pro: { name: 'Pro', who: 'Everything in one package, for a larger business' },
       osnoven: { name: 'Basic', who: 'For a small business' },
       standard: { name: 'Standard', who: 'For trading companies' },
-      pro: { name: 'Pro', who: 'For importers and larger sales' },
     } as Record<PackKey, { name: string; who: string }>,
+    ladder: {
+      title: 'Choose your SaldoDesk',
+      text: 'Express is the till. Complete is the office with the till. Pro is everything SaldoDesk does, in one package.',
+      express: {
+        cta: 'Open Express',
+        lines: [
+          'Sell by touch: tablet, computer or phone',
+          'Fiscal receipts on a fiscal printer',
+          'Tables, waiters and kitchen orders, for hospitality',
+          'Shifts, X report and daily Z report',
+          'Products and prices, with import from Excel',
+          'Everyone sells with their own PIN, and only the admin changes prices',
+        ],
+        note: 'The till alone. Invoices to businesses, stock by documents and the VAT books come with Complete and Pro.',
+      },
+      complete: {
+        lines: [
+          'Everything in Standard: documents, stock, warehouses, purchasing and finance',
+          'All of Express, for shops and hospitality',
+          'Every sale at the till is a document in the office',
+          'New stock comes in with a document (a stock adjustment)',
+          'One stock: the till and the office see the same',
+        ],
+      },
+      pro: {
+        lead: 'Everything in Complete, with all of Express. Plus:',
+        moreUsers: (pro: number, complete: number) => `${pro} users instead of ${complete}`,
+      },
+      saving: (apart: string, saved: string) => `Standard and Express apart: ${apart} MKD. You save ${saved} MKD a month.`,
+      proValue: (apart: string, saved: string) => `Complete with the same modules and users costs ${apart} MKD. With Pro you save ${saved} MKD a month.`,
+      upgrade: 'Started with Express alone? When you need the office, move to Complete or Pro. The till, the products and the sales stay.',
+    },
+    office: {
+      title: 'Office only, no till',
+      text: 'For businesses that don’t sell over a touch till: invoices, stock, payments and VAT. If you need a till later, move from Standard to Complete.',
+    },
     includes: 'Modules included',
     canAdd: (n: number) => `+ ${n} more modules to choose from`,
-    compareTitle: 'What each package includes',
-    compareText: 'Modules are parts of the program. Some come with the package; you add the others when you need them.',
-    module: 'Module',
+    compareTitle: 'Express, Complete and Pro side by side',
+    compareText: 'Modules are parts of the program. Some come with the package, and you add the others when you need them, in any package with the office.',
+    compareOffice: 'Basic and Standard are above, under “Office only, no till”.',
+    module: 'Feature',
     usersRow: 'Users',
+    feats: {
+      kasa: { name: 'Touch till', who: 'Scanning, tiles and payment' },
+      tables: { name: 'Tables, waiters and kitchen', who: 'For cafés, bars and restaurants' },
+      offline: { name: 'Offline till', who: 'SaldoDesk for Windows' },
+    } as Record<TillFeat, { name: string; who: string }>,
+    coreRow: { name: 'Documents and stock', who: 'Invoices, quotes, stock, payments and VAT' },
     extraUser: 'Extra user',
     extraUserShort: 'Extra user',
     included: 'Included',
+    notIncluded: 'Not included',
     legendIncluded: 'included in the package',
     legendAddon: 'added on, per month',
+    legendNot: 'not included',
     modulesTitle: 'The modules up close',
     inEvery: 'In every package',
+    inOffice: 'In every package with the office',
     inPacks: (names: string) => `In ${names}`,
     and: ' and ',
-    addonAll: 'Add-on for any package',
+    addonAll: 'Add-on for any package with the office',
     addonOthers: (names: string) => `Add-on for ${names}`,
     mods: {
       core: { name: 'Core', who: 'What every business needs', lines: ['Partners and products', 'Invoices, quotes, delivery notes, goods receipts and the other documents', 'Stock: transfers, stock-takes, revaluations, requisitions', 'Payments, advances and debts', 'VAT books and VAT-04', 'Sales and profit', 'Recurring invoices', 'Your own fields on forms', 'Import from another program'] },
@@ -316,46 +476,15 @@ const en: typeof mk = {
       service: { name: 'Service', who: 'When you repair equipment', lines: ['Your customers’ machines', 'Service orders in the workshop and on site', 'Quotes and invoicing', 'Complaints'] },
       rentals: { name: 'Rentals', who: 'When you rent out copiers and printers', lines: ['Rental agreements', 'Meter readings', 'Monthly invoicing'] },
     } as Record<ModKey, ModText>,
-    till: {
-      title: 'For shops, cafés and restaurants',
-      text: 'SaldoDesk Express is a touch till — an app of its own. Use it on its own, or together with the office in SaldoDesk Complete.',
-      kasa: {
-        name: 'SaldoDesk Express',
-        who: 'A touch till for a shop or a café',
-        cta: 'Open Express',
-        lines: [
-          'Sell by touch: tablet, computer or phone',
-          'Fiscal receipts on a fiscal printer',
-          'Tables, waiters and kitchen orders (hospitality)',
-          'Shifts, X report and daily Z report',
-          'Products and prices, with import from Excel',
-          'Everyone sells with their own PIN; only the admin changes prices',
-        ],
-      },
-      complete: {
-        name: 'SaldoDesk Complete',
-        who: 'The office (Standard) and Express together',
-        cta: 'Try it free',
-        lines: [
-          'Everything in the Standard package',
-          'All of Express, for shops and hospitality',
-          'Every sale at the till is a document in the office',
-          'Every new stock quantity comes in with a document — a stock adjustment',
-          'One stock: the till and the office see the same',
-        ],
-      },
-      saving: (apart: string, saved: string) => `${apart} MKD apart — you save ${saved} MKD a month`,
-      upgrade: 'Started with Express alone? When you need the office, move to Complete — the till, the products and the sales stay.',
-    },
     desktop: {
-      title: 'SaldoDesk for Windows — the till sells without the internet',
-      text: 'One installer for the till’s computer or the office, with two icons: SaldoDesk and SaldoDesk Express. When the internet goes down the till keeps selling and printing fiscal receipts, and everything is sent by itself once the link is back.',
+      title: 'SaldoDesk for Windows: the till sells without the internet',
+      text: 'One installer for the till’s computer or the office, with two icons: SaldoDesk and SaldoDesk Express. When the internet goes down, the till keeps selling and printing fiscal receipts. Everything is sent by itself once the link is back.',
       lines: [
         'One installer, two icons: SaldoDesk and SaldoDesk Express',
         'Products, prices, VAT and stock are on the computer too',
         'Without the internet: sales and fiscal receipts on that computer’s printer',
-        'Receipts go up by themselves; the server numbers them, none is counted twice',
-        'As many computers as you need — each links with its own code',
+        'Receipts go up by themselves. The server numbers them, so none is counted twice',
+        'As many computers as you need, each linked with its own code',
         'A new version is offered by itself and checked before it installs',
       ],
       howTitle: 'Where to download it',
@@ -388,6 +517,11 @@ const en: typeof mk = {
     todoHours: 'days and hours',
   },
   cta: { title: 'Try it on your own business.', note: '30 days free · no card needed' },
+  express: {
+    title: 'SaldoDesk Express',
+    text: 'A touch till for a kiosk, bakery, shop, café or bar. The full page is coming soon.',
+    priceLink: 'Express price and contents',
+  },
 }
 
 export const SITE: Record<Lang, typeof mk> = { mk, en }
@@ -395,7 +529,7 @@ export const SITE: Record<Lang, typeof mk> = { mk, en }
 /** What a search engine and a shared link show for each page (review 2026-11-30: every page had
  *  the same description, and titles like „Цени — SaldoDesk" named no product). The page's own
  *  heading stays as it is; `title` gets „ — SaldoDesk" added by the layout. */
-export const SEO: Record<Lang, Record<'kako-raboti' | 'ceni' | 'pomosh' | 'kontakt', { title: string; description: string }>> = {
+export const SEO: Record<Lang, Record<'kako-raboti' | 'ceni' | 'pomosh' | 'kontakt' | 'express', { title: string; description: string }>> = {
   mk: {
     'kako-raboti': {
       title: 'Како работи програмата за фактури и залиха',
@@ -403,7 +537,11 @@ export const SEO: Record<Lang, Record<'kako-raboti' | 'ceni' | 'pomosh' | 'konta
     },
     ceni: {
       title: 'Цени на програмата за фактури и залиха',
-      description: 'Три пакети и модули по избор, SaldoDesk Express — каса на допир за продавница и кафуле, и Complete. 30 дена бесплатно, без картичка; потоа плаќате по фактура.',
+      description: 'SaldoDesk Express е каса на допир за продавница и кафуле. Complete ги спојува канцеларијата и касата, а Про нуди сè во еден пакет. 30 дена бесплатно, без картичка, а потоа плаќате по фактура.',
+    },
+    express: {
+      title: 'SaldoDesk Express: каса на допир за продавница и кафуле',
+      description: 'Каса на допир за киоск, пекара, продавница, кафуле и бар: фискална сметка, маси и келнери, смена и дневен извештај. Продава и без интернет, на Windows.',
     },
     pomosh: {
       title: 'Упатства: фактура, сторно, ДДВ-04, залиха',
@@ -421,7 +559,11 @@ export const SEO: Record<Lang, Record<'kako-raboti' | 'ceni' | 'pomosh' | 'konta
     },
     ceni: {
       title: 'Pricing for the invoicing and stock software',
-      description: 'Three packages and modules to choose from, SaldoDesk Express — a touch till for shops and cafés, and Complete. 30 days free, no card; after that you pay by invoice.',
+      description: 'SaldoDesk Express is a touch till for shops and cafés. Complete joins the office and the till, and Pro gives you everything in one package. 30 days free, no card, and after that you pay by invoice.',
+    },
+    express: {
+      title: 'SaldoDesk Express: a touch till for shops and cafés',
+      description: 'A touch till for kiosks, bakeries, shops, cafés and bars: fiscal receipts, tables and waiters, shifts and the daily report. It sells without the internet on Windows.',
     },
     pomosh: {
       title: 'Guides: invoices, credit notes, VAT-04, stock',

@@ -31,11 +31,12 @@ export const completeSignupUrl = (lang: Lang) => `${APP_URL}?signup=1&lang=${lan
 
 /** The pages besides the home page. One slug in every language, so switching
  *  language keeps the visitor on the same page. */
-export const PAGES = ['kako-raboti', 'ceni', 'pomosh', 'kontakt', 'uslovi', 'privatnost'] as const
+export const PAGES = ['kako-raboti', 'express', 'ceni', 'pomosh', 'kontakt', 'uslovi', 'privatnost'] as const
 export type Page = (typeof PAGES)[number]
 
-/** The tabs in the top bar (owner 2026-11-26: Функции and Преглед became one, „Како работи"). */
-export const NAV: Page[] = ['kako-raboti', 'ceni', 'pomosh', 'kontakt']
+/** The tabs in the top bar (owner 2026-11-26: Функции and Преглед became one, „Како работи";
+ *  07.12: SaldoDesk Express gets its own page). */
+export const NAV: Page[] = ['kako-raboti', 'express', 'ceni', 'pomosh', 'kontakt']
 
 const mk = {
   'site.title': 'Програма за фактури, залиха и ДДВ — SaldoDesk',
@@ -61,6 +62,7 @@ const mk = {
   'theme.toLight': 'Светла тема',
   'theme.toDark': 'Темна тема',
   'page.kako-raboti': 'Како работи',
+  'page.express': 'Express',
   'page.ceni': 'Цени',
   'page.kontakt': 'Контакт',
   'page.pomosh': 'Помош',
@@ -99,6 +101,7 @@ const en: typeof mk = {
   'theme.toLight': 'Light theme',
   'theme.toDark': 'Dark theme',
   'page.kako-raboti': 'How it works',
+  'page.express': 'Express',
   'page.ceni': 'Pricing',
   'page.kontakt': 'Contact',
   'page.pomosh': 'Help',
