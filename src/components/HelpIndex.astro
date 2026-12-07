@@ -1,0 +1,139 @@
+---
+// The wiki's front page (Помош), for either program: SaldoDesk (the office, /pomosh/) or
+// SaldoDesk Express (the till, /pomosh/express/, 07.12). A switch at the top chooses the program,
+// drawn like the one on „Како работи"; here each choice is its own page, so a link, a search
+// engine and the back button all land on the right guide. Then every article, grouped by topic,
+// with a search. In Macedonian the search finds a word typed in Cyrillic OR Latin (as the app's
+// search does).
+import Base from '../layouts/Base.astro'
+import Arrow from './Arrow.astro'
+import AppIcon from './AppIcon.astro'
+import BackToTop from './BackToTop.astro'
+import { EXPRESS_HELP_TOPICS, HELP_TOPICS } from '../content/helpMeta'
+import { EXPRESS_HELP_COPY, HELP_COPY, helpArticles } from '../content/helpCopy'
+import { SEO, SITE } from '../content/site'
+import { type Lang, kasaSignupUrl, pageHref } from '../i18n/ui'
+
+interface Props { lang: Lang; program: 'office' | 'express' }
+const { lang, program } = Astro.props
+const express = program === 'express'
+const C = HELP_COPY[lang]
+const X = EXPRESS_HELP_COPY[lang]
+const K = SITE[lang].kako
+const topics = express ? EXPRESS_HELP_TOPICS : HELP_TOPICS
+const list = await helpArticles(lang, program)
+// The office: by title. The till: in its own order inside each topic, as the till's guide shows it.
+const all = express
+  ? list.sort((a, b) => (a.data.order ?? 99) - (b.data.order ?? 99) || a.data.title.localeCompare(b.data.title, lang))
+  : list.sort((a, b) => a.data.title.localeCompare(b.data.title, lang))
+const groups = topics.map((g) => ({ key: g.key, name: g.name[lang], items: all.filter((a) => a.data.topic === g.key) })).filter((g) => g.items.length)
+const home = pageHref(lang, 'pomosh')
+const base = express ? `${home}express/` : home
+const href = (id: string) => `${base}${id}/`
+const PROGRAMS = [
+  { key: 'office', icon: 'invoice', href: home, ...K.office },
+  { key: 'express', icon: 'store', href: `${home}express/`, ...K.till },
+] as const
+---
+<Base lang={lang} page="pomosh" subpath={express ? 'pomosh/express/' : undefined}
+      title={express ? X.seoTitle : SEO[lang].pomosh.title} description={express ? X.seoDescription : SEO[lang].pomosh.description}
+      ctaHref={express ? kasaSignupUrl(lang) : undefined}>
+  <section class="relative overflow-hidden">
+    <div class="glow-fade" aria-hidden="true"><div class="glow -right-32 -top-24 h-[28rem] w-[28rem]" style="background:var(--glow-a)"></div></div>
+    <div class="wrap relative pt-14 pb-8 md:pt-20">
+      <h1 class="text-[2.4rem] md:text-[3.5rem]">{C.title}</h1>
+      <!-- The switch: which program's guides. -->
+      <nav aria-label={K.pick} class="mt-7 grid max-w-3xl gap-3 sm:grid-cols-2">
+        {PROGRAMS.map((p) => (
+          <a href={p.href} aria-current={p.key === program ? 'page' : undefined}
+             class="prod card flex min-h-[4.75rem] items-center gap-3.5 p-3.5 text-left transition sm:p-4">
+            <span class="prod-ic grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-surface-2 text-accent-tx"><AppIcon name={p.icon} class="h-5 w-5" /></span>
+            <span class="min-w-0">
+              <span class="block text-lg font-extrabold leading-tight">{p.name}</span>
+              <span class="mt-0.5 block text-[0.9375rem] leading-snug text-mut">{p.sub}</span>
+            </span>
+            <span class="prod-tick ml-auto grid h-7 w-7 shrink-0 place-items-center rounded-full" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5" /></svg>
+            </span>
+          </a>
+        ))}
+      </nav>
+      <p class="mt-7 max-w-3xl text-lg text-mut md:text-xl">{express ? X.text(all.length) : C.text(all.length)}</p>
+      <label class="mt-6 flex max-w-2xl items-center gap-3 rounded-full border border-line bg-surface px-5 py-3.5 shadow-[var(--shadow)] focus-within:border-tx">
+        <svg viewBox="0 0 24 24" class="h-5 w-5 shrink-0 text-mut" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <span class="sr-only">{C.search}</span>
+        <input type="search" data-help-search data-cyrillic={lang === 'mk' ? '' : undefined} placeholder={express ? X.placeholder : C.placeholder} class="w-full bg-transparent text-lg outline-none placeholder:text-mut" autocomplete="off" />
+      </label>
+      <p data-help-none hidden class="mt-4 text-mut">{C.none} <a href={pageHref(lang, 'kontakt')} class="font-bold underline decoration-hi decoration-4 underline-offset-4">{C.ask}</a>.</p>
+    </div>
+  </section>
+
+  <section class="wrap pb-16">
+    <nav aria-label={C.topics} class="mb-10 flex flex-wrap gap-2" data-help-topics>
+      {groups.map((g) => (
+        <a href={`#${g.key}`} class="inline-flex min-h-11 items-center gap-1 rounded-full border border-line bg-surface px-4 py-2 text-sm font-semibold text-mut hover:border-tx hover:text-tx">{g.name} <span class="text-xs">{g.items.length}</span></a>
+      ))}
+    </nav>
+    <div class="columns-1 gap-5 md:columns-2 xl:columns-3">
+      {groups.map((g) => (
+        <section id={g.key} class="card mb-5 break-inside-avoid scroll-mt-28 p-6" data-help-group>
+          <h2 class="text-xl">{g.name}</h2>
+          <ul class="mt-4 space-y-1">
+            {g.items.map((a) => (
+              <li data-help-item data-text={`${a.data.title} ${g.name} ${(a.data.keywords ?? []).join(' ')}`}>
+                <a href={href(a.id)} class="group flex min-h-11 items-start gap-2 rounded-xl px-2 py-2.5 text-[0.9375rem] leading-snug hover:bg-surface-2">
+                  <span class="flex-1" lang={a.translated ? undefined : 'mk'}>{a.data.title}</span>
+                  <span class="mt-0.5 text-mut opacity-0 transition group-hover:opacity-100"><Arrow /></span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </div>
+  </section>
+  <BackToTop lang={lang} />
+</Base>
+
+<style>
+  /* The switch, as on „Како работи": the program shown is outlined in mint, with a tick. */
+  @media (hover: hover) { .prod:hover { border-color: color-mix(in srgb, var(--accent) 55%, var(--line)); } }
+  .prod[aria-current='page'] { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+  .prod[aria-current='page'] .prod-ic { background: var(--accent); color: var(--accent-ink); }
+  .prod-tick { border: 1.5px solid var(--line); color: transparent; }
+  .prod[aria-current='page'] .prod-tick { border-color: var(--accent); background: var(--accent); color: var(--accent-ink); }
+  .prod:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+</style>
+
+<script>
+  // Each word must match a title (or, in Express, one of its search words). In Macedonian,
+  // „storno" also finds „Сторно".
+  const LAT: [RegExp, string][] = [
+    [/dzh|dž/g, 'џ'], [/gj|ǵ/g, 'ѓ'], [/kj|ḱ/g, 'ќ'], [/zh|ž/g, 'ж'], [/ch|č/g, 'ч'], [/sh|š/g, 'ш'],
+    [/lj/g, 'љ'], [/nj/g, 'њ'], [/dz/g, 'ѕ'], [/c/g, 'ц'], [/j/g, 'ј'], [/a/g, 'а'], [/b/g, 'б'],
+    [/v|w/g, 'в'], [/g/g, 'г'], [/d/g, 'д'], [/e/g, 'е'], [/z/g, 'з'], [/i|y/g, 'и'], [/k|q/g, 'к'],
+    [/l/g, 'л'], [/m/g, 'м'], [/n/g, 'н'], [/o/g, 'о'], [/p/g, 'п'], [/r/g, 'р'], [/s/g, 'с'],
+    [/t/g, 'т'], [/u/g, 'у'], [/f/g, 'ф'], [/h/g, 'х'], [/x/g, 'кс'],
+  ]
+  const input = document.querySelector<HTMLInputElement>('[data-help-search]')
+  const cyr = input?.hasAttribute('data-cyrillic') ?? false
+  const toCyr = (s: string) => (cyr ? LAT.reduce((acc, [re, c]) => acc.replace(re, c), s) : s)
+  const norm = (s: string) => toCyr(s.toLowerCase().replace(/[„“"'’.,!?()]/g, ' '))
+  const items = Array.from(document.querySelectorAll<HTMLElement>('[data-help-item]'))
+  const index = items.map((el) => norm(el.dataset.text ?? ''))
+  const groups = Array.from(document.querySelectorAll<HTMLElement>('[data-help-group]'))
+  const none = document.querySelector<HTMLElement>('[data-help-none]')
+  const topics = document.querySelector<HTMLElement>('[data-help-topics]')
+  input?.addEventListener('input', () => {
+    const words = norm(input.value).split(/\s+/).filter(Boolean)
+    let shown = 0
+    items.forEach((el, i) => {
+      const ok = words.every((w) => index[i].includes(w))
+      el.hidden = !ok
+      if (ok) shown++
+    })
+    groups.forEach((g) => { g.hidden = !g.querySelector('[data-help-item]:not([hidden])') })
+    if (none) none.hidden = shown > 0
+    if (topics) topics.hidden = words.length > 0
+  })
+</script>

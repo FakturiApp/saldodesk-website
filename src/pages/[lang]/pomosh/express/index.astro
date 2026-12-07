@@ -1,0 +1,13 @@
+---
+// Помош › SaldoDesk Express (07.12): the till's own guide, the articles of its in-app
+// „Упатство за SaldoDesk Express" (scripts/sync-help.mjs --express), grouped by the till's
+// topics, with a search. The same page as the office's wiki (components/HelpIndex.astro).
+import HelpIndex from '../../../../components/HelpIndex.astro'
+import { LANGS, type Lang } from '../../../../i18n/ui'
+
+export function getStaticPaths() {
+  return LANGS.map((lang) => ({ params: { lang } }))
+}
+const lang = Astro.params.lang as Lang
+---
+<HelpIndex lang={lang} program="express" />

@@ -13,7 +13,7 @@ import type { Task } from '../content/tasks/types'
 import { moduleBadge, type ModKey } from '../content/site'
 import { type Lang, pageHref, useT } from '../i18n/ui'
 
-interface Props { task: Task; lang: Lang; help: Map<string, string>; areaModule?: ModKey; labels: { steps: string; more: string; next: string; replay: string } }
+interface Props { task: Task; lang: Lang; help: Map<string, string>; areaModule?: ModKey; labels: { steps: string; more: string; next: string; replay: string; pause: string; play: string } }
 const { task: f, lang, help, areaModule, labels } = Astro.props
 /** Said only when the area above does not already say it (site.ts `moduleBadge`, Цени's words). */
 const badge = f.module && !areaModule ? moduleBadge(f.module, lang) : null
@@ -24,8 +24,10 @@ const clips = recLang && rec![recLang]!.steps.length === f.steps.length
   ? f.steps.map((_, i) => ({ src: `/rec/${recLang}/${f.id}/${i + 1}.webm`, poster: `/rec/${recLang}/${f.id}/${i + 1}.webp` }))
   : null
 const stepText = f.steps.map((s) => s[lang])
+/** Each step's length in seconds (rec.json): the stills keep the same pace where a video cannot play. */
+const dur = clips ? rec![recLang!]!.steps : null
 ---
-<article id={f.id} data-flash data-task={clips ? JSON.stringify({ clips, text: stepText }) : undefined}
+<article id={f.id} data-flash data-task={clips ? JSON.stringify({ clips, text: stepText, dur }) : undefined}
          class="flash card relative scroll-mt-28 p-4 sm:p-5 md:p-8">
   <div class:list={['grid gap-5 md:gap-8', clips && 'lg:grid-cols-[19rem_1fr] lg:grid-rows-[auto_1fr] lg:gap-x-10 lg:gap-y-0']}>
     <div class="lg:col-start-1 lg:row-start-1">
@@ -33,7 +35,7 @@ const stepText = f.steps.map((s) => s[lang])
         <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-surface-2 text-accent-tx"><Icon name={f.icon} class="h-5 w-5" /></span>
         <h4 class="text-xl font-extrabold md:text-2xl">{f.title[lang]}</h4>
       </div>
-      {badge && <p class="mt-3"><a href={pageHref(lang, 'ceni')} class="inline-flex rounded-full bg-hi px-3 py-1 text-sm font-bold text-hi-ink">{badge}</a></p>}
+      {badge && <p class="mt-3"><a href={pageHref(lang, 'ceni')} class="tap-pad inline-flex rounded-full bg-hi px-3 py-1 text-sm font-bold text-hi-ink">{badge}</a></p>}
       <p class="mt-3 text-mut">{f.intro[lang]}</p>
     </div>
 
@@ -72,6 +74,9 @@ const stepText = f.steps.map((s) => s[lang])
             <video data-video data-poster={clips[0].poster} muted playsinline preload="none" width="1280" height="800"
                    class="block aspect-[16/10] h-auto w-full max-w-none bg-surface-2" aria-label={f.title[lang]}></video>
           </div>
+          {/* Play / pause for the keyboard (a click on the video does the same); seen only with the focus. */}
+          <button type="button" data-vid-toggle data-play={labels.play} data-pause={labels.pause}
+                  class="vid-toggle absolute left-3 top-3 z-10 rounded-full bg-accent px-3.5 py-1.5 text-sm font-bold text-accent-ink shadow-lg">{labels.play}</button>
           <button type="button" data-replay hidden
                   class="absolute inset-0 grid place-items-center bg-[#0d1220]/45 text-white backdrop-blur-[1px]">
             <span class="inline-flex items-center gap-2 rounded-full bg-accent px-5 py-2.5 font-bold text-accent-ink">
@@ -118,6 +123,8 @@ const stepText = f.steps.map((s) => s[lang])
   .step.is-now .step-n, .step:enabled:hover .step-n { background: var(--accent); color: var(--accent-ink); }
   .step.is-done .step-n { background: color-mix(in srgb, var(--accent) 45%, var(--tx)); }
   .seg.is-done span { width: 100%; }
+  .vid-toggle { opacity: 0; pointer-events: none; }
+  .vid-toggle:focus-visible { opacity: 1; pointer-events: auto; outline: 3px solid var(--tx); outline-offset: 2px; }
   .vid-btn {
     flex: 1; display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
     height: 2.75rem; border-radius: 999px; border: 1px solid var(--line); background: var(--surface-2);
@@ -140,9 +147,18 @@ const stepText = f.steps.map((s) => s[lang])
 
 <script>
   // The step player. One video element per task; the source changes with the step.
-  const still = matchMedia('(prefers-reduced-motion: reduce)').matches
+  // Reduced motion, or a visitor saving data: nothing starts by itself; a click plays one step.
+  const saveData = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData === true
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches || saveData
+  // One hidden video fetches the next step ahead, for the whole page: one at a time, never 45.
+  let ahead: HTMLVideoElement | null = null
+  const fetchAhead = (src: string) => {
+    if (saveData) return
+    ahead ??= Object.assign(document.createElement('video'), { muted: true, preload: 'auto' })
+    if (!ahead.src.endsWith(src)) ahead.src = src
+  }
   document.querySelectorAll<HTMLElement>('[data-task]').forEach((card) => {
-    const { clips, text } = JSON.parse(card.dataset.task ?? '{}') as { clips: { src: string; poster: string }[]; text: string[] }
+    const { clips, text, dur } = JSON.parse(card.dataset.task ?? '{}') as { clips: { src: string; poster: string }[]; text: string[]; dur: number[] }
     const video = card.querySelector<HTMLVideoElement>('[data-video]')!
     const steps = Array.from(card.querySelectorAll<HTMLButtonElement>('[data-step]'))
     const segs = Array.from(card.querySelectorAll<HTMLElement>('[data-seg]'))
@@ -151,17 +167,61 @@ const stepText = f.steps.map((s) => s[lang])
     const next = card.querySelector<HTMLElement>('[data-next]')!
     const box = card.querySelector<HTMLElement>('[data-video-box]')!
     const view = card.querySelector<HTMLElement>('[data-vid-view]')!
+    const toggle = card.querySelector<HTMLButtonElement>('[data-vid-toggle]')!
     const zoomBtn = card.querySelector<HTMLButtonElement>('[data-vid-zoom]')
     const fullBtn = card.querySelector<HTMLButtonElement>('[data-vid-full]')
     const below = matchMedia('(max-width: 1023px)') // phones and tablets: the steps sit under the video
+    // A browser that cannot play these videos (WebM) gets each step's still instead, at the
+    // same pace; so does a step whose video fails (missing, cut off, not decodable).
+    const noVideo = video.canPlayType('video/webm') === ''
+    const bad = new Set<number>()
     let now = 0
     let story = !still // play on through the steps
     let started = false
+    let held = false // the visitor paused it: scrolling back does not start it again
     let timer = 0
-    const preload = (i: number) => { if (clips[i]) { const v = document.createElement('video'); v.preload = 'auto'; v.muted = true; v.src = clips[i].src } }
+    let pending = false // a step ended and the next one is about to follow
 
-    const show = (i: number, play: boolean) => {
+    // The still of a step without its video: the bar fills over the step's length, then on.
+    let stillAt = 0
+    let stillRaf = 0
+    const asStill = () => noVideo || bad.has(now)
+    const stillStop = () => { cancelAnimationFrame(stillRaf); stillRaf = 0 }
+    const stillPlay = () => {
+      if (stillRaf) return
+      let last = performance.now()
+      const tick = (t: number) => {
+        stillAt += t - last; last = t
+        const d = (dur?.[now] ?? 4) * 1000
+        fill(stillAt / d)
+        if (stillAt >= d) { stillRaf = 0; ended(); return }
+        stillRaf = requestAnimationFrame(tick)
+      }
+      stillRaf = requestAnimationFrame(tick)
+    }
+    const isPaused = () => (asStill() ? !stillRaf : video.paused)
+    const isEnded = () => (asStill() ? stillAt >= (dur?.[now] ?? 4) * 1000 : video.ended)
+    const play = () => {
+      held = false
+      if (asStill()) stillPlay()
+      else video.play().catch(() => {}) // refused (e.g. low-power mode): the still stays, a click plays
+      sync()
+    }
+    const pause = () => { if (asStill()) stillStop(); else video.pause(); sync() }
+    const sync = () => {
+      const paused = isPaused()
+      toggle.textContent = paused ? toggle.dataset.play! : toggle.dataset.pause!
+    }
+    const fill = (part: number) => {
+      const el = segs[now]?.firstElementChild as HTMLElement | undefined
+      if (el) el.style.width = `${Math.min(100, Math.max(0, part * 100))}%`
+    }
+
+    const show = (i: number, go: boolean) => {
       clearTimeout(timer)
+      pending = false
+      stillStop()
+      stillAt = 0
       now = i
       next.hidden = true
       replay.hidden = true
@@ -172,25 +232,47 @@ const stepText = f.steps.map((s) => s[lang])
       const t = document.createElement('span'); t.textContent = text[i]
       caption.append(n, t)
       video.poster = clips[i].poster
-      video.src = clips[i].src
-      if (play) video.play().catch(() => {})
-      preload(i + 1)
+      if (asStill()) { if (video.hasAttribute('src')) { video.removeAttribute('src'); video.load() } }
+      else video.src = clips[i].src
+      if (go) play(); else sync()
+      if (!noVideo && clips[i + 1]) fetchAhead(clips[i + 1].src)
     }
 
-    video.addEventListener('timeupdate', () => {
-      const fill = segs[now]?.firstElementChild as HTMLElement | undefined
-      if (fill && video.duration) fill.style.width = `${Math.min(100, (video.currentTime / video.duration) * 100)}%`
-    })
-    video.addEventListener('ended', () => {
+    const ended = () => {
       steps[now].classList.add('is-done')
+      fill(1)
+      sync()
       if (now + 1 < clips.length && story) {
         next.hidden = false
+        pending = true
         timer = window.setTimeout(() => show(now + 1, true), 1100)
       } else if (now + 1 >= clips.length) {
         replay.hidden = false
       }
+    }
+    video.addEventListener('timeupdate', () => { if (video.duration) fill(video.currentTime / video.duration) })
+    video.addEventListener('ended', ended)
+    video.addEventListener('play', sync)
+    video.addEventListener('pause', sync)
+    // The step's video could not be had: its still, at the same pace, and the story goes on.
+    video.addEventListener('error', () => {
+      if (!video.getAttribute('src') || bad.has(now)) return
+      const go = started && !held && onScreen
+      bad.add(now)
+      video.removeAttribute('src'); video.load()
+      if (go) stillPlay()
+      sync()
     })
-    video.addEventListener('click', () => { if (video.paused) video.play().catch(() => {}); else video.pause() })
+    const flip = () => {
+      if (pending) { show(now + 1, true); return }
+      if (!replay.hidden) { story = !still; show(0, true); return }
+      if (!started || isEnded()) { started = true; show(isEnded() ? now + 1 : now, true); return }
+      if (isPaused()) play()
+      else { pause(); held = true }
+    }
+    video.addEventListener('click', flip)
+    // For the keyboard: the same as a click on the video. Seen only when it has the focus.
+    toggle.addEventListener('click', flip)
     replay.addEventListener('click', () => { story = !still; show(0, true) })
     const pick = (i: number) => {
       started = true; story = !still; show(i, true)
@@ -198,7 +280,8 @@ const stepText = f.steps.map((s) => s[lang])
       // It lands below the sticky header and the row of chips (its scroll-margin, set below).
       if (below.matches) {
         const r = box.getBoundingClientRect()
-        const cover = document.querySelector('[data-chipbar]')?.getBoundingClientRect().bottom ?? 70
+        // The row of chips of this card's own program (the other program's is hidden).
+        const cover = (card.closest('[data-panel]') ?? document).querySelector('[data-chipbar]')?.getBoundingClientRect().bottom || 70
         if (r.top < cover || r.bottom > innerHeight) box.scrollIntoView({ block: 'start', behavior: still ? 'auto' : 'smooth' })
       }
     }
@@ -212,7 +295,8 @@ const stepText = f.steps.map((s) => s[lang])
     // The whole screen, turned sideways where the phone allows it.
     fullBtn?.addEventListener('click', async () => {
       const v = video as HTMLVideoElement & { webkitEnterFullscreen?: () => void }
-      if (video.paused) video.play().catch(() => {})
+      started = true
+      if (video.paused && !asStill()) video.play().catch(() => {})
       if (v.requestFullscreen) {
         try {
           await v.requestFullscreen()
@@ -231,15 +315,26 @@ const stepText = f.steps.map((s) => s[lang])
     }, { rootMargin: '150% 0px' })
     near.observe(video)
 
-    // On screen: start the story once; off screen: pause; back: carry on.
+    // On screen: start the story once; off screen (or the other program chosen): pause; back:
+    // carry on, unless the visitor paused it. The box is watched, not the video: in the close-up
+    // the video is wider than its frame and would count as off screen.
+    let onScreen = false
     new IntersectionObserver(([e]) => {
-      if (e.isIntersecting) {
+      onScreen = e.isIntersecting
+      if (onScreen) {
         if (!started && !still) { started = true; show(0, true) }
-        else if (started && video.paused && !video.ended && replay.hidden) video.play().catch(() => {})
+        else if (pending) show(now + 1, true)
+        else if (started && !held && isPaused() && !isEnded() && replay.hidden) play()
       } else {
-        video.pause()
         clearTimeout(timer)
+        if (asStill()) stillStop(); else video.pause()
+        sync()
       }
-    }, { threshold: 0.55 }).observe(video)
+    }, { threshold: 0.55 }).observe(box)
+    // Back to this page from the browser's memory (Back / Forward): the player carries on.
+    window.addEventListener('pageshow', (e) => {
+      if (e.persisted && onScreen && started && !held && isPaused() && !isEnded() && replay.hidden) play()
+    })
+    sync()
   })
 </script>

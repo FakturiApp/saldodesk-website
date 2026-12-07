@@ -4,7 +4,13 @@
 // src/content/help/ by hand, run this again.
 //
 // Usage: node scripts/sync-help.mjs [path-to-app-docs/help/mk]
+//        node scripts/sync-help.mjs --express [path-to-app-docs/help/express/mk]
 // Run scripts/shoot-app.mjs first: it takes the pictures this script places.
+//
+// --express (07.12): SaldoDesk Express, the till, has its own guide in the app repo
+// (docs/help/express/mk/, the till's „Упатство за SaldoDesk Express"). It is copied the same
+// way into src/content/help/express/ and shown as its own part of the wiki, /pomosh/express/.
+// Its articles keep their `order` and `keywords`; none is skipped and none has pictures yet.
 //
 // What it changes on the way:
 //  - a picture becomes the site's own figure (owner 2026-11-16: „screenshots from within the
@@ -22,8 +28,13 @@ import path from 'node:path'
 import { SKIP } from './help-skip.mjs'
 
 const root = path.resolve(import.meta.dirname, '..')
-const src = path.resolve(root, process.argv[2] ?? '../Business_M-main/docs/help/mk')
-const out = path.join(root, 'src/content/help')
+const args = process.argv.slice(2)
+const EXPRESS = args.includes('--express')
+const srcArg = args.find((a) => a !== '--express')
+const src = path.resolve(root, srcArg ?? (EXPRESS ? '../Business_M-kasa/docs/help/express/mk' : '../Business_M-main/docs/help/mk'))
+const out = path.join(root, EXPRESS ? 'src/content/help/express' : 'src/content/help')
+/** The office's skip list; the till's guide has none. */
+const skip = EXPRESS ? {} : SKIP
 const targetsFile = path.join(root, 'src/data/shot-targets.json')
 const TARGETS = existsSync(targetsFile) ? JSON.parse(readFileSync(targetsFile, 'utf8')) : {}
 
@@ -61,27 +72,29 @@ function figure(file, alt) {
 }
 
 const files = (await readdir(src)).filter((f) => f.endsWith('.md'))
-const slugs = new Set(files.map((f) => f.slice(0, -3)).filter((s) => !(s in SKIP)))
+const slugs = new Set(files.map((f) => f.slice(0, -3)).filter((s) => !(s in skip)))
 
 // Owner 2026-11-16: the website names no other program. An article that does is a person's
 // call (reword it in the app, or SKIP it here), never a silent replacement — so check them
 // all before anything is written.
 for (const f of files) {
-  if (f.slice(0, -3) in SKIP) continue
+  if (f.slice(0, -3) in skip) continue
   if (/Акцент|Akcent/i.test(await readFile(path.join(src, f), 'utf8'))) {
     throw new Error(`${f} names another program — reword it or add it to SKIP`)
   }
 }
 
-await rm(out, { recursive: true, force: true })
+// Only this guide's own files: src/content/help/express/ (the till's guide) lives inside the
+// office's folder and must outlive an office sync.
 await mkdir(out, { recursive: true })
+for (const f of (await readdir(out)).filter((x) => x.endsWith('.md'))) await rm(path.join(out, f))
 
 let n = 0
 let pictures = 0
 let missing = 0
 for (const f of files) {
   const slug = f.slice(0, -3)
-  if (slug in SKIP) continue
+  if (slug in skip) continue
   const text = await readFile(path.join(src, f), 'utf8')
   const end = text.indexOf('\n---', 3)
   const front = text.slice(0, end + 4)
@@ -113,4 +126,4 @@ for (const f of files) {
   await writeFile(path.join(out, f), `${fixedFront}\n<!-- Copied by scripts/sync-help.mjs from the app repo. Do not edit here. -->\n${note}${body}`)
   n++
 }
-console.log(`${n} articles copied, ${Object.keys(SKIP).length} skipped, ${pictures} pictures placed, ${missing} not taken — from ${src}`)
+console.log(`${EXPRESS ? 'SaldoDesk Express: ' : ''}${n} articles copied, ${Object.keys(skip).length} skipped, ${pictures} pictures placed, ${missing} not taken — from ${src}`)

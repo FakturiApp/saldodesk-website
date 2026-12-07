@@ -1,0 +1,87 @@
+---
+// One SaldoDesk Express help article (07.12): the till's guide text (or its English translation),
+// whether only a café has it, related articles, and a way to ask a person. The same page as an
+// office article (../[slug].astro), one level deeper: Помош › SaldoDesk Express › topic.
+import { getCollection, render } from 'astro:content'
+import Base from '../../../../layouts/Base.astro'
+import Arrow from '../../../../components/Arrow.astro'
+import { EXPRESS_CAFE_BADGE, EXPRESS_HELP_TOPICS } from '../../../../content/helpMeta'
+import { EXPRESS_HELP_COPY, HELP_COPY, articleDescription, helpArticles } from '../../../../content/helpCopy'
+import { SITE } from '../../../../content/site'
+import { LANGS, type Lang, kasaSignupUrl, pageHref } from '../../../../i18n/ui'
+
+export async function getStaticPaths() {
+  const all = await getCollection('helpExpress')
+  return LANGS.flatMap((lang) => all.map((entry) => ({ params: { lang, slug: entry.id } })))
+}
+const lang = Astro.params.lang as Lang
+const slug = Astro.params.slug as string
+const C = HELP_COPY[lang]
+const X = EXPRESS_HELP_COPY[lang]
+const program = SITE[lang].kako.till.name
+const all = await helpArticles(lang, 'express')
+const a = all.find((x) => x.id === slug)!
+const { Content } = await render(a.entry)
+const related = a.data.related.map((id) => all.find((x) => x.id === id)).filter((x) => x !== undefined)
+const topic = EXPRESS_HELP_TOPICS.find((x) => x.key === a.data.topic)
+const home = pageHref(lang, 'pomosh')
+const xhome = `${home}express/`
+const textLang = a.translated ? lang : 'mk'
+const description = articleDescription(a.entry.body) ?? X.describe(a.data.title)
+const site = Astro.site ?? new URL('https://saldodesk.mk')
+/** Помош › SaldoDesk Express › topic › article, for search results (schema.org BreadcrumbList). */
+const crumbs = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: C.title, item: new URL(home, site).href },
+    { '@type': 'ListItem', position: 2, name: program, item: new URL(xhome, site).href },
+    { '@type': 'ListItem', position: 3, name: topic?.name[lang] ?? program, item: new URL(`${xhome}#${a.data.topic}`, site).href },
+    { '@type': 'ListItem', position: 4, name: a.data.title, item: new URL(`${xhome}${a.id}/`, site).href },
+  ],
+})
+---
+<Base lang={lang} page="pomosh" subpath={`pomosh/express/${a.id}/`} canonicalLang={a.translated ? undefined : 'mk'}
+      title={`${a.data.title} — ${program}`} description={description} ctaHref={kasaSignupUrl(lang)}>
+  <script is:inline type="application/ld+json" slot="head" set:html={crumbs} />
+  <article class="wrap grid gap-10 pt-12 pb-16 md:pt-16 lg:grid-cols-[1fr_20rem]">
+    <div class="min-w-0">
+      <nav aria-label={C.crumbs} class="flex flex-wrap items-center gap-2 text-sm text-mut max-md:-my-2.5">
+        <a href={home} class="font-semibold hover:text-tx max-md:py-2.5">{C.title}</a><span>/</span>
+        <a href={xhome} class="font-semibold hover:text-tx max-md:py-2.5">{program}</a><span>/</span>
+        <a href={`${xhome}#${a.data.topic}`} class="hover:text-tx max-md:py-2.5">{topic?.name[lang]}</a>
+      </nav>
+      <h1 class="mt-4 text-[2.1rem] md:text-[3rem]" lang={textLang}>{a.data.title}</h1>
+      {a.data.cafe && (
+        <p class="mt-5">
+          <a href={`${pageHref(lang, 'ceni')}#express`} class="inline-flex items-center gap-2 rounded-full bg-hi px-3.5 py-1.5 text-sm font-bold text-hi-ink">{EXPRESS_CAFE_BADGE[lang]} <Arrow /></a>
+        </p>
+      )}
+      {!a.translated && <p class="mt-4 text-sm text-mut">{C.untranslated}</p>}
+      <div class="prose-help mt-8 max-w-3xl" lang={textLang}><Content /></div>
+    </div>
+
+    <aside class="space-y-5 lg:sticky lg:top-28 lg:self-start">
+      {related.length > 0 && (
+        <div class="card p-6">
+          <p class="text-sm font-bold uppercase tracking-wide text-mut">{C.related}</p>
+          <ul class="mt-3 space-y-1">
+            {related.map((r) => (
+              <li><a href={`${xhome}${r.id}/`} class="block rounded-xl px-2 py-1.5 text-[0.9375rem] leading-snug hover:bg-surface-2">{r.data.title}</a></li>
+            ))}
+          </ul>
+        </div>
+      )}
+      <div class="card p-6" data-wiki-trial>
+        <p class="font-bold">{X.tryTitle}</p>
+        <p class="mt-1 text-[0.9375rem] text-mut">{C.tryText}</p>
+        <a href={kasaSignupUrl(lang)} class="pill pill-accent pill-sm mt-4" data-event="cta_trial_click" data-section="wiki-express"><span>{C.tryCta}</span><span class="pill-arrow"><Arrow /></span></a>
+      </div>
+      <div class="card p-6">
+        <p class="font-bold">{C.notFound}</p>
+        <p class="mt-1 text-[0.9375rem] text-mut">{C.notFoundText}</p>
+        <a href={pageHref(lang, 'kontakt')} class="pill pill-solid pill-sm mt-4"><span>{C.contact}</span><span class="pill-arrow"><Arrow /></span></a>
+      </div>
+    </aside>
+  </article>
+</Base>

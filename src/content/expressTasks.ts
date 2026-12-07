@@ -4,6 +4,8 @@
 // till by scripts/record-express.mjs from scripts/flows-express/express.mjs (one flow step per
 // task step) into public/rec/<lang>/<id>/<n>.webm. The ids start with „x-", so they never meet
 // the office's tasks. Shown on the Express page, area by area.
+// `help`: the till's own guides on the wiki, as 'express/<slug>' (src/content/help/express/,
+// the page /pomosh/express/<slug>/).
 import type { Task } from './tasks/types'
 import type { T } from './tasks/types'
 
@@ -42,7 +44,7 @@ export const EXPRESS_AREAS: ExpressArea[] = [
           { mk: 'Изберете брза банкнота. Кусурот се пресметува сам.', en: 'Pick a quick banknote. The change is worked out for you.' },
           { mk: 'Допрете „Печати фискална“. Сметката е готова.', en: 'Tap "Print the receipt". The sale is done.' },
         ],
-        help: [],
+        help: ['express/brza-prodazba', 'express/naplata', 'express/popust-i-cena'],
       },
     ],
   },
@@ -69,7 +71,7 @@ export const EXPRESS_AREAS: ExpressArea[] = [
           { mk: 'Допрете „Испрати“. Нарачката оди во кујната и шанкот.', en: 'Tap "Send". The order goes to the kitchen and the bar.' },
           { mk: 'Масата сега е зафатена, со износот и минутите.', en: 'The table is now taken, with its total and minutes.' },
         ],
-        help: [],
+        help: ['express/masi-i-narachki', 'express/premesti-spoi-predaj'],
       },
       {
         id: 'x-kujna',
@@ -85,7 +87,7 @@ export const EXPRESS_AREAS: ExpressArea[] = [
           { mk: 'Кога е подготвено, допрете „ГОТОВО“.', en: 'When it is ready, tap "DONE".' },
           { mk: 'Во „Готови“ се завршените нарачки.', en: 'The finished orders are under "Done".' },
         ],
-        help: [],
+        help: ['express/kujna-i-shank'],
       },
       {
         id: 'x-naplata-masa',
@@ -102,7 +104,7 @@ export const EXPRESS_AREAS: ExpressArea[] = [
           { mk: 'Изберете „Картичка“.', en: 'Choose "Card".' },
           { mk: 'Допрете „Печати фискална“. Масата пак е слободна.', en: 'Tap "Print the receipt". The table is free again.' },
         ],
-        help: [],
+        help: ['express/naplata-na-masa', 'express/naplata'],
       },
     ],
   },
@@ -129,7 +131,7 @@ export const EXPRESS_AREAS: ExpressArea[] = [
           { mk: 'Допрете „Во ред“. „Треба да има“ веднаш се менува.', en: 'Tap "OK". "Should be in the drawer" changes at once.' },
           { mk: '„Затвори смена“ бара да ја изброите готовината.', en: '"Close the shift" asks you to count the cash.' },
         ],
-        help: [],
+        help: ['express/smena', 'express/den-i-izveshtai'],
       },
     ],
   },
@@ -158,7 +160,7 @@ export const EXPRESS_AREAS: ExpressArea[] = [
           { mk: '„Се води залиха?“: Не, чајот се прави на место. Шишињата и лименките се Да.', en: '"Is stock kept?": No, tea is made on the spot. Bottles and cans are Yes.' },
           { mk: 'Допрете „Зачувај“.', en: 'Tap "Save".' },
         ],
-        help: [],
+        help: ['express/proizvodi-i-ceni', 'express/meni-i-kategorii'],
       },
       {
         id: 'x-vraboten',
@@ -175,7 +177,7 @@ export const EXPRESS_AREAS: ExpressArea[] = [
           { mk: 'Изберете што работи, на пример „Шеф на смена“.', en: 'Choose what they do, for example "Shift lead".' },
           { mk: 'Внесете ПИН од 4 до 6 бројки и зачувајте.', en: 'Enter a PIN of 4 to 6 digits and save.' },
         ],
-        help: [],
+        help: ['express/lugje-i-pin', 'express/navigacija'],
       },
     ],
   },
@@ -202,7 +204,7 @@ export const EXPRESS_AREAS: ExpressArea[] = [
           { mk: 'Допрете „Податоци за фирмата“.', en: 'Tap "Company details".' },
           { mk: 'Допрете „Овој уред“ и изберете тема.', en: 'Tap "This device" and choose a theme.' },
         ],
-        help: [],
+        help: ['express/podesuvanja', 'express/ured-i-pechatach'],
       },
       {
         id: 'x-izgled',
@@ -218,7 +220,7 @@ export const EXPRESS_AREAS: ExpressArea[] = [
           { mk: 'Изберете облик на копчињата, на пример „Многу заоблени“.', en: 'Choose the button shape, for example "Very rounded".' },
           { mk: 'Допрете „Зачувај“ и касата го добива новиот изглед.', en: 'Tap "Save" and the till takes the new look.' },
         ],
-        help: [],
+        help: ['express/izgled-na-kopchinjata'],
       },
       {
         id: 'x-raspored',
@@ -236,7 +238,7 @@ export const EXPRESS_AREAS: ExpressArea[] = [
           { mk: 'Повлечете го кругчето во аголот за поголема маса.', en: 'Drag the dot in the corner for a bigger table.' },
           { mk: '„Зачувај“ го зачувува распоредот за келнерите.', en: '"Save" keeps the layout for the waiters.' },
         ],
-        help: [],
+        help: ['express/raspored-na-masi'],
       },
     ],
   },

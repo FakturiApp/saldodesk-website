@@ -25,7 +25,7 @@ const PR = H.products
 const names = SITE[lang].prices
 const cards = AREAS
 const look = AREAS.find((a) => a.id === 'dokumenti')!.screen
-const link = 'inline-flex items-center gap-2 font-bold underline decoration-hi decoration-4 underline-offset-4'
+const link = 'inline-flex min-h-11 items-center gap-2 font-bold underline decoration-hi decoration-4 underline-offset-4'
 const site = Astro.site ?? new URL('https://saldodesk.mk')
 /** What the program is, for search engines (schema.org). No `offers` until the prices are set. */
 const app = JSON.stringify({

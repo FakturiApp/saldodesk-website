@@ -12,6 +12,7 @@ import AppShot from '../../components/AppShot.astro'
 import CtaBand from '../../components/CtaBand.astro'
 import { LADDER, SEO, SITE } from '../../content/site'
 import { shotSrc } from '../../content/shots'
+import { EXPRESS_HELP_COPY } from '../../content/helpCopy'
 import { LANGS, type Lang, fmtNum, kasaSignupUrl, pageHref } from '../../i18n/ui'
 
 export function getStaticPaths() {
@@ -68,7 +69,10 @@ const link = 'inline-flex min-h-11 items-center gap-2 font-bold underline decora
         </li>
       ))}
     </ol>
-    <p class="mt-8"><a href={`${pageHref(lang, 'kako-raboti')}?p=express`} class={link}>{E.guide.link} <Arrow /></a></p>
+    <p class="mt-8 flex flex-wrap gap-x-8 gap-y-1">
+      <a href={`${pageHref(lang, 'kako-raboti')}?p=express`} class={link}>{E.guide.link} <Arrow /></a>
+      <a href={`${pageHref(lang, 'pomosh')}express/`} class={link}>{EXPRESS_HELP_COPY[lang].link} <Arrow /></a>
+    </p>
   </section>
 
   <!-- One till, two ways to sell. -->

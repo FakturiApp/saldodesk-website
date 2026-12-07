@@ -59,6 +59,14 @@ for (const t of xtasks) {
   const fl = xflows[t.id]
   if (!fl) problems.push(`${t.id}: no Express flow`)
   else if (fl.steps.length !== t.steps.length) problems.push(`${t.id}: ${t.steps.length} steps but the flow has ${fl.steps.length}`)
+  // The till's guides: 'express/<slug>', each in Macedonian (help/express/) and English (help-en/express/).
+  for (const h of t.help) {
+    const m = /^express\/([a-z0-9-]+)$/.exec(h)
+    if (!m) problems.push(`${t.id}: help „${h}" is not 'express/<slug>'`)
+    else for (const dir of ['help', 'help-en']) {
+      if (!existsSync(path.join(root, 'src', 'content', dir, 'express', `${m[1]}.md`))) problems.push(`${t.id}: help „${h}" missing in ${dir}/express`)
+    }
+  }
   for (const [i, s] of t.steps.entries()) {
     for (const l of ['mk', 'en']) {
       if (!s[l]) problems.push(`${t.id} step ${i + 1}: no ${l}`)

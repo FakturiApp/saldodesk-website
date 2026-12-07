@@ -7,7 +7,7 @@ export const HELP_COPY = {
     title: 'Помош',
     text: (n: number) => `${n} упатства за секој дел од програмата, чекор по чекор.`,
     search: 'Пребарај',
-    placeholder: 'На пр. аванс, сторно, залиха',
+    placeholder: 'На пр. аванс, сторно',
     none: 'Нема резултат.',
     ask: 'Прашајте нè',
     topics: 'Теми',
@@ -26,7 +26,7 @@ export const HELP_COPY = {
     title: 'Help',
     text: (n: number) => `${n} step-by-step guides for every part of the program.`,
     search: 'Search',
-    placeholder: 'E.g. advance, storno, stock',
+    placeholder: 'E.g. advance, storno',
     none: 'No results.',
     ask: 'Ask us',
     topics: 'Topics',
@@ -40,6 +40,29 @@ export const HELP_COPY = {
     tryText: 'Try it free on your own business, no card needed.',
     tryCta: 'Try it free',
     untranslated: 'This guide is only in Macedonian for now.',
+  },
+} satisfies Record<Lang, unknown>
+
+/** The wiki of SaldoDesk Express (/pomosh/express/): the words that differ from the office's. */
+export const EXPRESS_HELP_COPY = {
+  mk: {
+    text: (n: number) => `${n} упатства за касата SaldoDesk Express, чекор по чекор.`,
+    placeholder: 'На пр. попуст, смена',
+    describe: (title: string) => `${title} — упатство за SaldoDesk Express.`,
+    tryTitle: 'Ова го прави SaldoDesk Express.',
+    seoTitle: 'Упатства за SaldoDesk Express: продажба, маси, смена',
+    seoDescription: 'Упатства за касата SaldoDesk Express чекор по чекор: брза продажба, наплата, маси и кујна, смена, производи и цени, луѓе и ПИН, подесувања.',
+    /** The link from the Express page and „Како работи" to this wiki. */
+    link: 'Сите упатства за SaldoDesk Express',
+  },
+  en: {
+    text: (n: number) => `${n} step-by-step guides for the SaldoDesk Express till.`,
+    placeholder: 'E.g. discount, void',
+    describe: (title: string) => `${title} — a SaldoDesk Express guide.`,
+    tryTitle: 'This is what SaldoDesk Express does.',
+    seoTitle: 'SaldoDesk Express guides: selling, tables, shifts',
+    seoDescription: 'Step-by-step guides for the SaldoDesk Express till: quick sale, payment, tables and kitchen, shifts, products and prices, people and PINs, settings.',
+    link: 'All SaldoDesk Express guides',
   },
 } satisfies Record<Lang, unknown>
 
@@ -71,11 +94,12 @@ export function articleDescription(body: string | undefined): string | null {
   return `${cut.slice(0, cut.lastIndexOf(' ') > 100 ? cut.lastIndexOf(' ') : 154).replace(/[,;:]$/, '')}…`
 }
 
-/** The articles for a language: the English copy where there is one, else the Macedonian. */
-export async function helpArticles(lang: Lang) {
-  const mk = await getCollection('help')
+/** The articles for a language: the English copy where there is one, else the Macedonian.
+ *  `program` 'express': the till's guide (help/express/, help-en/express/). */
+export async function helpArticles(lang: Lang, program: 'office' | 'express' = 'office') {
+  const mk = await getCollection(program === 'express' ? 'helpExpress' : 'help')
   if (lang === 'mk') return mk.map((e) => ({ id: e.id, data: e.data, entry: e, translated: true }))
-  const en = new Map((await getCollection('helpEn')).map((e) => [e.id, e]))
+  const en = new Map((await getCollection(program === 'express' ? 'helpExpressEn' : 'helpEn')).map((e) => [e.id, e]))
   return mk.map((m) => {
     const e = en.get(m.id)
     return e ? { id: m.id, data: e.data, entry: e, translated: true } : { id: m.id, data: m.data, entry: m, translated: false }

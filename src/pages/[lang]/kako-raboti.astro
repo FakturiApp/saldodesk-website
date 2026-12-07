@@ -27,7 +27,9 @@ const K = SITE[lang].kako
 const E = SITE[lang].express
 const G = E.guide
 const help = new Map((await helpArticles(lang)).map((a) => [a.id, a.data.title]))
-const labels = { steps: K.steps, more: K.more, next: K.next, replay: K.replay }
+/** The till's guides on the wiki, as its tasks name them: 'express/<slug>' (expressTasks.ts). */
+const xhelp = new Map((await helpArticles(lang, 'express')).map((a) => [`express/${a.id}`, a.data.title]))
+const labels = { steps: K.steps, more: K.more, next: K.next, replay: K.replay, pause: K.pause, play: K.play }
 const PRODUCTS = [
   { key: 'office', icon: 'invoice', ...K.office },
   { key: 'express', icon: 'store', ...K.till },
@@ -123,7 +125,7 @@ const PRODUCTS = [
           <span class="grid h-12 w-12 place-items-center rounded-2xl bg-accent text-accent-ink"><AppIcon name={a.icon} /></span>
           <div>
             <h2 class="flex flex-wrap items-center gap-3 text-3xl md:text-[2.5rem]">{a.title[lang]}
-              {a.module && moduleBadge(a.module, lang) && <a href={pageHref(lang, 'ceni')} class="rounded-full bg-hi px-3 py-1 text-sm font-bold text-hi-ink">{moduleBadge(a.module, lang)}</a>}
+              {a.module && moduleBadge(a.module, lang) && <a href={pageHref(lang, 'ceni')} class="tap-pad rounded-full bg-hi px-3 py-1 text-sm font-bold text-hi-ink">{moduleBadge(a.module, lang)}</a>}
             </h2>
             <p class="mt-1 max-w-3xl text-base text-mut md:text-lg">{a.intro[lang]}</p>
           </div>
@@ -199,7 +201,7 @@ const PRODUCTS = [
           </div>
         </header>
         <div class="mt-6 space-y-4 md:mt-8 md:space-y-6">
-          {a.tasks.map((f) => <TaskCard task={f} lang={lang} help={new Map()} labels={labels} />)}
+          {a.tasks.map((f) => <TaskCard task={f} lang={lang} help={xhelp} labels={labels} />)}
         </div>
       </section>
     ))}

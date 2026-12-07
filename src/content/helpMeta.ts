@@ -19,6 +19,23 @@ export const HELP_TOPICS: { key: string; name: Record<Lang, string> }[] = [
   { key: 'webpage', name: { mk: 'Веб-продавница', en: 'Online store' } },
 ]
 
+/** SaldoDesk Express (the till's own guide, /pomosh/express/): its topics in the till's order
+ *  and with the till's names (the app's EXPRESS_TOPICS and `kasa.guide.topic.*`). */
+export const EXPRESS_HELP_TOPICS: { key: string; name: Record<Lang, string> }[] = [
+  { key: 'start', name: { mk: 'Почеток', en: 'Getting started' } },
+  { key: 'selling', name: { mk: 'Продажба', en: 'Selling' } },
+  { key: 'tables', name: { mk: 'Маси, нарачки и кујна', en: 'Tables, orders and kitchen' } },
+  { key: 'shift', name: { mk: 'Смена, сметки и извештаи', en: 'Shift, receipts and reports' } },
+  { key: 'manage', name: { mk: 'Мени, производи и луѓе', en: 'Menu, products and people' } },
+  { key: 'settings', name: { mk: 'Подесувања и изглед', en: 'Settings and look' } },
+  { key: 'devices', name: { mk: 'Уреди, печатачи и интернет', en: 'Devices, printers and the internet' } },
+  { key: 'faq', name: { mk: 'Проблеми и прашања', en: 'Problems and questions' } },
+]
+
+/** The badge of an Express article only a café has (tables, kitchen, the room plan): a shop's
+ *  till never shows it. */
+export const EXPRESS_CAFE_BADGE: Record<Lang, string> = { mk: 'За угостителство', en: 'For hospitality' }
+
 /** Articles about a module whose own `module` field is empty (the app files them under the
  *  core): the module the website sells them in. */
 const SLUG_MODULE: Record<string, ModKey> = {

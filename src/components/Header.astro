@@ -19,14 +19,14 @@ const moon = '<path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z"/>'
 ---
 <header class="sticky top-0 z-30 px-2 pt-2 md:px-5 md:pt-3">
   <div class="mx-auto flex h-14 max-w-[76rem] items-center gap-2 rounded-full border border-line bg-surface/90 pl-4 pr-1.5 shadow-[var(--shadow)] backdrop-blur md:h-16 sm:gap-3 sm:pl-5 sm:pr-2">
-    <a href={pageHref(lang)} class="shrink-0" aria-label="SaldoDesk"><Logo /></a>
+    <a href={pageHref(lang)} class="flex min-h-11 shrink-0 items-center" aria-label="SaldoDesk"><Logo /></a>
 
-    <nav aria-label={t('nav.main')} class="ml-1 hidden lg:block xl:ml-4">
+    <nav aria-label={t('nav.main')} class="hidden lg:block xl:ml-4">
       <ul class="flex items-center gap-0.5 xl:gap-1">
         {NAV.map((n) => (
           <li>
             <a href={n.href} aria-current={n.current ? 'page' : undefined}
-               class="whitespace-nowrap rounded-full px-2.5 py-2 text-[0.875rem] font-medium text-mut xl:px-3.5 xl:text-[0.9375rem] transition-colors hover:text-tx aria-[current=page]:font-bold aria-[current=page]:text-tx aria-[current=page]:[box-shadow:inset_0_-0.4em_0_var(--hi)]"
+               class="whitespace-nowrap rounded-full px-2 py-2 text-[0.875rem] font-medium text-mut xl:px-3.5 xl:text-[0.9375rem] transition-colors hover:text-tx aria-[current=page]:font-bold aria-[current=page]:text-tx aria-[current=page]:[box-shadow:inset_0_-0.4em_0_var(--hi)]"
             >{n.label}</a>
           </li>
         ))}
@@ -40,7 +40,7 @@ const moon = '<path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z"/>'
         <svg class="theme-sun h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" set:html={sun} />
         <svg class="theme-moon h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={moon} />
       </button>
-      <a href={loginUrl(lang)} class="hidden whitespace-nowrap rounded-full px-3.5 py-2 text-[0.9375rem] font-semibold text-tx hover:bg-surface-2 lg:inline-block">{t('cta.login')}</a>
+      <a href={loginUrl(lang)} class="hidden whitespace-nowrap rounded-full px-3 py-2 text-[0.9375rem] font-semibold text-tx hover:bg-surface-2 lg:inline-block xl:px-3.5">{t('cta.login')}</a>
       <!-- On a phone the call to try it lives in the bar at the bottom (MobileCta). -->
       <a href={trialHref} class="pill pill-accent pill-sm hidden sm:inline-flex" data-event="cta_trial_click" data-section="header">
         <span>{t('cta.trial')}</span><span class="pill-arrow"><Arrow /></span>
