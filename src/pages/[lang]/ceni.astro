@@ -13,7 +13,7 @@ import Todo from '../../components/Todo.astro'
 import PageHead from '../../components/PageHead.astro'
 import CtaBand from '../../components/CtaBand.astro'
 import { EXTRA_USER, LADDER, MODULES, OFFICE_ONLY, PACKS, SEO, SITE, TILL_FEATS, WITH_OFFICE, YEAR_MONTHS, completeSaving, joinPackNames, pack, proValue, type PackKey } from '../../content/site'
-import { CURRENCY, LANGS, type Lang, completeSignupUrl, fmtNum, kasaSignupUrl, loginUrl, signupUrl, useT } from '../../i18n/ui'
+import { CURRENCY, LANGS, type Lang, completeSignupUrl, fmtNum, kasaSignupUrl, loginUrl, pageHref, signupUrl, useT } from '../../i18n/ui'
 
 export function getStaticPaths() {
   return LANGS.map((lang) => ({ params: { lang } }))
@@ -129,7 +129,7 @@ const ctaHref = (k: PackKey) => (k === 'express' ? kasaSignupUrl(lang) : k === '
                 ))}
               </ul>
             )}
-            {p.key === 'express' && <p class="mt-4 text-sm text-mut">{L.express.note}</p>}
+            {p.key === 'express' && <p class="mt-4 text-sm text-mut">{L.express.note} <a href={pageHref(lang, 'express')} class="font-bold text-tx underline decoration-hi decoration-2 underline-offset-2">{SITE[lang].home.products.expressLink}</a></p>}
             <span class="flex-1" aria-hidden="true"></span>
             <a href={ctaHref(p.key)} class:list={['pill mt-7 justify-between', p.star ? 'pill-accent' : 'pill-solid']} data-event="cta_trial_click" data-section={`plan-${p.key}`}>
               <span>{p.key === 'express' ? L.express.cta : t('cta.trial')}</span><span class="pill-arrow"><Arrow /></span>
