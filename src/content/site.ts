@@ -62,7 +62,7 @@ export function moduleBadge(key: ModKey, lang: Lang): string | null {
  *  claim below is true in the app. */
 export const OFFER_CONFIRMED = false
 export const OFFER_CLAIMS = [
-  '30 дена бесплатно, со сите модули (секоја нова фирма, без да вклучува рачно)',
+  'Бесплатна проба, со сите модули (секоја нова фирма, без да вклучува рачно)',
   'Без картичка за пробата',
   'Плаќање по фактура, со банкарски трансфер; ништо не се наплаќа автоматски',
   'По пробата без плаќање: податоците остануваат за читање и извоз',
@@ -75,7 +75,7 @@ const mk = {
     title: 'Фактури, залиха и долгови **на едно место.**',
     text: 'Програма за македонски фирми. Работи во прелистувач, без инсталација.',
     cta2: 'Погледнете како работи',
-    note: '30 дена бесплатно · без картичка',
+    note: 'Бесплатно · без картичка',
     alt: 'Нова фактура во SaldoDesk: под ставката се залихата, набавната цена и последната платена цена.',
     whatTitle: 'Што можете да правите',
     allFeatures: 'Сè што може програмата',
@@ -83,7 +83,7 @@ const mk = {
     tourText: 'Секој дел од програмата, со вистински екрани и чекори за секоја работа.',
     tourCta: 'Како работи',
     priceTitle: (from: string) => `Од ${from} ден. месечно`,
-    priceText: 'Три пакети, 30 дена бесплатно со сите модули. Плаќате по фактура.',
+    priceText: 'Три пакети. Пробајте бесплатно, со сите модули. Плаќате по фактура.',
     priceCta: 'Погледнете ги цените',
   },
   kako: {
@@ -100,7 +100,7 @@ const mk = {
   },
   prices: {
     title: 'Цени',
-    text: '30 дена бесплатно, со сите модули. Потоа плаќате по фактура.',
+    text: 'Пробајте бесплатно, со сите модули. Потоа плаќате по фактура.',
     todo: 'цените и составот на пакетите се примерни',
     month: 'Месечно',
     year: 'Годишно',
@@ -165,7 +165,7 @@ const mk = {
     todoEmail: 'е-пошта',
     todoHours: 'денови и часови',
   },
-  cta: { title: 'Пробајте го на вашата фирма.', note: '30 дена бесплатно · без картичка' },
+  cta: { title: 'Пробајте го на вашата фирма.', note: 'Бесплатно · без картичка' },
 }
 
 const en: typeof mk = {
@@ -173,7 +173,7 @@ const en: typeof mk = {
     title: 'Invoices, stock and debts **in one place.**',
     text: 'Business software for companies in North Macedonia. Runs in your browser, nothing to install.',
     cta2: 'See how it works',
-    note: '30 days free · no card needed',
+    note: 'Free · no card needed',
     alt: 'A new invoice in SaldoDesk: under the line, the stock, the cost price and the last price paid.',
     whatTitle: 'What you can do',
     allFeatures: 'Everything the program does',
@@ -181,7 +181,7 @@ const en: typeof mk = {
     tourText: 'Every part of the program, with real screens and the steps for each job.',
     tourCta: 'How it works',
     priceTitle: (from: string) => `From ${from} MKD a month`,
-    priceText: 'Three packages, 30 days free with every module. You pay by invoice.',
+    priceText: 'Three packages. Try it free, with every module. You pay by invoice.',
     priceCta: 'See pricing',
   },
   kako: {
@@ -198,7 +198,7 @@ const en: typeof mk = {
   },
   prices: {
     title: 'Pricing',
-    text: '30 days free, with every module. After that, you pay by invoice.',
+    text: 'Try it free, with every module. After that, you pay by invoice.',
     todo: 'example prices and package contents',
     month: 'Monthly',
     year: 'Yearly',
@@ -263,7 +263,7 @@ const en: typeof mk = {
     todoEmail: 'e-mail address',
     todoHours: 'days and hours',
   },
-  cta: { title: 'Try it on your own business.', note: '30 days free · no card needed' },
+  cta: { title: 'Try it on your own business.', note: 'Free · no card needed' },
 }
 
 export const SITE: Record<Lang, typeof mk> = { mk, en }
@@ -279,7 +279,7 @@ export const SEO: Record<Lang, Record<'kako-raboti' | 'ceni' | 'pomosh' | 'konta
     },
     ceni: {
       title: 'Цени на програмата за фактури и залиха',
-      description: 'Три пакети и модули по избор. 30 дена бесплатно, без картичка; потоа плаќате по фактура.',
+      description: 'Три пакети и модули по избор. Пробајте бесплатно, без картичка; потоа плаќате по фактура.',
     },
     pomosh: {
       title: 'Упатства: фактура, сторно, ДДВ-04, залиха',
@@ -297,7 +297,7 @@ export const SEO: Record<Lang, Record<'kako-raboti' | 'ceni' | 'pomosh' | 'konta
     },
     ceni: {
       title: 'Pricing for the invoicing and stock software',
-      description: 'Three packages and modules to choose from. 30 days free, no card; after that you pay by invoice.',
+      description: 'Three packages and modules to choose from. Try it free, no card; after that you pay by invoice.',
     },
     pomosh: {
       title: 'Guides: invoices, credit notes, VAT-04, stock',
