@@ -42,9 +42,9 @@ The diagnostic fee goes on the first invoice as a "Diagnostics" line. Once the t
 The ticket's invoice and write-off cannot be changed in **Documents**. There it says "The lines of this document are changed on the service ticket" and the ticket number. Add a new part on the ticket, then click **Regenerate** (while the invoice is a draft) or **Add to the invoice** (once it is issued). A line that is already on an issued invoice or write-off has a padlock and cannot be changed on the ticket. A line on the draft invoice is changed on the ticket (quantity, price, discount), and the draft follows the change. In the document's window, you can change only the serial numbers, the note and the payment due date.
 
 ## A voided invoice
-If the ticket's invoice is voided, the ticket keeps it. Next to it it says "Voided — issue it again under the same number or bill again":
+If the ticket's invoice is voided, the ticket keeps it. Next to it it says "Voided: issue it again under the same number or bill again":
 - **Issue again**: if the button is there, the same invoice opens as a draft with the same number. In the window, you can change only the serial numbers, the note and the payment due date. Click **Issue**.
-- **Bill again**: the voided invoice is let go for good, and the lines are billed on a new document. If that invoice carried the diagnostic fee, the fee is billed again too — on the ticket's next invoice.
+- **Bill again**: the voided invoice is let go for good, and the lines are billed on a new document. If that invoice carried the diagnostic fee, the fee is billed again too, on the ticket's next invoice.
 
 **Issue again** is not there, for example, when the invoice number has been freed for the next invoice, when the number is from another year, or when the invoice was made from an accepted quote. Then click **Bill again**.
 

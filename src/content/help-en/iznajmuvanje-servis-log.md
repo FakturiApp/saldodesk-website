@@ -26,4 +26,4 @@ In the agreement, click **Service logs**. Here are the entries for all the machi
 You can add a new entry only on a machine that has an agreement.
 
 ## Who changed what
-In the agreement, **History** shows every change: to the agreement, to the terms of each machine and to the service log — who, when and what.
+In the agreement, **History** shows every change: to the agreement, to the terms of each machine and to the service log: who, when and what.

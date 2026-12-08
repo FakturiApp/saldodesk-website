@@ -28,7 +28,7 @@ One product can have as many models as you like. On each model:
 Under the models, in **Alternatives**, are the other products for the same models, with their stock. They are offered as a replacement when this product is out of stock. On each alternative you can click **Pin** (always offer it) or **Block** (never offer it).
 
 ## All models
-In **Products**, click **Models** (or **All models →** on the tab). Here is every model and how many parts fit it. Click the number of parts to see them. Two entries for the same machine (for example "HP 1102" and "HP LaserJet P1102") — join them with **Merge into…**; the parts move to the one model.
+In **Products**, click **Models** (or **All models →** on the tab). Here is every model and how many parts fit it. Click the number of parts to see them. If there are two entries for the same machine (for example "HP 1102" and "HP LaserJet P1102"), join them with **Merge into…**; the parts move to the one model.
 
 ## If the product itself is a machine
 If you sell the printer or copier itself, on its **Compatibility** tab click **Mark as a device** and pick which model it is. Then it shows all the parts and supplies for it.

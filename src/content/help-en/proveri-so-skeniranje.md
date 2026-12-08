@@ -19,7 +19,7 @@ The **Check by scanning** button is at the top of the document. It is on a goods
 
 If the same product is on two or more lines, they are checked together, in one row. The quantities are added up, and under the name it says how many lines the row is from.
 
-You scan a barcode, an extra barcode or a product code — that is one piece. A QR code from a box adds the whole quantity of the box.
+You scan a barcode, an extra barcode or a product code: that is one piece. A QR code from a box adds the whole quantity of the box.
 
 ## Serial numbers
 If the serial numbers are written on the line, the check is by number. Scan the serial number of each piece. Each scanned number gets a ✓ in the row. A number of the same product that is not on the document is written under the row as extra.
@@ -33,7 +33,7 @@ A product you scan that is not on the document appears under the table, under **
 
 An unknown code appears under **Unknown codes**. If you may change products, the **Add to a product** and **New product** buttons are here. Once you add the code to a product, all its scans count for that product.
 
-If the check cannot ask the server (for example, there is no connection), that is written next to the field. The code is then not counted — scan it again.
+If the check cannot ask the server (for example, there is no connection), that is written next to the field. The code is then not counted, so scan it again.
 
 When the scan is extra, unknown or not on the document, a short sound plays, if the browser allows it.
 
@@ -46,9 +46,9 @@ On a goods receipt or dispatch note that is still a draft, the window also has t
 4. Check the lines and click **Save**. Until then nothing is saved.
 
 Only the quantities of the lines already on the document change. These do not change:
-- a product that was not scanned at all — the line stays as it is;
-- a product that is on two or more lines — correct it by hand;
-- a product whose pieces are named by serial number — its quantity follows the numbers.
+- a product that was not scanned at all: the line stays as it is;
+- a product that is on two or more lines: correct it by hand;
+- a product whose pieces are named by serial number: its quantity follows the numbers.
 
 A product that is not on the document is not added.
 
@@ -58,4 +58,4 @@ With **Copy as text**, the result is copied, so you can paste it into a message 
 The count exists only while the window is open. If you have scanned and click **Close** or ✕, the app asks first. **Continue** closes the window, **Cancel** takes you back to the count.
 
 > **Important**
-> The check itself changes nothing — neither the stock nor the lines of the document. The lines change only when you click **Save** in **Edit**, on a draft with **Apply the scanned quantities** or by hand.
+> The check itself changes nothing: neither the stock nor the lines of the document. The lines change only when you click **Save** in **Edit**, on a draft with **Apply the scanned quantities** or by hand.

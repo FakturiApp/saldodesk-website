@@ -23,14 +23,14 @@ Both are in **Reports** → **Products**: **Sold** shows what went out to custom
 
 What the rows mean:
 - **Quantity** is what was sold minus what came back with a return note.
-- The **service** tag means the product is a service — it has no cost.
+- The **service** tag means the product is a service, so it has no cost.
 - **Free-text lines** are lines written without a product.
 - Under the buttons it may say "Document rounding". With it, the total is the same as in **By period**.
 
 ## Received
 1. In **Products**, click **Received**.
 2. Pick the period and grouping, just as above. Order: **By value** or **By quantity**.
-3. The partner field is now **Supplier** — pick one if you want only their goods.
+3. The partner field is now **Supplier**. Pick one if you want only their goods.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/en/reports-primeno.webp" alt="Received in Reports" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:6.82%;top:55.82%;width:6.59%;height:3.78%"></span><span class="shot-tag is-above is-right" style="bottom:44.18%;left:10.11%">Click here</span></span><figcaption>Received in Reports</figcaption></figure>
 

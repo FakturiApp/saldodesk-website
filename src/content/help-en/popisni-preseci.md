@@ -24,9 +24,9 @@ If there is no snapshot yet, the screen says "No snapshots yet. The first one is
 ## A snapshot on another day
 Sometimes you need a snapshot on the day of the stocktake, not at the end of the month. You can also take the snapshot later, for a day that has already passed.
 1. Open **Snapshots**.
-2. In **As of**, choose the day you need — today or a past day.
+2. In **As of**, choose the day you need: today or a past day.
 3. Click **Take a snapshot**, then **Confirm**.
 
 For a past day, the app works out the stock as it was at the end of that day, from the stock history: sales, purchases, transfers and later prices after that day are not included. For today's date, the stock is recorded as it is now.
 
-If there is already a snapshot for today's date, the app asks whether to replace it with the current state. If there is already a snapshot for a past day, the app doesn't replace it — first delete it with **Delete snapshot**, then take it again. A deleted monthly snapshot doesn't come back by itself. **Take a snapshot** and **Delete snapshot** are there only for an account with the **Stocktake** permission.
+If there is already a snapshot for today's date, the app asks whether to replace it with the current state. If there is already a snapshot for a past day, the app doesn't replace it. First delete it with **Delete snapshot**, then take it again. A deleted monthly snapshot doesn't come back by itself. **Take a snapshot** and **Delete snapshot** are there only for an account with the **Stocktake** permission.

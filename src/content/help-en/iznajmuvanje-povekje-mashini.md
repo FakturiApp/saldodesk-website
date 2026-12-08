@@ -18,7 +18,7 @@ One contract can cover several machines at the same customer. All the machines o
 
 3. **New rental** opens with the customer and the contract already selected. The prices are filled in from the last machine on the contract.
 4. Pick the **Product** and **Serial number** of the new machine.
-5. In **Join date**, enter since when the machine is at the customer's. It is charged from that month — and the month it joins has the full rent, not just for the days.
+5. In **Join date**, enter since when the machine is at the customer's. It is charged from that month, and the month it joins has the full rent, not just for the days.
 6. If the machine has its own annex number, enter it in **Annex number**. If it is empty, the machine gets the contract number with /2, /3 …
 7. Enter the **Starting meter counters** and check the prices.
 8. Click **Save**.
@@ -28,7 +28,7 @@ You get the same from **New rental**: when you pick a customer who already has a
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/en/rentals-novo-na-dogovor.webp" alt="The Contract field on New rental" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:50.23%;top:65.73%;width:22.50%;height:4.33%"></span><span class="shot-tag is-above is-left" style="bottom:34.27%;right:38.52%">Click here</span></span><figcaption>The Contract field on New rental</figcaption></figure>
 
 ## Prices of one machine
-In the contract, in the **Machines** table, click **Edit terms** next to the machine. Only that machine's prices change — see [How is the amount the customer pays for the rental calculated?](../iznajmuvanje-naplata/).
+In the contract, in the **Machines** table, click **Edit terms** next to the machine. Only that machine's prices change. See [How is the amount the customer pays for the rental calculated?](../iznajmuvanje-naplata/).
 
 ## Merge two contracts
 If the customer has two contracts that should be one:
@@ -40,4 +40,4 @@ If the customer has two contracts that should be one:
 The machines from the other contract move into this one, and the other contract is archived. If the two contracts end differently, the app asks once more, because the machines take on this contract's end. Only contracts of the same customer and in the same currency are merged.
 
 > **Important**
-> **Return** on one machine ends only that machine, and the contract goes on with the others. When the last machine is returned, the contract ends — see [The customer is returning the machine — what do I do?](../iznajmuvanje-vrati-mashina/).
+> **Return** on one machine ends only that machine, and the contract goes on with the others. When the last machine is returned, the contract ends. See [The customer is returning the machine. What do I do?](../iznajmuvanje-vrati-mashina/).

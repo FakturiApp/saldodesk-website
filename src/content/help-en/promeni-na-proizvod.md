@@ -18,8 +18,8 @@ Every change to a product is recorded: who made it, when, and what it said befor
 3. The newest change is at the top. Each one shows what was done (for example **Edited** or **Change prices**), who did it and when. Below that is every field that changed: the old value → the new one.
 4. If there are many changes, click **Load more** at the bottom to see the older ones.
 
-Here you also see changes made to many products at once — a new price, category, minimum stock — because each one is recorded on every product separately.
+Here you also see changes made to many products at once (a new price, category, minimum stock), because each one is recorded on every product separately.
 
-Stock coming in and going out is not shown here. That is on the **Stock card** tab — see [How much is in stock, and in which warehouse?](../zaliha-na-proizvod/).
+Stock coming in and going out is not shown here. That is on the **Stock card** tab. See [How much is in stock, and in which warehouse?](../zaliha-na-proizvod/).
 
-Changes cannot be deleted or edited. If something was changed by mistake, put the old value back on the **Basic** tab and click **Save** — that will be recorded too.
+Changes cannot be deleted or edited. If something was changed by mistake, put the old value back on the **Basic** tab and click **Save**. That will be recorded too.

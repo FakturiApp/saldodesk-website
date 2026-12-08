@@ -35,8 +35,8 @@ Such an account has "its own permissions", and that is written next to **Show ev
 ## Other things in editing
 - **Full name**: change it and click **Save**. The new name appears as "Prepared by" on all documents of that account, the old ones too. So only correct the name, for example a typo. The change is recorded in **Account history** under the editing: the old and the new name, who changed it and when. The color and the language are not recorded.
 - **Change username**: enter the **New username**, in **Confirm the current username** write the old one, and in **Your current password** your own password. The person then signs in with the new name.
-- **More details**: the account's email, language, warehouse, color, picture and PIN. On your own account, the email and the PIN are not changed here, but in **My profile**, with your password — see [How do I change my password, PIN, theme or language?](../moj-profil/).
-- **Switch mode**: what **Switch user** asks for on this account — see [How do I switch to another user on the same computer?](../smeni-korisnik/).
+- **More details**: the account's email, language, warehouse, color, picture and PIN. On your own account, the email and the PIN are not changed here, but in **My profile**, with your password. See [How do I change my password, PIN, theme or language?](../moj-profil/).
+- **Switch mode**: what **Switch user** asks for on this account. See [How do I switch to another user on the same computer?](../smeni-korisnik/).
 
 When you're done, click **Close** in the row.
 
@@ -45,7 +45,7 @@ When someone stops working, click **Deactivate** in their row. They are signed o
 
 An account is not deleted. The name stays on all documents they made. With **Activate**, the account works again.
 
-For a new employee, always open a new account — see [How do I open an account for a new employee?](../nova-smetka/). If you change the name on the account of someone who left, their old documents will carry the new person's name.
+For a new employee, always open a new account. See [How do I open an account for a new employee?](../nova-smetka/). If you change the name on the account of someone who left, their old documents will carry the new person's name.
 
 > **Important**
-> You can't change the permissions of an account that has more permissions than you, or give a permission you don't have yourself. You can't deactivate yourself. The last active account with the **Manage accounts** permission can't be deactivated or lose that permission — the company must always have someone who manages the accounts.
+> You can't change the permissions of an account that has more permissions than you, or give a permission you don't have yourself. You can't deactivate yourself. The last active account with the **Manage accounts** permission can't be deactivated or lose that permission, because the company must always have someone who manages the accounts.

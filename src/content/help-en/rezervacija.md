@@ -26,7 +26,7 @@ The **Stock** tab now shows how much is reserved and how much is free, and the r
 For a product with serial numbers, you can also mark the exact devices you are promising. If you mark none, only a quantity is reserved.
 
 ## From a quote or proforma
-Open the quote or proforma and click **Reserve**. All its lines are reserved, in its warehouse, until the **Valid until** date (if there is none — two weeks). When you make an invoice or dispatch note from it, the reservation ends by itself for the pieces that went out.
+Open the quote or proforma and click **Reserve**. All its lines are reserved, in its warehouse, until the **Valid until** date (if there is none, two weeks). When you make an invoice or dispatch note from it, the reservation ends by itself for the pieces that went out.
 
 If the quote has a product with serial numbers, a list of the devices in stock opens after **Reserve**. Mark the ones you are promising (optional) and click **Reserve**. Anything not marked is reserved by quantity only.
 

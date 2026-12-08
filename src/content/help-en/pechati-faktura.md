@@ -19,7 +19,7 @@ related: [napravi-faktura, nacrt-ili-izdadena, izgled-pechateni, najdi-dokument]
 
 A draft prints without a number, with DRAFT written across the sheet.
 
-If the print window opens right after you click **Print**, without the page with the invoice, that is your choice in **My profile** → **Printing** (at the top right, click your name, then **My profile**). Under **The “Print” button**, choose **Preview first**. The look of the invoice is changed in **Settings** → **Printing** — see [How do I change the look of printed documents?](../izgled-pechateni/).
+If the print window opens right after you click **Print**, without the page with the invoice, that is your choice in **My profile** → **Printing** (at the top right, click your name, then **My profile**). Under **The “Print” button**, choose **Preview first**. The look of the invoice is changed in **Settings** → **Printing**. See [How do I change the look of printed documents?](../izgled-pechateni/).
 
 > **Important**
-> An invoice to an individual without a tax number or to a foreign customer is locked when it is printed for the first time (or when you click **Handed to the buyer**). The app asks you before that. Click **Continue — lock and print** only if the invoice is correct. A locked invoice no longer has **Edit** or **Cancel**: it can only be corrected with a storno, a credit note or a return note — see [Storno or credit note — which one when?](../storno-ili-ko/).
+> An invoice to an individual without a tax number or to a foreign customer is locked when it is printed for the first time (or when you click **Handed to the buyer**). The app asks you before that. Click **Continue: lock and print** only if the invoice is correct. A locked invoice no longer has **Edit** or **Cancel**: it can only be corrected with a storno, a credit note or a return note. See [Storno or credit note: when to use which?](../storno-ili-ko/).

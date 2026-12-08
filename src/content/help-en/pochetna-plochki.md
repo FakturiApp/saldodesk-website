@@ -7,7 +7,7 @@ related: [prebaruvanje, moj-profil]
 ---
 <!-- English translation of src/content/help/pochetna-plochki.md. Translate again when that file changes. -->
 
-**Home** is the first page after you sign in. It has tiles: turnover today and this month, receivables, what is late, the latest documents and more. Everyone arranges their own Home — that doesn't change Home for the others.
+**Home** is the first page after you sign in. It has tiles: turnover today and this month, receivables, what is late, the latest documents and more. Everyone arranges their own Home, and that doesn't change Home for the others.
 
 Everyone sees only the tiles they have permission for. If on the default Home a whole column is made of tiles you can't see, that column is not there, and the other columns are wider.
 
@@ -40,6 +40,6 @@ The numbers refresh by themselves every five minutes. To refresh right away, cli
 
 ## Start over
 In the ⋯ menu (**More**), at the top right:
-- **Restore the default** — Home goes back to how it was at the start. Your changes are lost.
-- **Save for the company** — everyone who doesn't have their own layout sees yours, and new employees start from it. Only an account with the **Settings** permission has this.
-- **Use the company’s** — instead of yours, you get the layout saved for the company. It is there only when such a layout exists.
+- **Restore the default**: Home goes back to how it was at the start. Your changes are lost.
+- **Save for the company**: everyone who doesn't have their own layout sees yours, and new employees start from it. Only an account with the **Settings** permission has this.
+- **Use the company’s**: instead of yours, you get the layout saved for the company. It is there only when such a layout exists.

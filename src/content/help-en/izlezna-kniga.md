@@ -24,7 +24,7 @@ The sales book shows all the documents you issued, with the base and VAT by rate
 - Every issued document is its own row: an invoice, an export invoice, an advance invoice, and each fiscal receipt separately.
 - A storno and a credit note are with a minus, a debit note with a plus.
 - An invoice reduced by an advance shows the amounts after the deduction.
-- A return note is not in the book — its credit note is.
+- A return note is not in the book, but its credit note is.
 - Quotes, proformas, dispatch notes, drafts and cancelled documents are not in the book.
 - The customer and tax number are as they were on the document when it was issued. If you change the partner later, the book does not change.
 

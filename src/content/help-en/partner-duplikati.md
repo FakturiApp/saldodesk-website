@@ -1,5 +1,5 @@
 ---
-title: The same partner was entered twice — how do I merge them?
+title: The same partner was entered twice. How do I merge them?
 topic: partners
 screens: [partners.duplicates]
 refusals: [partners.merge_list_too_long]
@@ -13,7 +13,7 @@ If the same customer or supplier was entered twice, the two are merged into one.
 
 1. At the top right, click your name, then **Settings**.
 2. Click **Duplicates**. Here are the partners with the same tax number or the same name.
-3. Choose which partner stays: click the circle in front of its name. None is chosen in advance. Until you choose, below the names it shows how they differ. If you're not sure which one is the right one, click the number next to the name (for example #19) — the partner opens in a new tab.
+3. Choose which partner stays: click the circle in front of its name. None is chosen in advance. Until you choose, below the names it shows how they differ. If you're not sure which one is the right one, click the number next to the name (for example #19), and the partner opens in a new tab.
 4. The table shows only the fields where the two differ. For each field, click the value that should stay.
 5. Click **Merge** and confirm.
 After the merge:

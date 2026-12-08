@@ -27,7 +27,7 @@ When **Today only** is ticked, you see the visits scheduled for today and the vi
 
 ## On the day of the visit
 1. Open the ticket. When the technician sets off, click **On-site**.
-2. Enter the **Diagnosis**, the **Work done** and the parts in **Lines — parts & labor**.
+2. Enter the **Diagnosis**, the **Work done** and the parts in **Lines: parts & labor**.
 3. When the work is finished, click **Done**. The app tells you what it will do: an invoice (draft) for the charged lines, a write-off for the parts that are not charged.
 4. Click **Confirm**. The ticket is **Closed**.
 

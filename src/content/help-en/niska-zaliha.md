@@ -16,7 +16,7 @@ The **Low stock** screen and the minimum stock are there only when the company h
 For one product:
 1. Open the product in **Products**.
 2. On the **Basic** tab, open the **Purchasing** section.
-3. Enter the **Minimum stock** — the least there should be in the whole company. If you like, also enter a **Reorder quantity** (how much is ordered at once) and a **Default supplier**.
+3. Enter the **Minimum stock**, the least there should be in the whole company. If you like, also enter a **Reorder quantity** (how much is ordered at once) and a **Default supplier**.
 4. Click **Save**.
 
 For many products at once:
@@ -30,8 +30,8 @@ If a warehouse needs to keep its own stock (for example a shop), open the produc
 1. In **Products**, click **Low stock**.
 2. For each product it says how much is **Free** (in stock, minus what is reserved), what the **Minimum** is and how much is **Short**.
 3. The **Level** column tells you where the shortage is:
-   - **Company** — there is not enough in the whole company. Click **Add to order**: the product goes onto the **Order list**. If the product has no default supplier, the app asks who to order it from.
-   - **Warehouse** — only that warehouse is below its number. If another warehouse has free goods, there is a **Fetch from warehouse** button — see [How do I request goods from another warehouse?](../barania-od-magacin/). If under **Short** it also says "the company is low by …", the goods are short in the whole company too — then there is also **Add to order**.
+   - **Company**: there is not enough in the whole company. Click **Add to order**: the product goes onto the **Order list**. If the product has no default supplier, the app asks who to order it from.
+   - **Warehouse**: only that warehouse is below its number. If another warehouse has free goods, there is a **Fetch from warehouse** button. See [How do I request goods from another warehouse?](../barania-od-magacin/). If under **Short** it also says "the company is low by …", the goods are short in the whole company too, so there is also **Add to order**.
 4. At the top you can pick just one warehouse or just one supplier.
 
 The **State** column says what has already been done, for example "Request sent" or "On the order list". When the goods arrive, the product leaves the screen by itself.

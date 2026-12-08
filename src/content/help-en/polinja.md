@@ -14,11 +14,11 @@ In **Settings** → **Fields** you decide which fields you see for partners and 
 2. Click **Fields**.
 3. In **Form fields**, each field is one row:
 
-- **Your name for it** — write the name the way you call the field. The new name applies on the form, in the lists and on printed documents.
-- **Visible** — untick so the field isn't shown anywhere.
-- **Printed** — untick so the field isn't printed on the documents.
-- **Part** — which part of the form the field is in. **Top** is the part that is always open.
-- ▲▼ — move the field up or down.
+- **Your name for it**: write the name the way you call the field. The new name applies on the form, in the lists and on printed documents.
+- **Visible**: untick so the field isn't shown anywhere.
+- **Printed**: untick so the field isn't printed on the documents.
+- **Part**: which part of the form the field is in. **Top** is the part that is always open.
+- ▲▼: move the field up or down.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1600/760"><img src="/help-img/en/settings-polinja.webp" alt="The form fields" width="1600" height="760" loading="lazy" decoding="async"><span class="shot-ring" style="left:3.06%;top:57.38%;width:44.56%;height:1.91%"></span><span class="shot-tag is-above is-right" style="bottom:42.62%;left:25.34%">Click here</span></span><figcaption>The form fields</figcaption></figure>
 

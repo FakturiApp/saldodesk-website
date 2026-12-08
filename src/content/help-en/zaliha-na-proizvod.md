@@ -19,7 +19,7 @@ related: [magacini, niska-zaliha, popisni-preseci, ceni-na-proizvod]
 **Stock** shows only the products whose stock is not zero (and those below zero). If you want to see the ones without stock too, click **Columns & filters** and untick **Only with stock**.
 
 What the colors and labels mean:
-- A red figure with a minus means more was sold than there was. The stock comes back when the goods arrive — see ["Not enough in stock" — what do I do?](../nema-zaliha/).
+- A red figure with a minus means more was sold than there was. The stock comes back when the goods arrive. See [It says "Not enough in stock". What do I do?](../nema-zaliha/).
 - **Below minimum** next to the name means the stock is below the product's minimum stock.
 - "in transit" means some of the goods are on their way between two warehouses. That part cannot be sold until it is received.
 
@@ -37,6 +37,6 @@ In the **Location** column you can write where the product sits in that warehous
 
 For a label with a QR code on the shelf, and for what sits in one place, see [How do I print labels for the shelves in the warehouse?](../etiketi-za-lokacii/) and [How do I see what is on a shelf and put a product on it?](../skeniraj-polica/).
 
-You also see the stock while you are writing an invoice: under the line it says **Stock** — how much there is **here** (in the document's warehouse) and **total**.
+You also see the stock while you are writing an invoice: under the line it says **Stock**: how much there is **here** (in the document's warehouse) and **total**.
 
-Stock is not changed by hand. It changes only through documents: a goods receipt increases it, an invoice reduces it. If the figure is not right, do a stocktake — see [How do I do a stocktake?](../popis/) and [Write-off, adjustment or disposal — when to use which?](../trebovanje-nivelacija-otpis/).
+Stock is not changed by hand. It changes only through documents: a goods receipt increases it, an invoice reduces it. If the figure is not right, do a stocktake. See [How do I do a stocktake?](../popis/) and [Write-off, adjustment or disposal: when to use which?](../trebovanje-nivelacija-otpis/).

@@ -42,7 +42,7 @@ const crumbs = JSON.stringify({
 })
 ---
 <Base lang={lang} page="pomosh" subpath={`pomosh/express/${a.id}/`} canonicalLang={a.translated ? undefined : 'mk'}
-      title={`${a.data.title} — ${program}`} description={description} ctaHref={kasaSignupUrl(lang)}>
+      title={`${a.data.title} | ${program}`} description={description} ctaHref={kasaSignupUrl(lang)}>
   <script is:inline type="application/ld+json" slot="head" set:html={crumbs} />
   <article class="wrap grid gap-10 pt-12 pb-16 md:pt-16 lg:grid-cols-[1fr_20rem]">
     <div class="min-w-0">

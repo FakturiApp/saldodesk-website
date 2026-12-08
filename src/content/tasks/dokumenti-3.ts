@@ -7,7 +7,7 @@ export const TASKS: Task[] = [
     icon: 'doc',
     title: { mk: 'Поправка на издадена фактура', en: 'Correcting an issued invoice' },
     intro: {
-      mk: 'Целата фактура се поништува со „Поништи“. Само дел од неа — со книжно одобрение.',
+      mk: 'Целата фактура се поништува со „Поништи“, а само дел од неа со книжно одобрение.',
       en: '"Cancel" voids the whole invoice. A credit note takes back only part of it.',
     },
     steps: [

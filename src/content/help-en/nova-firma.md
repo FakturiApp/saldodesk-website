@@ -21,7 +21,7 @@ You open the account for your company yourself, on a computer or on a phone. It 
 9. Tick **I have written the code down somewhere safe.** and click **Enter the app**.
 10. Enter the company's address and click **Save and continue**, or click **Skip** and enter it later.
 
-Now you are in the program. Your account is the main one: with it you open the accounts of your staff — see [How do I open an account for a new employee?](../nova-smetka/).
+Now you are in the program. Your account is the main one: with it you open the accounts of your staff. See [How do I open an account for a new employee?](../nova-smetka/).
 
 > **Important**
 > The recovery code is shown only once. Without it and without the password, another account in the company with the **Manage accounts** right can give you access again. If there is none, call SaldoDesk: once we have checked that it is you, we give you a new recovery code.

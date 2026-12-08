@@ -1,5 +1,5 @@
 ---
-title: I entered a wrong meter reading — how do I fix it?
+title: I entered a wrong meter reading. How do I fix it?
 topic: rentals
 screens: [rentals.asset.readings]
 module: rentals
@@ -29,8 +29,8 @@ The reading's date cannot be corrected. Delete the reading with the bin 🗑 (**
 ## If the month has already been calculated
 The app warns you when the reading is in a month that has already been calculated:
 
-- If the invoice is still a draft: after the correction, delete the calculation in **Billing** and calculate the month again — see [The rental month was calculated wrong — how do I calculate it again?](../iznajmuvanje-presmetka-odnovo/). A draft for several machines is deleted as a whole, for all the machines on it — ✕ asks first.
-- If the invoice has been issued: the correction is saved, but the invoice does not change. Correct it with a credit note or a debit note in **Documents** — see [Storno or credit note — when to use which?](../storno-ili-ko/).
+- If the invoice is still a draft: after the correction, delete the calculation in **Billing** and calculate the month again. See [A rental month was billed wrong. How do I bill it again?](../iznajmuvanje-presmetka-odnovo/). A draft for several machines is deleted as a whole, for all the machines on it, and ✕ asks first.
+- If the invoice has been issued: the correction is saved, but the invoice does not change. Correct it with a credit note or a debit note in **Documents**. See [Storno or credit note: when to use which?](../storno-ili-ko/).
 
 > **Important**
 > Don't cancel an issued rental invoice: the month stays calculated and is not calculated again. If it has already been cancelled, open it in **Documents**, with the **Cancelled** button. If it has **Edit and issue again**, click it: the invoice is corrected and issued again, under the same number.

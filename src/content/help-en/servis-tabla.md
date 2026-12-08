@@ -26,7 +26,7 @@ Each column is one status: **Received**, **Diagnosing**, **Awaiting approval**, 
 
 The card says how many days are left until the legal deadline ("29 days left"). Five days before the deadline, the label turns red. When the deadline passes, it says "deadline missed" and by how many days.
 
-The last column, **Awaiting pickup (unrepaired)**, appears when there are devices that ended as **Unrepairable** or **Cancelled** and the client has not picked them up yet (see [The client cancelled or the device cannot be repaired — what do I do?](../servis-otkazano/)).
+The last column, **Awaiting pickup (unrepaired)**, appears when there are devices that ended as **Unrepairable** or **Cancelled** and the client has not picked them up yet (see [The client cancelled or the device cannot be repaired. What do I do?](../servis-otkazano/)).
 
 The **Filter: number, problem…** field quickly searches the cards by number or problem.
 
@@ -36,4 +36,4 @@ Visits to clients, in the columns **Scheduled** and **On-site**. See [How do I s
 ## List
 All tickets in a table, including the finished ones. The search field finds a ticket by number, client, machine (type, brand, model), serial number or problem.
 
-For more filters, click **Columns & filters**, then **+ Add filter**, and choose a field. For example **Past the deadline — awaiting pickup**, then **Yes**: repaired devices that nobody picked up by the deadline.
+For more filters, click **Columns & filters**, then **+ Add filter**, and choose a field. For example **Past the deadline: awaiting pickup**, then **Yes**: repaired devices that nobody picked up by the deadline.

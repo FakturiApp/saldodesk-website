@@ -16,7 +16,7 @@ Categories and brands are lists you make once and then just pick on the products
 3. At the very bottom, click **New category** (or **New brand**), type a name and click **Add**.
 In the same window:
 - **sub-level** next to a category makes a subcategory in it, for example Toners → HP. The levels can go as deep as you like.
-- Click the name — to rename it and enter **Warranty (months)**, then **Save**. Products in that category or brand get that warranty if they have none of their own.
+- Click the name to rename it and enter **Warranty (months)**, then **Save**. Products in that category or brand get that warranty if they have none of their own.
 - For a category, the same row also has **Selling markup %** and **Dealer markup %**. Products and subcategories that have none of their own get it. The new prices are suggested from it when a new purchase arrives. Only accounts with the **Costs & margins** right see it.
 - ▲ and ▼ change the order.
 - 🗑 removes it. It is deleted only if no product uses it, there is nothing under it and no other part of the app uses it (for example a packaging type in Waste). Otherwise it is only hidden from the choices, and the products keep it.
@@ -31,7 +31,7 @@ You can also add a new category or brand from the product itself: click in the *
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/800"><img src="/help-img/products-smesti-vo.webp" alt="The Assign window" width="1280" height="800" loading="lazy" decoding="async"><span class="shot-ring" style="left:60.65%;top:53.00%;width:7.32%;height:4.50%"></span><span class="shot-tag is-above is-left" style="bottom:47.00%;right:35.69%">Click here</span></span><figcaption>The Assign window</figcaption></figure>
 
-Whatever is left at "— don't change —" stays as it is. **No category** (or **No brand**) takes the category (or brand) off the selected products.
+Whatever is left at "don't change" stays as it is. **No category** (or **No brand**) takes the category (or brand) off the selected products.
 
 > **Important**
-> Renaming a category takes effect everywhere at once — on all the products that have it. Do not make a new category just to change the name.
+> Renaming a category takes effect everywhere at once, on all the products that have it. Do not make a new category just to change the name.

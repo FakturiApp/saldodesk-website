@@ -12,7 +12,7 @@ related: [e-faktura-ujp, podatoci-za-firmata]
 Before the first e-Invoice, the app needs to know from which date the company sends to UJP (the Public Revenue Office). This is set once, in **Settings** → **e-Invoice**.
 
 ## First: the company details
-In **Settings** → **Company**, the tax number, the EPDD ID and the full address must be entered — see [How do I enter the company details, the logo and the bank accounts?](../podatoci-za-firmata/).
+In **Settings** → **Company**, the tax number, the EPDD ID and the full address must be entered. See [How do I enter the company details, the logo and the bank accounts?](../podatoci-za-firmata/).
 
 ## E-invoicing start date
 1. At the top right, click your name, then **Settings**.
@@ -34,9 +34,9 @@ When you file the annual accounts, click **+ Add year**, enter the **Year** and 
 
 ## Readiness check
 Under the form, the **Readiness check** counts the documents issued last month:
-- **Ready** — they would go to UJP without a problem;
-- **Type not built yet** — the app does not send that document type yet;
-- **Data missing** — something is missing on the document or on the partner.
+- **Ready**: they would go to UJP without a problem;
+- **Type not built yet**: the app does not send that document type yet;
+- **Data missing**: something is missing on the document or on the partner.
 
 Click the number to see the documents. The **What is missing** column says what to fill in. Then click **Check again**.
 

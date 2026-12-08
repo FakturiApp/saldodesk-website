@@ -23,8 +23,8 @@ An export invoice is a sale to a foreign customer, in a foreign currency (e.g. E
 8. In **Rate (provisional)**, enter how many denars one unit of the currency is worth (e.g. 61,5 for 1 EUR). Click **Issue**.
 The invoice gets a number, and the goods leave stock. The customer's debt is kept in the invoice's currency, and payments are entered in that currency, with a rate.
 
-The invoice says "At UJP: 510 …" and that the app does not send this type yet. For now the customer gets it printed — see [How do I print the invoice?](../pechati-faktura/).
+The invoice says "At UJP: 510 …" and that the app does not send this type yet. For now the customer gets it printed. See [How do I print the invoice?](../pechati-faktura/).
 
 > **Important**
 > An issued export invoice can no longer be changed: only the draft has **Edit**. Until it is locked, you cancel a wrong export invoice with **Cancel**.
-> It is locked the first time you print it (or when you click **Handed to the buyer**); before that, the app asks. A locked one can be fixed only with a **Storno**, a credit note or a return note — see [Storno or credit note — which one when?](../storno-ili-ko/).
+> It is locked the first time you print it (or when you click **Handed to the buyer**); before that, the app asks. A locked one can be fixed only with a **Storno**, a credit note or a return note. See [Storno or credit note: when to use which?](../storno-ili-ko/).

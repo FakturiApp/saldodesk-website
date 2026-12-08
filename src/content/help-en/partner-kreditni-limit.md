@@ -21,7 +21,7 @@ The credit limit is the most a customer may owe us. When the debt gets close to 
 The **Finance** section is visible only to an account with the **View payments & debt** permission. Only such an account can set a limit; if you don't have it, ask your administrator.
 
 ## What happens on the invoice
-When you make an **Invoice — Dispatch note** or a **Dispatch note** for that customer, the app adds up their debt and the new document:
+When you make an **Invoice / Dispatch note** or a **Dispatch note** for that customer, the app adds up their debt and the new document:
 - When the total gets close to the limit, it says "The customer is getting close to the credit limit".
 - When it goes over, it says "The customer is over the credit limit", together with the limit, the current debt, the debt with this document and how much it is over the limit.
 
@@ -34,11 +34,11 @@ While there is room, above the total it quietly shows **Up to the limit** and ho
 Without blocking ticked, this is only a warning. The document can be issued.
 
 ## When blocking is ticked
-If the customer is over the limit, after **Issue** it says "The customer is over the credit limit — the document won't be issued until they pay". The document stays a draft. Nothing is lost.
+If the customer is over the limit, after **Issue** it says "The customer is over the credit limit: the document won't be issued until they pay". The document stays a draft. Nothing is lost.
 
 The same goes when you change the customer with **Edit** on an invoice or dispatch note that is already issued. If the new customer is over the limit, the change is not saved and the document stays on the old customer.
 
-Blocking applies to invoices, dispatch notes and export invoices. On an export invoice there is no warning while you write it — it is stopped only at **Issue**.
+Blocking applies to invoices, dispatch notes and export invoices. On an export invoice there is no warning while you write it. It is stopped only at **Issue**.
 
 When the customer pays, or when the limit on the card is raised, open the draft and click **Issue** again.
 

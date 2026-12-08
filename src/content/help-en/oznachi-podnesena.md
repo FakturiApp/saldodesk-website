@@ -28,12 +28,12 @@ Below the period it now says that it is filed and locked. The form stays as it w
 > From then on, everything up to the end of that period, and all periods before it, is locked. No document in the books dated up to that day can be issued, edited, cancelled or deleted. Corrections are made with a storno, a credit note or a received credit note dated today. See [Why can't I change a document from a filed VAT period?](../podnesen-ddv-period/)
 
 ## When the button is missing
-- The period is still running. It is filed after it ends — that is written above the form.
+- The period is still running. It is filed after it ends. That is written above the form.
 - This isn't the company's VAT period. If the company files quarterly, you file a quarter, not a month. The setting is in **Settings** → **Company**, the **VAT period** field.
 - The period is already filed, or it is before the last filed period.
 - Your account doesn't have the **File VAT returns** permission. Ask your administrator.
 
-## Marked by mistake — take the filing back
+## Marked by mistake? Take the filing back
 Only the last filing can be taken back.
 
 1. Open **VAT-04** on the last filed period.

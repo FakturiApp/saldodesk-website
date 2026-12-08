@@ -8,7 +8,7 @@ related: [izgled-programa, smeni-korisnik, zaboravena-lozinka, pochetna-plochki,
 ---
 <!-- English translation of src/content/help/moj-profil.md. Translate again when that file changes. -->
 
-Everything that is yours alone — the password, the PIN, the email, the recovery code, the theme, the language, the buttons, the tables, the document colors and how amounts look — is in **My profile**. The changes apply only to your account.
+Everything that is yours alone is in **My profile**: the password, the PIN, the email, the recovery code, the theme, the language, the buttons, the tables, the document colors and how amounts look. The changes apply only to your account.
 
 At the top right, click your name, then **My profile**.
 
@@ -36,16 +36,16 @@ This is optional. With the email you can sign in instead of with the username.
 2. In **Current password**, enter your password.
 3. Click **Save the email**. It says "Email saved."
 
-If you empty the field and save, the email is removed. If it says "This email is already used in this company.", someone else in the company already has it — either as an email or as a username.
+If you empty the field and save, the email is removed. If it says "This email is already used in this company.", someone else in the company already has it, either as an email or as a username.
 
 ## Make a recovery code
-With the recovery code you get back in by yourself if you forget your password — every account can have its own.
+With the recovery code you get back in by yourself if you forget your password. Every account can have its own.
 1. In **Recovery code**, in **Current password**, enter your password.
 2. Click **Make a recovery code**. The app asks whether you are sure, because the old code stops working. Click **Make a new code**.
 3. The new code is shown. Click **Print** or copy it down. It cannot be seen again.
 4. Tick **I have written the code down somewhere safe.** and click **Done**.
 
-If it says "Wrong current password.", the password is not right. For how to get in with the code — see [I forgot my password — how do I get back in?](../zaboravena-lozinka/).
+If it says "Wrong current password.", the password is not right. For how to get in with the code, see [I forgot my password. How do I get back in?](../zaboravena-lozinka/).
 
 ## Theme and language
 In **Appearance and language**:
@@ -56,10 +56,10 @@ In **Appearance and language**:
 
 You can also change the theme quickly with the moon or sun button at the top, next to your name.
 
-The same card also has **Buttons and tabs** and **Text size in tables**. Below it are **Opening tab** and, at the bottom of the page, **Document colours** — see [How do I change the buttons, tables and colors on the screen?](../izgled-programa/).
+The same card also has **Buttons and tabs** and **Text size in tables**. Below it are **Opening tab** and, at the bottom of the page, **Document colours**. See [How do I change the buttons, tables and colors on the screen?](../izgled-programa/).
 
 ## How amounts look
-In **Money format**, under **Number style**, pick **Same as the company** or one of the three styles (1.500,00 · 1 500,00 · 1,500.00). Under **Denar label**, pick den., MKD in Cyrillic letters, or MKD in Latin letters. This applies only to your screens — printed documents always look the way the company chose.
+In **Money format**, under **Number style**, pick **Same as the company** or one of the three styles (1.500,00 · 1 500,00 · 1,500.00). Under **Denar label**, pick den., MKD in Cyrillic letters, or MKD in Latin letters. This applies only to your screens. Printed documents always look the way the company chose.
 
 You type the same way in every amount field: with 1.500,00, "1.500" is one thousand five hundred, and "1,5" is one and a half.
 

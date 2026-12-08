@@ -17,12 +17,12 @@ Only an account with the **Manage accounts** right opens accounts, for example t
 4. In **Full name**, enter the real name. It is printed on documents.
 5. In **Role (template)**, pick what the person may do. Under the field it says what the role gives:
 
-- "Owner" — everything;
-- "Accountant" — documents, e-Invoice, reports, costs, payments, archiving;
-- "Cashier / Salesperson" — sales documents and stock, without costs;
-- "Employee" — view only;
-- "Technician" — offered only when the company has the Service module;
-- "Rental operator" — offered only when the company has the Rentals module.
+- "Owner": everything;
+- "Accountant": documents, e-Invoice, reports, costs, payments, archiving;
+- "Cashier / Salesperson": sales documents and stock, without costs;
+- "Employee": view only;
+- "Technician": offered only when the company has the Service module;
+- "Rental operator": offered only when the company has the Rentals module.
 
 6. If the person needs a little more or less than the role, click **Show every permission** and tick or untick the rights.
 
@@ -39,7 +39,7 @@ The person signs in with the username and the temporary password. If **Must chan
 2. In **New password** and **Repeat password**, they enter their own, at least 8 characters.
 3. They click **Change and continue**.
 
-That way only that person knows their password. Later the person changes the password themselves in **My profile** — see [How do I change my password, PIN, theme or language?](../moj-profil/).
+That way only that person knows their password. Later the person changes the password themselves in **My profile**. See [How do I change my password, PIN, theme or language?](../moj-profil/).
 
 ## When something is gray or does not save
 - A right you do not have yourself is gray: nobody can give a right they do not have.
@@ -49,4 +49,4 @@ That way only that person knows their password. Later the person changes the pas
 > **Important**
 > The temporary password is shown only once. If you lose it, click **Reset password** in the account's row and you will get a new one.
 
-Later you change the rights with **Edit** — see [How do I change what an employee may do, or turn them off?](../prava-na-smetka/).
+Later you change the rights with **Edit**. See [How do I change what an employee may do, or turn them off?](../prava-na-smetka/).

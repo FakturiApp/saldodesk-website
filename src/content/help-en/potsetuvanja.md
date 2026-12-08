@@ -45,4 +45,4 @@ If you empty a field and save, the standard text comes back.
 - If you later use the advance on another invoice, the reminder for the late invoice goes out the very next day, for the days late it has reached.
 
 > **Important**
-> An invoice without a payment deadline is treated as due on the invoice date. The reminder for it goes out as soon as the next day. If the customer has an agreed deadline, enter it on their card — new invoices then get the deadline by themselves.
+> An invoice without a payment deadline is treated as due on the invoice date. The reminder for it goes out as soon as the next day. If the customer has an agreed deadline, enter it on their card. New invoices then get the deadline by themselves.

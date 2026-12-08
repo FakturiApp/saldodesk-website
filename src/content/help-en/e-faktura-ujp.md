@@ -22,12 +22,12 @@ An issued invoice does not go to UJP by itself. You send it with the **Sign & se
 
 4. If the invoice was issued on an earlier day, **Sending on a later day** opens first. Pick:
 
-- "Send with …" (the invoice date) — the invoice goes with its own date;
-- **Use today's date and send** — the invoice gets today's date, and the payment due date moves by the same number of days. The **Date of supply** stays the same.
-5. When UJP receives it, the status becomes **Sent**, and **UJP EUID** appears at the top — the number UJP registered it under.
+- "Send with …" (the invoice date): the invoice goes with its own date;
+- **Use today's date and send**: the invoice gets today's date, and the payment due date moves by the same number of days. The **Date of supply** stays the same.
+5. When UJP receives it, the status becomes **Sent**, and **UJP EUID** appears at the top. This is the number UJP registered it under.
 
 ## Then the customer decides
-The status shows what the customer decided: **Sent** (not decided yet), **Accepted** or **Rejected**. How the invoice is corrected depends on that — see [Storno or credit note — when to use which?](../storno-ili-ko/).
+The status shows what the customer decided: **Sent** (not decided yet), **Accepted** or **Rejected**. How the invoice is corrected depends on that. See [Storno or credit note: when to use which?](../storno-ili-ko/).
 
 The app checks on its own what the customer decided, and once a day also whether the invoice was later cancelled (storno) on the UJP portal. To check right now, click **Refresh UJP status**.
 
@@ -39,7 +39,7 @@ The app checks on its own what the customer decided, and once a day also whether
 - The message says what is missing for UJP (e.g. the customer's address or tax number): fill in the partner or the lines, then send again.
 
 ## If sending did not finish
-If the connection breaks, the invoice says "Sending to UJP did not finish". Check in UJP. If the invoice is there, enter its EUID and click **It arrived — save the EUID**. If it is not there, click **It never arrived** and send it again.
+If the connection breaks, the invoice says "Sending to UJP did not finish". Check in UJP. If the invoice is there, enter its EUID and click **It arrived: save the EUID**. If it is not there, click **It never arrived** and send it again.
 
 > **Important**
-> A sent invoice is final. It cannot be changed or cancelled — it is corrected only with a **Storno** (after the customer decides), a credit note or a return note.
+> A sent invoice is final. It cannot be changed or cancelled. It is corrected only with a **Storno** (after the customer decides), a credit note or a return note.

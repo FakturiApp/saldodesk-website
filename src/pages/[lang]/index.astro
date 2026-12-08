@@ -97,7 +97,7 @@ const app = JSON.stringify({
               <a href={`${pageHref(lang, 'ceni')}#${p.key}`} class:list={['pill justify-between', p.star ? 'pill-accent' : 'pill-solid']} data-event="products_click" data-section={`home-${p.key}`}>
                 <span>{PR.priceLink}</span><span class="pill-arrow"><Arrow /></span>
               </a>
-              {p.key === 'express' && <a href={pageHref(lang, 'express')} class="inline-flex min-h-11 items-center gap-2 self-start font-bold underline decoration-hi decoration-4 underline-offset-4">{PR.expressLink} <Arrow /></a>}
+              {p.key === 'express' && <a href={pageHref(lang, 'kako-raboti') + '?p=express'} class="inline-flex min-h-11 items-center gap-2 self-start font-bold underline decoration-hi decoration-4 underline-offset-4">{PR.expressLink} <Arrow /></a>}
             </div>
           </li>
         )

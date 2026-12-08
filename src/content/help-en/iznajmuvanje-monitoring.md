@@ -30,4 +30,4 @@ For each machine: **IP address**, **Last seen**, the pages counted, **Toner** an
 An agent has **Edit**, **Rotate token** (a new token; the old one stops working right away) and **Deactivate**.
 
 ## Discovered devices
-Here are the devices the agent found that are not linked to a machine. Click **Link**, pick the machine and click **Link** again. A device you don't need — **Discard**.
+Here are the devices the agent found that are not linked to a machine. Click **Link**, pick the machine and click **Link** again. For a device you don't need, click **Discard**.

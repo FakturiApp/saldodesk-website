@@ -1,5 +1,5 @@
 ---
-title: '"Not enough in stock" — what do I do?'
+title: 'It says "Not enough in stock". What do I do?'
 topic: documents
 screens: [documents.new.invoice, documents.new.delivery, documents.window.stock_short]
 refusals: [stock.short]
@@ -9,13 +9,13 @@ related: [napravi-faktura, faktura-od-ispratnica, barania-od-magacin, lista-za-n
 ---
 <!-- English translation of src/content/help/nema-zaliha.md. Translate again when that file changes. -->
 
-This window opens when you click **Issue** and the warehouse does not have enough of some product. The document is not issued — it is kept as a draft. Nothing is lost.
+This window opens when you click **Issue** and the warehouse does not have enough of some product. The document is not issued. It is kept as a draft. Nothing is lost.
 
 For each product that is short, it says how much is needed, how much there is and how much is missing. Below that you may see some of these options (it depends on what your company has):
-- **Who has it?** — how much there is in the other warehouses. Click **Fetch from warehouse**, check the **Quantity** and click **Send request**. That way you ask that warehouse to send the goods — see [How do I request goods from another warehouse?](../barania-od-magacin/).
-- **Add to order** — the product goes onto the **Order list**, to be ordered from the supplier — see [How do I know what to order, and from whom?](../lista-za-narachka/).
-- **Alternatives** — another product that can replace it and is in stock. Click **Replace** and the product on the line changes. Then click **Save**, then **Issue**.
-- **Issue without stock** — the document is issued even without the goods, and the stock goes negative until the goods arrive. This button is there only if **Allow issuing without stock** is turned on in **Settings** → **Company** and your account has the **Issue without stock** right.
+- **Who has it?** shows how much there is in the other warehouses. Click **Fetch from warehouse**, check the **Quantity** and click **Send request**. That way you ask that warehouse to send the goods. See [How do I request goods from another warehouse?](../barania-od-magacin/).
+- **Add to order**: the product goes onto the **Order list**, to be ordered from the supplier. See [How do I know what to order, and from whom?](../lista-za-narachka/).
+- **Alternatives**: another product that can replace it and is in stock. Click **Replace** and the product on the line changes. Then click **Save**, then **Issue**.
+- **Issue without stock**: the document is issued even without the goods, and the stock goes negative until the goods arrive. This button is there only if **Allow issuing without stock** is turned on in **Settings** → **Company** and your account has the **Issue without stock** right.
 
 Click **Close** to go back to the document. When the goods arrive, open the draft and click **Issue** again.
 

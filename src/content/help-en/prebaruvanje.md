@@ -26,15 +26,15 @@ Below each result it says where it was found, for example "Found in: City".
 ## Full search
 If there are many results, press Enter or click **Show all** next to the group. The **Search** page opens. There:
 - at the top, choose a group, for example **Partners** or **Documents**;
-- below it there are filters for that group — for partners, for example, **Customer**, **Supplier**, **Individual**, **Include inactive** and **City**.
+- below it there are filters for that group: for partners, for example, **Customer**, **Supplier**, **Individual**, **Include inactive** and **City**.
 
 ## Recent searches
 When you click in the empty field, **Recently opened** records and **Recent searches** are shown. This is remembered only on your computer. If you don't want it shown: **My profile** → **Windows and cards** → **History in the search box** → **Hide**.
 
 ## Scanning
-The camera button, next to the field, is **Scan with the camera**. Point the phone's or computer's camera at a QR code or barcode — the code is entered into the search by itself. The camera works in every recent browser. If the phone has a flash, click **Light**. If the device has several cameras, choose one under the picture — the choice is remembered on that device. When the code is read, the app beeps briefly and the phone vibrates.
+The camera button, next to the field, is **Scan with the camera**. Point the phone's or computer's camera at a QR code or barcode, and the code is entered into the search by itself. The camera works in every recent browser. If the phone has a flash, click **Light**. If the device has several cameras, choose one under the picture. The choice is remembered on that device. When the code is read, the app beeps briefly and the phone vibrates.
 
-The camera opens only on a secure page (the address starts with https). If you open the app over http, the window says so — ask the person who set up the app to turn on https. If you refused the camera permission, allow it for the page in the browser and click **Try again**.
+The camera opens only on a secure page (the address starts with https). If you open the app over http, the window says so. Ask the person who set up the app to turn on https. If you refused the camera permission, allow it for the page in the browser and click **Try again**.
 
 If the code belongs to a record (document, product, machine…), the app goes straight to it. For a box with a quantity or for a serial number, a card is shown first. If the code isn't known, **Search** opens with the code. If the search doesn't find a product either, it says at the top that the code isn't known: with **Add to a product**, the code becomes an alternate barcode of the product you choose, and **New product** opens a new product with the code in **Barcode**. If you want a small card with the record to show first: **My profile** → **Windows and cards** → **A scan (camera or scanner)** → **A card first**.
 

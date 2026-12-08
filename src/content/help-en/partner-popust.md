@@ -23,7 +23,7 @@ The agreed discount is entered once, on the customer. After that it is offered b
 ## Several rules
 A customer can have several rules, for example 10 % on everything and 15 % on one brand.
 - A rule for a category or brand also applies to all their subcategories and sub-brands.
-- When several rules apply to one product, the narrowest one wins — the one deepest in its category or brand. For example, if "Toners" is a subcategory of "Consumables", for a toner 15 % on "Toners" comes before 10 % on "Consumables". The **Everything** rule applies only if no other one fits.
+- When several rules apply to one product, the narrowest one wins: the one deepest in its category or brand. For example, if "Toners" is a subcategory of "Consumables", for a toner 15 % on "Toners" comes before 10 % on "Consumables". The **Everything** rule applies only if no other one fits.
 - Only between rules on the same level does the order decide: the first one from the top wins. You change the order with the arrows ↑ and ↓ in the **Priority** column.
 
 A rule is deleted with **Delete** in its row. The discount is then no longer offered.

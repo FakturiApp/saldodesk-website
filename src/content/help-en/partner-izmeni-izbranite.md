@@ -9,7 +9,7 @@ related: [partner-nov, partner-kategorii]
 ---
 <!-- English translation of src/content/help/partner-izmeni-izbranite.md. Translate again when that file changes. -->
 
-With **Change the selected** you change one field on many partners at once. For example, you mark everyone you buy from as **Supplier** — without it, a goods receipt, receipt invoice or import invoice cannot be issued for them.
+With **Change the selected** you change one field on many partners at once. For example, you mark everyone you buy from as **Supplier**. Without it, a goods receipt, receipt invoice or import invoice cannot be issued for them.
 
 ## Step by step
 1. At the top, click **Partners**.
@@ -17,7 +17,7 @@ With **Change the selected** you change one field on many partners at once. For 
 3. In the bar above the table, click **Change the selected**.
 4. In **What to change**, choose the field, for example **Supplier**.
 5. In **New value**, click **Yes** or **No**.
-6. Click **Show**. The program tells you how many will change, how many are like that already, and which ones cannot be changed and why — nothing is saved yet.
+6. Click **Show**. The program tells you how many will change, how many are like that already, and which ones cannot be changed and why. Nothing is saved yet.
 7. If that is what you want, click **Save**. The number on the button tells you how many partners will change.
 
 ## What you should know

@@ -8,7 +8,7 @@ related: [podatoci-za-firmata, pochetna-sostojba]
 ---
 <!-- English translation of src/content/help/vchitaj-podatoci.md. Translate again when that file changes. -->
 
-You do not have to type products, stock and partners one by one. Export them from the old program to Excel (.xls or .xlsx) or .csv and import them in **Settings** → **Import data** — an "Excel" file that old programs save as a web page is read too. Nothing is written until you have seen the preview.
+You do not have to type products, stock and partners one by one. Export them from the old program to Excel (.xls or .xlsx) or .csv and import them in **Settings** → **Import data**. An "Excel" file that old programs save as a web page is read too. Nothing is written until you have seen the preview.
 
 At the top of the screen are the three steps, in the order that is easiest: 1. **Products**, 2. **Opening stock**, 3. **Customers and suppliers**. Click the step you are doing; under the steps it says what it imports.
 
@@ -19,7 +19,7 @@ At the top of the screen are the three steps, in the order that is easiest: 1. *
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/600"><img src="/help-img/en/settings-vchitaj.webp" alt="Import data" width="1280" height="600" loading="lazy" decoding="async"><span class="shot-ring" style="left:3.83%;top:83.26%;width:7.89%;height:6.50%"></span><span class="shot-tag is-above is-right" style="bottom:16.74%;left:7.77%">Click here</span></span><figcaption>Import data</figcaption></figure>
 
-5. **Columns** opens: for each column of the file, the **Field in the app** it goes into is already chosen. Fix the wrong ones. Leave a column you do not need on **— do not import —**. The choice is remembered for next time.
+5. **Columns** opens: for each column of the file, the **Field in the app** it goes into is already chosen. Fix the wrong ones. Leave a column you do not need on **do not import**. The choice is remembered for next time.
 6. Click **Preview**.
 7. **Preview** shows how many records are **New**, **Changed**, **Unchanged** and **Rejected**. For the rejected ones, **Details** says why (for example "no code").
 8. If it is all right, click **Import** and confirm.
@@ -32,8 +32,8 @@ For products, categories and brands the app does not have are created if **Creat
 
 ## What the file does not say
 If the file has no column for something, the program asks once for the whole file, in the **For the whole file** section:
-- **The partners in this file are** — Customers, Suppliers or Both customers and suppliers. If the file has a "Type" column (Customer / Supplier / Both), the column applies.
-- **VAT for every product in the file** — for example 5 % for a price list "For 5% tax". If the file has a "VAT" column, the column applies.
+- **The partners in this file are**: Customers, Suppliers or Both customers and suppliers. If the file has a "Type" column (Customer / Supplier / Both), the column applies.
+- **VAT for every product in the file**: for example 5 % for a price list "For 5% tax". If the file has a "VAT" column, the column applies.
 
 A "Resource" or "Type" column (Item / Service) imports the services as services, without stock.
 
@@ -48,10 +48,10 @@ A product can have several barcodes: one main barcode (the **Barcode** column) a
 After that, the product is found by each of its barcodes, in the search at the top too.
 
 ## Opening stock
-Importing products does not set the stock. That is step 2. **Opening stock**, from the stock list. Click **Check first** — the program shows how many rows and what value will go in, without entering anything. If it is all right, click **Set opening balance**. The serial numbers and the batches with their expiry dates come in with the same file, in the **Serial numbers**, **Batch** and **Expiry** columns. They are not written on the product, only on the opening stock. Each product gets an opening balance only once. The opening stock can be entered until you click **Finish setup**, also when you have already issued documents — see [How do I enter my opening stock when I start with the app?](../pochetna-sostojba/).
+Importing products does not set the stock. That is step 2. **Opening stock**, from the stock list. Click **Check first**. The program shows how many rows and what value will go in, without entering anything. If it is all right, click **Set opening balance**. The serial numbers and the batches with their expiry dates come in with the same file, in the **Serial numbers**, **Batch** and **Expiry** columns. They are not written on the product, only on the opening stock. Each product gets an opening balance only once. The opening stock can be entered until you click **Finish setup**, also when you have already issued documents. See [How do I enter my opening stock when I start with the app?](../pochetna-sostojba/).
 
 ## Finish setup
-Until then, the opening balance can be entered even when you are already issuing invoices — for example, if you finish the stocktake a few days after you start. When everything is entered, click **Finish setup** and confirm. After that the opening balance can no longer be entered; corrections go through **Adjustment** and the usual documents. Only "Start over", which deletes all documents, opens it again.
+Until then, the opening balance can be entered even when you are already issuing invoices, for example if you finish the stocktake a few days after you start. When everything is entered, click **Finish setup** and confirm. After that the opening balance can no longer be entered; corrections go through **Adjustment** and the usual documents. Only "Start over", which deletes all documents, opens it again.
 
 ## Fill from UJP
 In the **Fill from UJP** section, click **Fill from UJP**. For every partner with a tax number, the app fetches the official name, address and whether they are registered for VAT. For this, the company needs an EPDD ID entered in **Company**. Where they differ, the UJP (Public Revenue Office) data replaces yours. A partner that has no VAT number in UJP will no longer have a VAT number on invoices, even if you entered one. The app asks first, and records every change in a list you can download.

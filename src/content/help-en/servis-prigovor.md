@@ -37,7 +37,7 @@ If the client is complaining about a repair, open their service ticket and, at t
 The complaint becomes **Answered**, and the answer sits under it.
 
 ## Extend the deadline
-If resolving needs more time, click the extend button and write the reason. The button says by how many days — as many as are set in **Extension (days)** in the service settings (if the field is empty, 8 days), e.g. "Extend +8 days". **Resolve by** moves by that many days, and it says "extended". This can be done only once.
+If resolving needs more time, click the extend button and write the reason. The button says by how many days: as many as are set in **Extension (days)** in the service settings (if the field is empty, 8 days), e.g. "Extend +8 days". **Resolve by** moves by that many days, and it says "extended". This can be done only once.
 
 ## Close it
 Click **Close** and confirm. A complaint without an answer cannot be closed: answer first.

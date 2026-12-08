@@ -30,9 +30,9 @@ A proforma is made the same way: in the row of types, click **Proforma**.
 
 3. If you want to change something first (quantity, price, deadline), click **Invoice with changes** instead. The invoice opens as a draft. Change what you need, click **Save**, then **Issue**.
 
-If the customer paid an advance on the proforma: to deduct the advance, click **Invoice with changes** and tick it in the **Advance** section. See [The customer paid in advance — how do I issue an advance invoice?](../avansna-faktura/).
+If the customer paid an advance on the proforma: to deduct the advance, click **Invoice with changes** and tick it in the **Advance** section. See [The customer paid in advance. How do I issue an advance invoice?](../avansna-faktura/).
 
-After the invoice, the quote says "Another document was made from this one — changes are made there:" with the invoice number. The **Edit** and **Make invoice** buttons are gone.
+After the invoice, the quote says "Another document was made from this one. Changes are made there:" with the invoice number. The **Edit** and **Make invoice** buttons are gone.
 
 ## Cancel a quote or proforma
 An issued quote or proforma that is no longer valid is cancelled: open it and click **Cancel**. The app asks first. The reservations from the document are released. If an invoice has already been made from it, the invoice stays.

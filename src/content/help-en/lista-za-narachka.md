@@ -8,7 +8,7 @@ related: [niska-zaliha, zaliha-na-proizvod]
 ---
 <!-- English translation of src/content/help/lista-za-narachka.md. Translate again when that file changes. -->
 
-The **Order list** is a working list: what needs to be ordered and from whom. It is not a document — it is not sent to UJP (the Public Revenue Office) and it does not change the stock.
+The **Order list** is a working list: what needs to be ordered and from whom. It is not a document: it is not sent to UJP (the Public Revenue Office) and it does not change the stock.
 
 The list is there only when the company has the "Purchasing" module, and only an account with the **Order list** right sees it.
 
@@ -31,4 +31,4 @@ A row leaves the list by itself when you issue a goods receipt or a receipt invo
 ## No supplier
 A product without a default supplier, added while a document was being written, waits in the **No supplier yet** section. (A product that has a default supplier goes straight to them.) For each one, pick a **Supplier** and click **Assign**. The supplier is also saved on the product, for next time.
 
-The list is only a reminder. The order is not sent to the supplier by itself — print it or send it yourself.
+The list is only a reminder. The order is not sent to the supplier by itself. Print it or send it yourself.

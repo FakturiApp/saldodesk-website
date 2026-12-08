@@ -12,7 +12,7 @@ Goods are moved between warehouses with a **Transfer**, in two steps: **Dispatch
 
 If **A transfer lands in the destination immediately** is turned on in **Settings** → **Company**, the **Receive** step isn't there: after **Dispatch**, the transfer is **Received** right away.
 
-You can also make a transfer from a request from another warehouse — see [How do I request stock from another warehouse?](../barania-od-magacin/).
+You can also make a transfer from a request from another warehouse. See [How do I request stock from another warehouse?](../barania-od-magacin/).
 
 ## Dispatch
 1. At the top, click **Documents**, then **Internal**.
@@ -36,4 +36,4 @@ The goods are in the new warehouse, and the transfer shows **Received**. If less
 The transfer has **Edit** and **Cancel**. **Cancel** returns all the goods to the warehouse they left from.
 
 ## Only one warehouse
-For a transfer you need at least two warehouses. If the company has only one, **New transfer** says that a transfer needs a second warehouse. A second warehouse can be added only with the "Warehouse operations" module — see [How do I add a new warehouse?](../magacini/).
+For a transfer you need at least two warehouses. If the company has only one, **New transfer** says that a transfer needs a second warehouse. A second warehouse can be added only with the "Warehouse operations" module. See [How do I add a new warehouse?](../magacini/).

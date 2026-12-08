@@ -29,6 +29,6 @@ The first page is the summary and the front side, the second is the table of tri
 
 ## Afterwards
 - A saved order can be changed at any time: change it and click **Save changes**. Every change stays in **History**. If you change the **Date of issue**, the order gets a new number for the new day, and the old number is not given out again.
-- If you don't need the order, click **Delete**. It goes to **Deleted** (the button above the list). From there it can be restored for 30 days: open it and click **Restore** — it comes back with the same number and history. A deleted order can't be changed until you restore it. After 30 days it is deleted for good. The number is not given out again.
+- If you don't need the order, click **Delete**. It goes to **Deleted** (the button above the list). From there it can be restored for 30 days: open it and click **Restore**, and it comes back with the same number and history. A deleted order can't be changed until you restore it. After 30 days it is deleted for good. The number is not given out again.
 
 If saving is turned off in **Settings** → **Transport**, the order is only printed: you write the number yourself in **No.**, then click **Print**.

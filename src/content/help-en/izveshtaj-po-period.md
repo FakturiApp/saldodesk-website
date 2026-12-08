@@ -22,7 +22,7 @@ Turnover and profit for any period are in **Reports** → **By period**. It is t
 8. **Export to Excel** takes the same table, with the same filters.
 
 ## The same period last year
-Tick **Compare with last year**. Next to each row, **Last year** and **Change** appear — the same day, month or year from last year.
+Tick **Compare with last year**. Next to each row, **Last year** and **Change** appear: the same day, month or year from last year.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/en/reports-po-period-lani.webp" alt="Compare with last year" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:18.60%;top:62.37%;width:12.92%;height:2.22%"></span><span class="shot-tag is-above is-right" style="bottom:37.63%;left:25.06%">Click here</span></span><figcaption>Compare with last year</figcaption></figure>
 
@@ -35,6 +35,6 @@ Tick **Compare with last year**. Next to each row, **Last year** and **Change** 
 - A document in euros or another currency counts in denars, at the rate on the document itself.
 
 ## Cost and profit
-Cost is at the real price. If the supplier's price arrives later, the profit changes on the sales themselves, in their month — see [What does "unknown" instead of a cost mean?](../nabavna-nepoznata/). Services have no cost.
+Cost is at the real price. If the supplier's price arrives later, the profit changes on the sales themselves, in their month. See [What does "unknown" instead of a cost mean?](../nabavna-nepoznata/). Services have no cost.
 
 Only an account with the **Costs & margins** right sees the **Cost**, **Profit** and **Margin** columns. If you do not see them, ask the administrator for the right. The whole **Reports** screen needs the **View reports** right.

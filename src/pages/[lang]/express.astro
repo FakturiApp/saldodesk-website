@@ -1,190 +1,24 @@
 ---
-// SaldoDesk Express (owner 07.12): the till's own page, as „Како работи" is the office's.
-// What it is, the four steps of a day, the two ways it sells (shop / café), its real screens,
-// how far it can be made your own, what else it has, who it is for, and where it stands next to
-// Complete and Pro (Pro recommended, as on Цени). Every picture is the till itself, taken by
-// scripts/shoot-express.mjs on the made-up demo café; English ones in public/shots/en/.
-import Base from '../../layouts/Base.astro'
-import Rich from '../../components/Rich.astro'
-import Arrow from '../../components/Arrow.astro'
-import Icon from '../../components/Icon.astro'
-import AppShot from '../../components/AppShot.astro'
-import CtaBand from '../../components/CtaBand.astro'
-import { LADDER, SEO, SITE } from '../../content/site'
-import { shotSrc } from '../../content/shots'
-import { EXPRESS_HELP_COPY } from '../../content/helpCopy'
-import { LANGS, type Lang, fmtNum, kasaSignupUrl, pageHref } from '../../i18n/ui'
+// SaldoDesk Express has no page of its own (owner 08.12): it lives under „Како работи“,
+// the Express part (?p=express). This old address only sends visitors there, and stays
+// out of search results and the sitemap.
+import { LANGS, type Lang, pageHref } from '../../i18n/ui'
 
 export function getStaticPaths() {
   return LANGS.map((lang) => ({ params: { lang } }))
 }
 const lang = Astro.params.lang as Lang
-const E = SITE[lang].express
-const names = SITE[lang].prices
-const perMonth = SITE[lang].home.products.perMonth
-/** A till picture in this language (1440 × 900). */
-const shot = (name: string) => shotSrc({ img: `/shots/${name}.webp` }, lang)
-const W = 1440
-const H = 900
-/** On a phone: the part of each picture that says the most. */
-const CROP: Record<string, { x: number; y: number; w: number; h: number }> = {
-  'express-prodazba': { x: 0.72, y: 0.3, w: 640, h: 300 },
-  'express-masi': { x: 0.45, y: 0.45, w: 700, h: 320 },
-  'express-smetka': { x: 0.25, y: 0.3, w: 720, h: 300 },
-  'express-kujna': { x: 0.26, y: 0.12, w: 760, h: 220 },
-  'express-raspored': { x: 0.33, y: 0.5, w: 700, h: 320 },
-  'express-podesuvanja': { x: 0.42, y: 0.35, w: 720, h: 320 },
-}
-const link = 'inline-flex min-h-11 items-center gap-2 font-bold underline decoration-hi decoration-4 underline-offset-4'
+const to = `${pageHref(lang, 'kako-raboti')}?p=express`
 ---
-<Base lang={lang} page="express" title={SEO[lang].express.title} description={SEO[lang].express.description} ctaHref={kasaSignupUrl(lang)}>
-  <section class="relative -mt-16 overflow-hidden pt-24 pb-14 md:-mt-[4.75rem] md:pt-[8.5rem] md:pb-20">
-    <div class="glow -right-40 -top-40 h-[36rem] w-[36rem]" style="background:var(--glow-a)" aria-hidden="true"></div>
-    <div class="wrap relative grid items-center gap-12 lg:grid-cols-[1fr_1.35fr]">
-      <div>
-        <p class="text-sm font-bold tracking-wide text-accent-tx uppercase">{E.eyebrow}</p>
-        <h1 class="mt-3 text-[2.5rem] sm:text-[3.25rem] xl:text-[4rem]"><Rich text={E.title} /></h1>
-        <p class="mt-6 max-w-xl text-lg text-mut md:text-xl">{E.text}</p>
-        <div class="mt-8 flex flex-col gap-3 sm:mt-9 sm:flex-row sm:flex-wrap sm:items-center">
-          <a href={kasaSignupUrl(lang)} class="pill pill-accent justify-between sm:justify-start" data-event="cta_trial_click" data-section="express-hero">
-            <span>{E.cta}</span><span class="pill-arrow"><Arrow /></span>
-          </a>
-          <a href={`${pageHref(lang, 'ceni')}#express`} class="pill pill-ghost justify-center">{E.priceLink}</a>
-        </div>
-        <p class="mt-5 text-sm text-mut">{E.note}</p>
-      </div>
-      <AppShot src={shot('express-prodazba')} w={W} h={H} alt={E.alt} eager crop={CROP['express-prodazba']} />
-    </div>
-  </section>
-
-  <!-- A day with the till, in four steps. -->
-  <section class="wrap py-14 md:py-20" aria-labelledby="ex-steps">
-    <h2 id="ex-steps" class="text-3xl md:text-[2.75rem]">{E.stepsTitle}</h2>
-    <ol class="mt-8 grid gap-2.5 sm:mt-10 sm:grid-cols-2 sm:gap-4 lg:grid-cols-4">
-      {E.steps.map((s, i) => (
-        <li class="card grid h-full grid-cols-[auto_1fr] gap-x-4 gap-y-1 p-4 !rounded-2xl sm:flex sm:flex-col sm:gap-3 sm:p-6 sm:!rounded-3xl">
-          <span class="num row-span-2 grid h-11 w-11 place-items-center rounded-2xl bg-accent text-lg font-extrabold text-accent-ink">{i + 1}</span>
-          <h3 class="text-lg font-bold sm:text-xl">{s.title}</h3>
-          <p class="text-[0.9375rem] text-mut">{s.text}</p>
-        </li>
-      ))}
-    </ol>
-    <p class="mt-8 flex flex-wrap gap-x-8 gap-y-1">
-      <a href={`${pageHref(lang, 'kako-raboti')}?p=express`} class={link}>{E.guide.link} <Arrow /></a>
-      <a href={`${pageHref(lang, 'pomosh')}express/`} class={link}>{EXPRESS_HELP_COPY[lang].link} <Arrow /></a>
-    </p>
-  </section>
-
-  <!-- One till, two ways to sell. -->
-  <section class="wrap py-14 md:py-20" aria-labelledby="ex-modes">
-    <h2 id="ex-modes" class="text-3xl md:text-[2.75rem]">{E.modesTitle}</h2>
-    <div class="mt-8 grid gap-5 sm:mt-10 md:grid-cols-2">
-      {(['shop', 'cafe'] as const).map((k) => (
-        <div class="card p-6 sm:p-8">
-          <div class="flex items-center gap-4">
-            <span class="mod-tile mod-tile-lg"><Icon name={k === 'shop' ? 'store' : 'cup'} class="h-6 w-6" /></span>
-            <h3 class="text-2xl font-extrabold">{E.modes[k].title}</h3>
-          </div>
-          <ul class="mt-6 space-y-3">
-            {E.modes[k].points.map((p) => (
-              <li class="flex gap-3 text-[0.9375rem]">
-                <span class="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-accent text-accent-ink"><Icon name="check" class="h-3.5 w-3.5" /></span>
-                <span>{p}</span>
-              </li>
-            ))}
-          </ul>
-        </div>
-      ))}
-    </div>
-  </section>
-
-  <!-- The screens as they are. -->
-  <section class="wrap py-14 md:py-20" aria-labelledby="ex-screens">
-    <h2 id="ex-screens" class="text-3xl md:text-[2.75rem]">{E.screensTitle}</h2>
-    <p class="mt-4 max-w-2xl text-lg text-mut">{E.screensText}</p>
-    <div class="mt-10 space-y-14 md:mt-14 md:space-y-20">
-      {E.screens.map((s, i) => (
-        <div class:list={['grid items-center gap-8 lg:gap-12', i % 2 ? 'lg:grid-cols-[1.6fr_1fr]' : 'lg:grid-cols-[1fr_1.6fr]']}>
-          <div class:list={[i % 2 && 'lg:order-2']}>
-            <p class="num text-3xl font-extrabold text-accent-tx md:text-4xl">{String(i + 1).padStart(2, '0')}</p>
-            <h3 class="mt-2 text-2xl md:text-3xl">{s.title}</h3>
-            <p class="mt-3 text-lg text-mut">{s.text}</p>
-          </div>
-          <AppShot src={shot(s.img)} w={W} h={H} alt={s.title} crop={CROP[s.img]} />
-        </div>
-      ))}
-    </div>
-  </section>
-
-  <!-- Making it your own: the room plan and the look of the till. -->
-  <section class="wrap py-14 md:py-20" aria-labelledby="ex-make">
-    <h2 id="ex-make" class="text-3xl md:text-[2.75rem]">{E.makeTitle}</h2>
-    <p class="mt-4 max-w-2xl text-lg text-mut">{E.makeText}</p>
-    <div class="mt-10 grid gap-8 md:mt-12 lg:grid-cols-2">
-      {E.make.map((m) => (
-        <div class="flex flex-col gap-5">
-          <AppShot src={shot(m.img)} w={W} h={H} alt={m.title} crop={CROP[m.img]} />
-          <div>
-            <h3 class="text-2xl">{m.title}</h3>
-            <p class="mt-2 text-[0.9375rem] text-mut md:text-base">{m.text}</p>
-          </div>
-        </div>
-      ))}
-    </div>
-    <ul class="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-      {E.makePoints.map((p) => (
-        <li class="flex items-center gap-3 rounded-2xl border border-line bg-surface p-4 text-[0.9375rem] font-semibold">
-          <span class="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-accent text-accent-ink"><Icon name="check" class="h-4 w-4" /></span>
-          {p}
-        </li>
-      ))}
-    </ul>
-  </section>
-
-  <!-- What else it has. -->
-  <section class="wrap py-14 md:py-20" aria-labelledby="ex-features">
-    <h2 id="ex-features" class="text-3xl md:text-[2.75rem]">{E.featuresTitle}</h2>
-    <ul class="mt-8 grid gap-2.5 sm:mt-10 sm:grid-cols-2 sm:gap-4 lg:grid-cols-4">
-      {E.features.map((f) => (
-        <li class="card grid h-full grid-cols-[auto_1fr] gap-x-4 gap-y-1 p-4 !rounded-2xl sm:flex sm:flex-col sm:gap-3 sm:p-6 sm:!rounded-3xl">
-          <span class="row-span-2 grid h-12 w-12 place-items-center rounded-2xl bg-surface-2 text-accent-tx"><Icon name={f.icon} class="h-6 w-6" /></span>
-          <h3 class="text-lg font-bold">{f.title}</h3>
-          <p class="text-[0.9375rem] text-mut">{f.text}</p>
-        </li>
-      ))}
-    </ul>
-  </section>
-
-  <!-- Who it is for. -->
-  <section class="wrap py-10 md:py-14" aria-labelledby="ex-who">
-    <h2 id="ex-who" class="text-3xl md:text-[2.75rem]">{E.whoTitle}</h2>
-    <ul class="mt-6 flex flex-wrap gap-2.5 sm:mt-8">
-      {E.who.map((w) => <li class="rounded-full border border-line bg-surface px-5 py-2.5 font-semibold">{w}</li>)}
-    </ul>
-  </section>
-
-  <!-- Express, Complete or Pro: the same till in all three; Pro is the recommended one. -->
-  <section class="wrap py-14 md:py-20" aria-labelledby="ex-compare">
-    <h2 id="ex-compare" class="text-3xl md:text-[2.75rem]">{E.compareTitle}</h2>
-    <p class="mt-4 max-w-2xl text-lg text-mut">{E.compareText}</p>
-    <ul class="mt-10 grid gap-6 sm:gap-5 lg:grid-cols-3">
-      {LADDER.map((p) => (
-        <li class:list={['relative flex flex-col rounded-[2rem] p-6 sm:p-7', p.star ? 'plan-star' : 'card']}>
-          {p.star && <p class="plan-star-badge">{E.star}</p>}
-          <div class="flex items-center gap-4">
-            <span class="mod-tile mod-tile-lg"><Icon name={p.icon} class="h-6 w-6" /></span>
-            <h3 class="text-2xl font-extrabold">{names.packs[p.key].name}</h3>
-          </div>
-          <p class="mt-4 num"><span class="text-xl font-extrabold">{fmtNum(lang, p.monthly)}</span> <span class="plan-mut text-sm text-mut">{perMonth}</span></p>
-          <p class="mt-4 flex-1 text-[0.9375rem]">{E.compare[p.key as 'express' | 'complete' | 'pro']}</p>
-          <a href={`${pageHref(lang, 'ceni')}#${p.key}`} class:list={['pill mt-6 justify-between', p.star ? 'pill-accent' : 'pill-solid']} data-event="products_click" data-section={`express-${p.key}`}>
-            <span>{SITE[lang].home.products.priceLink}</span><span class="pill-arrow"><Arrow /></span>
-          </a>
-        </li>
-      ))}
-    </ul>
-    <p class="mt-8"><a href={pageHref(lang, 'ceni')} class={link}>{E.compareLink} <Arrow /></a></p>
-  </section>
-
-  <CtaBand lang={lang} section="express" href={kasaSignupUrl(lang)} />
-</Base>
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex" />
+    <meta http-equiv="refresh" content={`0; url=${to}`} />
+    <link rel="canonical" href={to} />
+    <title>SaldoDesk Express</title>
+    <script is:inline define:vars={{ to }}>location.replace(to + location.hash)</script>
+  </head>
+  <body><a href={to}>SaldoDesk Express</a></body>
+</html>

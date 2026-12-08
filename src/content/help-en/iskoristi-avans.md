@@ -31,10 +31,10 @@ An advance with an advance invoice issued for it is not offered under **Use it**
 
 5. Click **Issue**. The advance is deducted when the invoice is issued.
 
-If the customer has an advance invoice with unused money, and you have not ticked anything, **Issue** asks first. The window names the advance invoices and how much is left on each — the VAT for that money is already reported. Choose:
-- **Take the advance off** — the **Advance** section is ticked by itself, as much as the invoice needs. The invoice is not issued yet: check the amount, then click **Issue**. On a draft, **Issue** first saves what is ticked, then issues the invoice with that advance.
-- **Issue without advance** — the invoice is issued without an advance. The advance stays unused for the next invoice.
-- **Cancel** — nothing happens.
+If the customer has an advance invoice with unused money, and you have not ticked anything, **Issue** asks first. The window names the advance invoices and how much is left on each. The VAT for that money is already reported. Choose:
+- **Take the advance off**: the **Advance** section is ticked by itself, as much as the invoice needs. The invoice is not issued yet: check the amount, then click **Issue**. On a draft, **Issue** first saves what is ticked, then issues the invoice with that advance.
+- **Issue without advance**: the invoice is issued without an advance. The advance stays unused for the next invoice.
+- **Cancel**: nothing happens.
 
 **Make invoice** from an offer or a dispatch note asks the same question. There the invoice draft is already made when the question appears: **Cancel** and **Take the advance off** take you to that draft, not issued. A recurring invoice that the app issues by itself does not ask.
 
@@ -43,4 +43,4 @@ On an invoice already saved as a draft: open it, tick in the **Advance** section
 An issued invoice keeps its advance, and it can no longer be changed. If the invoice is later cancelled or reversed with a storno, the advance becomes unused again. The same goes when the invoice is reversed only on the UJP (Public Revenue Office) portal: the advance money is still covered by the advance invoice, so even then it is deducted only in the **Advance** section of a new invoice.
 
 > **Important**
-> Money covered by an advance invoice cannot be put on an invoice with either **Use it** or **Edit** on the payment. It is deducted only in the **Advance** section of a new invoice — otherwise the VAT on it would be paid twice.
+> Money covered by an advance invoice cannot be put on an invoice with either **Use it** or **Edit** on the payment. It is deducted only in the **Advance** section of a new invoice. Otherwise the VAT on it would be paid twice.

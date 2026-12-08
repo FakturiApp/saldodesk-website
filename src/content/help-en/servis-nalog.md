@@ -27,13 +27,13 @@ Some buttons go back, for example from **Ready** to **In repair**. Then the app 
 
 ## The work and the parts
 1. In **Work**, enter the **Diagnosis** (what you found) and the **Work done**. Click **Save** below them. Each part of the ticket has its own **Save**.
-2. In **Lines — parts & labor**, click in **Search product or service…**, type the part or service (for example "Service work") and choose it. Lines can only be products and services from **Products**.
+2. In **Lines: parts & labor**, click in **Search product or service…**, type the part or service (for example "Service work") and choose it. Lines can only be products and services from **Products**.
 3. Change **Qty**, **Price** or **Disc. %** if you need to.
 4. **Charged**: ticked means the client pays for the line. Unticked means free. A free part still leaves stock, with a write-off.
 
 For each line you also see **VAT** and **Incl. VAT**. Stock changes only when an invoice or write-off is issued, not when the line is written on the ticket.
 
-A line that is already on an issued invoice or write-off has a padlock and cannot be changed. A line that is on the ticket's draft invoice can still be changed here — the draft follows the change. An account with the **Generate documents** permission can do this.
+A line that is already on an issued invoice or write-off has a padlock and cannot be changed. A line that is on the ticket's draft invoice can still be changed here, and the draft follows the change. An account with the **Generate documents** permission can do this.
 
 ## Technician and warehouse
 - **Technician** (top right): who is working on the device.

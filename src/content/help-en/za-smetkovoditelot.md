@@ -22,8 +22,8 @@ Some forms for UJP (the Public Revenue Office) are made only by the accountant. 
 7. **Export to Excel** takes the list for the whole period.
 
 ## Which event, which form
-- **Possible internal invoice 240** — a cost invoice or an import cost invoice from a foreign supplier (a service from abroad). It is not in the purchase book. The accountant enters it in VAT-04, in fields 12–15.
-- **Possible internal calculation 220** — a write-off, a stocktake shortage, and an adjustment that reduced stock. **Purchase value** is what the goods that left stock were worth.
-- **Report on a completed import 500** — every foreign-currency invoice.
+- **Possible internal invoice 240**: a cost invoice or an import cost invoice from a foreign supplier (a service from abroad). It is not in the purchase book. The accountant enters it in VAT-04, in fields 12 to 15.
+- **Possible internal calculation 220**: a write-off, a stocktake shortage, and an adjustment that reduced stock. **Purchase value** is what the goods that left stock were worth.
+- **Report on a completed import 500**: every foreign-currency invoice.
 
 Only an account with the **Costs & margins** permission sees **Purchase value**. The whole screen needs **View reports** and **View payments & debt**.

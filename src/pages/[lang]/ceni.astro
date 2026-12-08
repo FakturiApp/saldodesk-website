@@ -129,7 +129,7 @@ const ctaHref = (k: PackKey) => (k === 'express' ? kasaSignupUrl(lang) : k === '
                 ))}
               </ul>
             )}
-            {p.key === 'express' && <p class="mt-4 text-sm text-mut">{L.express.note} <a href={pageHref(lang, 'express')} class="tap-pad font-bold text-tx underline decoration-hi decoration-2 underline-offset-2">{SITE[lang].home.products.expressLink}</a></p>}
+            {p.key === 'express' && <p class="mt-4 text-sm text-mut">{L.express.note} <a href={pageHref(lang, 'kako-raboti') + '?p=express'} class="tap-pad font-bold text-tx underline decoration-hi decoration-2 underline-offset-2">{SITE[lang].home.products.expressLink}</a></p>}
             <span class="flex-1" aria-hidden="true"></span>
             <a href={ctaHref(p.key)} class:list={['pill mt-7 justify-between', p.star ? 'pill-accent' : 'pill-solid']} data-event="cta_trial_click" data-section={`plan-${p.key}`}>
               <span>{p.key === 'express' ? L.express.cta : t('cta.trial')}</span><span class="pill-arrow"><Arrow /></span>

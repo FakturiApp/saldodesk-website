@@ -31,15 +31,15 @@ export const completeSignupUrl = (lang: Lang) => `${APP_URL}?signup=1&lang=${lan
 
 /** The pages besides the home page. One slug in every language, so switching
  *  language keeps the visitor on the same page. */
-export const PAGES = ['kako-raboti', 'express', 'ceni', 'pomosh', 'kontakt', 'uslovi', 'privatnost'] as const
+export const PAGES = ['kako-raboti', 'ceni', 'pomosh', 'kontakt', 'uslovi', 'privatnost'] as const
 export type Page = (typeof PAGES)[number]
 
 /** The tabs in the top bar (owner 2026-11-26: Функции and Преглед became one, „Како работи";
- *  07.12: SaldoDesk Express gets its own page). */
-export const NAV: Page[] = ['kako-raboti', 'express', 'ceni', 'pomosh', 'kontakt']
+ *  08.12: no tab of its own for SaldoDesk Express; it lives under „Како работи“, ?p=express). */
+export const NAV: Page[] = ['kako-raboti', 'ceni', 'pomosh', 'kontakt']
 
 const mk = {
-  'site.title': 'Програма за фактури, залиха и ДДВ — SaldoDesk',
+  'site.title': 'Програма за фактури, залиха и ДДВ | SaldoDesk',
   'site.description':
     'Фактури, залиха, долгови и ДДВ за македонски фирми. Работи во прелистувач. Пробајте бесплатно.',
   'skip': 'Прескокни до содржината',
@@ -78,7 +78,7 @@ const mk = {
 }
 
 const en: typeof mk = {
-  'site.title': 'Invoicing, stock and VAT software for North Macedonia — SaldoDesk',
+  'site.title': 'Invoicing, stock and VAT software for North Macedonia | SaldoDesk',
   'site.description':
     'Invoices, stock, debts and VAT for businesses in North Macedonia. Runs in your browser. Try it free.',
   'skip': 'Skip to content',

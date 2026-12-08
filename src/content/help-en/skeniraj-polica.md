@@ -20,7 +20,7 @@ If there is no product in the place, the page opens anyway and says so.
 1. Click in the **Put a product here** field.
 2. Scan the product's barcode, or type its name and pick it.
 3. The product appears in the list right away. Its location in this warehouse is now this place.
-4. The cursor stays in the field — scan the next product.
+4. The cursor stays in the field, so scan the next product.
 
 If the product already sits in another place in the same warehouse, the program asks whether to move it and names both places. Click **Move**, or cancel.
 

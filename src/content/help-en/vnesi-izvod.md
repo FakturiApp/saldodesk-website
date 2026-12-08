@@ -16,9 +16,9 @@ You enter the statement all at once: one line for each partner who paid you or w
 
 3. In **Statement no.**, write the number from the statement. Without it, the statement is not saved.
 4. **Date** is today. Change it to the date on the statement.
-5. If the company has more than one bank account, check the **Account**. The main account is set — if the statement is from another one, change it.
+5. If the company has more than one bank account, check the **Account**. The main account is set. If the statement is from another one, change it.
 6. In the first line, choose the partner, then **In** (the money came in to us) or **Out** (we paid), and enter the amount.
-7. Under the line, in **Which invoices this closes**, the app ticks the partner's oldest open invoices, as far as the amount goes. If the partner paid for a different invoice, change the ticks. Ticks you changed by hand stay even when you fix the amount — the app fills in only the others, from the oldest.
+7. Under the line, in **Which invoices this closes**, the app ticks the partner's oldest open invoices, as far as the amount goes. If the partner paid for a different invoice, change the ticks. Ticks you changed by hand stay even when you fix the amount. The app fills in only the others, from the oldest.
 8. If something is left over from the amount, under the line it says **Left as an advance**.
 
 A partner with many open documents: the line shows the first hundred, from the oldest, and says how many are shown out of how many. Find an invoice that is not in the list with the search-by-number field above the list. Ticked invoices stay ticked while you search.
@@ -32,20 +32,20 @@ A partner with many open documents: the line shows the first hundred, from the o
 ## What happens
 - Each line becomes a separate payment in the **Payments** list, with the statement number.
 - The statement is saved whole or not at all: if one line cannot be recorded, nothing is recorded, and the window tells you why. Fix the line and click **Save** again.
-- If a customer's line leaves an advance in denars, **Issue an advance invoice** is offered above the list — see [The customer paid in advance — how do I issue an advance invoice?](../avansna-faktura/).
+- If a customer's line leaves an advance in denars, **Issue an advance invoice** is offered above the list. See [The customer paid in advance. How do I issue an advance invoice?](../avansna-faktura/).
 
 > **Important**
-> Do not enter again in the statement a payment you have already entered on the invoice (with **Record a payment**). The second entry does not pay the same invoice again — it would close another of the partner's documents or stay as an advance.
+> Do not enter again in the statement a payment you have already entered on the invoice (with **Record a payment**). The second entry does not pay the same invoice again. It would close another of the partner's documents or stay as an advance.
 
 ## A credit note in the statement
-If the partner has an open standalone credit note — your credit note (CN) to the customer, or a received credit note from the supplier, with no invoice behind it — it is in **Which invoices this closes**, with a minus. It is not ticked by itself: the line's amount is what the bank says, and the CN goes in only if the partner really deducted it.
+A partner may have an open standalone credit note: your credit note (CN) to the customer, or a received credit note from the supplier, with no invoice behind it. If so, it is in **Which invoices this closes**, with a minus. It is not ticked by itself: the line's amount is what the bank says, and the CN goes in only if the partner really deducted it.
 
 1. If the customer deducted the CN from their payment, tick the CN.
 2. The invoices are already ticked according to the amount (step 7 above). Also tick the invoice the CN is for, if it is not ticked.
 3. The ticked invoices are closed with the amount and the CN together. Under the list you see the calculation, for example "Invoices 13.283,00 − CN 741,00 = 12.542,00". The CN covers only what the line's amount does not cover: if the amount pays all the ticked invoices, the CN is not set off and stays open.
 4. With **Save**, the line closes both the invoices and the CN.
 
-A CN dated after the statement's **Date** is grey and cannot be ticked. A set-off without money is not done with a statement: on the CN, click **Set off** — see [How do I record a payment for an invoice?](../vnesi-plakjanje/).
+A CN dated after the statement's **Date** is grey and cannot be ticked. A set-off without money is not done with a statement: on the CN, click **Set off**. See [How do I record a payment for an invoice?](../vnesi-plakjanje/).
 
 ## Payment abroad
 If the money is in euros or another currency, tick **Payment abroad** on the line, choose the **Currency** and enter the **Exchange rate**. The amount is written in that currency. Such a line closes only documents in the same currency, including a foreign-currency invoice.

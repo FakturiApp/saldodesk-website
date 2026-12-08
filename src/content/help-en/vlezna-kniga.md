@@ -28,15 +28,15 @@ The purchase book shows the invoices you received from suppliers. You find it in
 - The goods receipt is not in the book. What goes into the book is the Receipt invoice you enter for it.
 - A cost invoice and an import cost invoice from a foreign supplier are not here. You see them in **For the accountant**.
 
-The period is decided by the **Receipt date** — the day the invoice reached you, not the date the supplier wrote (**Invoice date**). So an invoice that arrived late goes into the period when you received it.
+The period is decided by the **Receipt date**: the day the invoice reached you, not the date the supplier wrote (**Invoice date**). So an invoice that arrived late goes into the period when you received it.
 
 ## VAT that is not deductible
 If **VAT not deductible** is ticked on the invoice, it is in the book, but its VAT is gray, marked **not deducted**. The **Total VAT** shows how much of it is not deducted.
 
-## Imports — VAT paid at customs
-Below the book is the **Imports — VAT paid at customs** section: one row for each item on the foreign-currency invoice, by its receipt date.
-- VAT paid at customs is deducted, unless **in cost** is ticked in the costs of the foreign-currency invoice. Then it says "in cost price — not deducted".
-- The base is the VAT divided by the **Rate %**. If the rate has not been entered, a yellow notice appears. Enter the rate from the customs declaration in the costs of the foreign-currency invoice — see [How do I enter import costs and finalize the import invoice?](../devizna-troshoci/).
+## Imports: VAT paid at customs
+Below the book is the **Imports: VAT paid at customs** section: one row for each item on the foreign-currency invoice, by its receipt date.
+- VAT paid at customs is deducted, unless **in cost** is ticked in the costs of the foreign-currency invoice. Then it says "in cost price: not deducted".
+- The base is the VAT divided by the **Rate %**. If the rate has not been entered, a yellow notice appears. Enter the rate from the customs declaration in the costs of the foreign-currency invoice. See [How do I enter import costs and finalize the import invoice?](../devizna-troshoci/).
 - VAT from the forwarder's invoice is not in this section. That invoice is entered as an **Import cost invoice**, and from a domestic forwarder it is in the book above. Its "Duties paid on your behalf" lines are not in the book: VAT paid at customs is here, from the foreign-currency invoice.
 
 ## Who sees it

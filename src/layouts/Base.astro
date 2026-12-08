@@ -25,7 +25,7 @@ const { lang, page, title, description, subpath, canonicalLang, noindex = false,
 const t = useT(lang)
 const site = Astro.site ?? new URL('https://saldodesk.mk')
 /** A title that already names SaldoDesk (SaldoDesk Express) gets no second „SaldoDesk". */
-const fullTitle = title ? (title.includes('SaldoDesk') ? title : `${title} — SaldoDesk`) : t('site.title')
+const fullTitle = title ? (title.includes('SaldoDesk') ? title : `${title} | SaldoDesk`) : t('site.title')
 const desc = description ?? t('site.description')
 const hrefFor = (l: Lang) => (subpath ? `/${l}/${subpath}` : pageHref(l, page))
 const canonical = new URL(hrefFor(canonicalLang ?? lang), site).href

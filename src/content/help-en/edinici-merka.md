@@ -32,4 +32,4 @@ The name is printed on documents in the document's language, and the Macedonian 
 A unit that at least one product uses cannot be deleted. Neither can **pcs**, because every new product gets it.
 
 > **Important**
-> A product has only one unit — the app does not convert boxes into pieces. If you buy in boxes and sell by the piece, keep the product by the piece and enter on the goods receipt how many pieces arrived.
+> A product has only one unit: the app does not convert boxes into pieces. If you buy in boxes and sell by the piece, keep the product by the piece and enter on the goods receipt how many pieces arrived.

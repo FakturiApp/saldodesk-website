@@ -14,7 +14,7 @@ A contract with **Auto-renew** (the ♻ sign) extends itself by 12 months at eac
 
 ## Renew
 1. Open the contract and click **Contract terms**.
-2. In **Renew contract**, under **Term**, pick how many months, or **By original term** — as long as the **Contract term (months)**.
+2. In **Renew contract**, under **Term**, pick how many months, or **By original term**, which is as long as the **Contract term (months)**.
 3. Check the date under **New end**.
 4. Click **Renew**.
 
@@ -28,7 +28,7 @@ A contract with **Auto-renew** or with no end has nothing to renew by hand.
 In **Contract terms**, in the **Edit** section, you change the **End**, **Auto-renew**, **Contract term (months)** and **Note**. Click **Save**. The changes apply to the machines still on the contract. The **Currency** cannot be changed once a month has been calculated.
 
 ## End of the rental
-- When the machine comes back, click **Return** next to it — see [The customer is returning the machine — what do I do?](../iznajmuvanje-vrati-mashina/). The contract ends with the last machine returned.
+- When the machine comes back, click **Return** next to it. See [The customer is returning the machine. What do I do?](../iznajmuvanje-vrati-mashina/). The contract ends with the last machine returned.
 - After the contract's end, the months are no longer invoiced ("the contract has expired"), but the machine stays in **Machines** until you return it.
 
 > **Important**

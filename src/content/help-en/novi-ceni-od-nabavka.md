@@ -14,14 +14,14 @@ The **New selling prices** window opens by itself:
 
 - when you click **Issue** on a receipt invoice;
 - when you enter the supplier's invoice with **Enter the invoice**;
-- on an import invoice — when you click **Finalize**. Before that, the price does not include the costs yet.
+- on an import invoice, when you click **Finalize**. Before that, the price does not include the costs yet.
 
 Later you open it with the **New selling prices** button at the top of the document itself.
 
 1. In the window, each product from the document is in its own row. You see the **Previous cost** (the price from the last purchase before this one; of two purchases with the same date, the previous one is the one entered earlier) and the **New cost** (the price from this document, with the costs, in denars).
-2. In the row, type a markup in the **Selling markup %** field, or type the price itself in the "Selling price — new" column. One fills in the other. The same goes for the dealer price. If the company has renamed the prices in **Settings** → **Fields**, the columns carry its name.
+2. In the row, type a markup in the **Selling markup %** field, or type the price itself in the "Selling price: new" column. One fills in the other. The same goes for the dealer price. If the company has renamed the prices in **Settings** → **Fields**, the columns carry its name.
 3. For the same markup on all products, type it at the top in **Markup for all** and click **Fill**.
-4. If the product or its category already has a saved markup, click **From the product / category** — each row fills in from its own.
+4. If the product or its category already has a saved markup, click **From the product / category**. Each row fills in from its own.
 5. Click **Show**. Under the table a list appears with the old and the new price.
 6. If it is right, click the save button. It says how many prices will change.
 
