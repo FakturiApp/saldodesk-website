@@ -178,7 +178,7 @@ const mk = {
     tillIndex: 'Деловите на SaldoDesk Express',
     railLabel: 'Брзо до дел',
     office: { name: 'SaldoDesk', sub: 'Фактури, залиха, плаќања и извештаи' },
-    till: { name: 'SaldoDesk Express', sub: 'Каса на допир за продавница и кафуле' },
+    till: { name: 'SaldoDesk Express', sub: 'Каса на допир за ресторан, продавница или кафич' },
   },
   prices: {
     title: 'Цени',
@@ -195,7 +195,7 @@ const mk = {
     star: 'Препорачано',
     eyebrow: 'SaldoDesk',
     packs: {
-      express: { name: 'Express', who: 'Каса на допир за продавница или кафуле' },
+      express: { name: 'Express', who: 'Каса на допир за ресторан, продавница или кафич' },
       complete: { name: 'Complete', who: 'Канцеларијата и касата заедно' },
       pro: { name: 'Про', who: 'Сè во еден пакет, за поголема фирма' },
       osnoven: { name: 'Основен', who: 'За мала фирма' },
@@ -460,7 +460,7 @@ const en: typeof mk = {
     tillIndex: 'Parts of SaldoDesk Express',
     railLabel: 'Jump to a part',
     office: { name: 'SaldoDesk', sub: 'Invoices, stock, payments and reports' },
-    till: { name: 'SaldoDesk Express', sub: 'A touch till for shops and cafés' },
+    till: { name: 'SaldoDesk Express', sub: 'A touch till for a restaurant, shop or café' },
   },
   prices: {
     title: 'Pricing',
@@ -477,7 +477,7 @@ const en: typeof mk = {
     star: 'Recommended',
     eyebrow: 'SaldoDesk',
     packs: {
-      express: { name: 'Express', who: 'A touch till for a shop or a café' },
+      express: { name: 'Express', who: 'A touch till for a restaurant, shop or café' },
       complete: { name: 'Complete', who: 'The office and the till together' },
       pro: { name: 'Pro', who: 'Everything in one package, for a larger business' },
       osnoven: { name: 'Basic', who: 'For a small business' },
@@ -683,10 +683,10 @@ export const SEO: Record<Lang, Record<'kako-raboti' | 'ceni' | 'pomosh' | 'konta
     },
     ceni: {
       title: 'Цени на програмата за фактури и залиха',
-      description: 'SaldoDesk Express е каса на допир за продавница и кафуле. Complete ги спојува канцеларијата и касата, а Про нуди сè во еден пакет. Пробајте бесплатно, без картичка, а потоа плаќате по фактура.',
+      description: 'SaldoDesk Express е каса на допир за ресторан, продавница или кафич. Complete ги спојува канцеларијата и касата, а Про нуди сè во еден пакет. Пробајте бесплатно, без картичка, а потоа плаќате по фактура.',
     },
     express: {
-      title: 'SaldoDesk Express: каса на допир за продавница и кафуле',
+      title: 'SaldoDesk Express: каса на допир за ресторан, продавница или кафич',
       description: 'Каса на допир за киоск, пекара, продавница, кафуле и бар: фискална сметка, маси и келнери, смена и дневен извештај. Продава и без интернет, на Windows.',
     },
     pomosh: {
@@ -705,10 +705,10 @@ export const SEO: Record<Lang, Record<'kako-raboti' | 'ceni' | 'pomosh' | 'konta
     },
     ceni: {
       title: 'Pricing for the invoicing and stock software',
-      description: 'SaldoDesk Express is a touch till for shops and cafés. Complete joins the office and the till, and Pro gives you everything in one package. Try it free, no card, and after that you pay by invoice.',
+      description: 'SaldoDesk Express is a touch till for restaurants, shops and cafés. Complete joins the office and the till, and Pro gives you everything in one package. Try it free, no card, and after that you pay by invoice.',
     },
     express: {
-      title: 'SaldoDesk Express: a touch till for shops and cafés',
+      title: 'SaldoDesk Express: a touch till for restaurants, shops and cafés',
       description: 'A touch till for kiosks, bakeries, shops, cafés and bars: fiscal receipts, tables and waiters, shifts and the daily report. It sells without the internet on Windows.',
     },
     pomosh: {
