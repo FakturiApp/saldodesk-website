@@ -145,10 +145,15 @@
   }
   /* Night: a block behind the words, but only from the capitals' top down — a full-height
      block climbed into the line above in a tight heading and hid its comma (07.12). */
+  /* 08.12 (owner: „б" must not touch the block's edge): at 21% the tall letters (б, К)
+     reached above the block. The block now starts at 8% — about 0.09em above the tallest
+     letter — and a heading with a block gets 1.16 leading, so the line above's „р" and
+     comma still end about 0.09em before it (at 1.06 there was no room for both). */
   :root[data-theme='dark'] .marker {
-    background: linear-gradient(transparent 21%, var(--hi) 21%, var(--hi) 97%, transparent 97%);
+    background: linear-gradient(transparent 8%, var(--hi) 8%, var(--hi) 97%, transparent 97%);
     padding-inline: 0.15em;
   }
+  :root[data-theme='dark'] :is(h1, h2, h3):has(.marker) { line-height: 1.16; }
 
   .kicker {
     display: inline-flex; align-items: center; gap: 0.5rem;
