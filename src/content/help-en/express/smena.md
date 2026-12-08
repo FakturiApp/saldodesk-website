@@ -2,7 +2,7 @@
 title: How do I open and close a shift (X and Z)?
 topic: shift
 order: 1
-related: [den-i-izveshtai, naplata, ured-i-pechatach, lugje-i-pin, obuka]
+related: [den-i-izveshtai, naplata, ured-i-pechatach, lugje-i-pin, obuka, bez-internet]
 keywords: [shift, open, close, x report, z report, x, z, daily report, cash, cash in, cash out, float, settlement]
 ---
 <!-- English translation of src/content/help/express/smena.md. Translate again when that file changes. -->
@@ -46,6 +46,11 @@ Tap **X report**. The printer prints the takings so far. Nothing is closed. The 
 
 > **Important**
 > The daily report (Z) is printed only once a day, when the last shift is closed. If the Z is not printed, the till says why. The shift is then closed, and you print the Z when you close the last shift.
+
+## On a computer that sells without the internet too
+On a computer with SaldoDesk for Windows linked to the server, the shift works the same, with or without the internet: opening, cash in and cash out, the X report and closing with the daily report (Z). The printer prints at once, and each step goes to the server by itself, in order, together with the receipts.
+
+There **Shift** shows the figures the computer knows: the starting cash, cash in and cash out, and the receipts issued on it. The server works out **Should be in the drawer** and **Difference**, with every receipt of the shift. The manager sees them in **Manage**, the **Day** tab, the **Shifts** part, once the computer has sent the shift. See [Does the till work without the internet?](../bez-internet/)
 
 ## Selling without a shift
 The manager can set whether selling is allowed without an open shift: **Settings**, the **Selling** section, **Selling without a shift**: **Allowed** or **Only in a shift**.

@@ -3,7 +3,7 @@ title: How much did we sell today, and how do I get the month into Excel?
 topic: shift
 order: 2
 related: [smena, smetki, navigacija]
-keywords: [takings, day, today, report, reports, excel, month, best sellers, by hour, accountant, sales]
+keywords: [takings, day, today, report, reports, excel, month, best sellers, by hour, accountant, sales, shifts, difference]
 ---
 <!-- English translation of src/content/help/express/den-i-izveshtai.md. Translate again when that file changes. -->
 
@@ -25,7 +25,8 @@ Further down:
 1. **Sales by hour**: a bar for each hour of the day.
 2. **Best sellers**: the top ten products, with quantity and amount.
 3. **By person**: how many receipts and how much in takings each employee has.
-4. **Last 7 days**: the takings for each of them. Tap one of the days and it opens at the top.
+4. **Shifts**: every shift of the day: on which printer, when and by whom it was opened and closed, **Counted**, **Should be in the drawer**, **Difference** and whether the Z was printed (**Z printed** or **No Z**). A shift that is still going says **Still open**.
+5. **Last 7 days**: the takings for each of them. Tap one of the days and it opens at the top.
 
 ## The month in Excel
 Tap **Month to Excel**. A file downloads with the month of the day you are looking at. It is for the accountant.

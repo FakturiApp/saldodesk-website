@@ -53,10 +53,9 @@ Under **Rooms' layout** is the layout itself: tables with pictures, walls and eq
 This applies only to the screen you are on now.
 
 1. **Theme**: **Light**, **Dark** or **Like Windows**. Dark is easier on the eyes in the evening.
-2. **Language**: Macedonian, Albanian or English. The fiscal receipt is printed the way the printer is set up.
-3. **Sound for a new order**: **Sound on** or **Sound off**, for the kitchen and bar screen.
-4. The **This device** button: whether the device is a till, a waiter, a kitchen or a bar, which printer it prints on, locking to the till, and training. The manager opens it. Only a manager turns on **Training**, and only a manager opens a training table. See [How do I set up the device and the fiscal printer?](../ured-i-pechatach/)
-5. The **Setup steps** button: set up again from the start.
+2. **Sound for a new order**: **Sound on** or **Sound off**, for the kitchen and bar screen.
+3. The **This device** button: whether the device is a till, a waiter, a kitchen or a bar, which printer it prints on, locking to the till, and training. The manager opens it. Only a manager turns on **Training**, and only a manager opens a training table. See [How do I set up the device and the fiscal printer?](../ured-i-pechatach/)
+4. The **Setup steps** button: set up again from the start.
 
 ## Devices and printers
 **Fiscal printer** is the company's main printer. Each device can choose its own in **This device**. With **Add a fiscal printer** you add a new one.
@@ -64,7 +63,9 @@ This applies only to the screen you are on now.
 **Computers** (owner only): the till computer, for selling without the internet. See [Does the till work without the internet?](../bez-internet/)
 
 ## My profile
-Everyone for themselves: **Change password**, **Quick-switch PIN**, email, the password recovery code and **Signed-in devices**, where you can sign out a device you do not recognise.
+Everyone for themselves: **Language** (Macedonian, Albanian or English), **Change password**, **Quick-switch PIN**, email, the password recovery code and **Signed-in devices**, where you can sign out a device you do not recognise.
+
+The language is yours, not the device's: it follows you on every device and with every PIN switch. So two people working on the same tablet do not have to change it. Anyone who has not chosen their own gets the company's language. The fiscal receipt is printed the way the printer is set up.
 
 ## Help
 **Open the guide** opens this guide. If the company does not have the SaldoDesk office, the question **Need documents and bookkeeping?** is here too. See [What is the difference between Express, Complete and Pro?](../express-complete-pro/)
