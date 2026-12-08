@@ -17,7 +17,7 @@ In training, the till works like the real one, but the fiscal printer does not p
 **TRAINING** shows in the menu at the top. Training can also be turned on from the last step of the setup, with **Try in training**.
 
 ## What is different in training
-1. After the payment, the till says the receipt is for training and that nothing was printed or recorded. It is not in **Receipts** and does not count in the shift.
+1. After the payment, the till says the receipt is for training and that nothing was printed or recorded. It does not count in the shift, and it shows in **Receipts** only while the device is in training, together with the other training receipts.
 2. An unknown barcode does not make a new product.
 3. In **Shift** there is no cash in, cash out, X report or closing.
 4. Only a manager opens a training table. It is marked **TRAINING** and can be charged only in training. Its rounds do not go to the kitchen and bar screen.

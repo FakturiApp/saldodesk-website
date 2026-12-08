@@ -27,6 +27,11 @@ When the order is ready, tap **DONE**. The card goes to **Done**, and at the tab
 
 If you tapped by mistake, open **Done** and tap **Back to in progress**.
 
+## Cancelled and reduced
+If the waiter removes an item that was already sent, it stays on the card struck through, marked **Cancelled**. If they lower the quantity, the old quantity stands struck through next to the new one, marked **Reduced**. That way the kitchen sees what not to make.
+
+When everything on the order is cancelled, the card says so. Tap **DONE** to clear it.
+
 ## Amber and red
 An order that waits longer gets an amber border, and an order that is late gets a red border. The manager sets after how many minutes: **Settings**, the **Kitchen** section, the **Amber after** and **Red after** fields.
 

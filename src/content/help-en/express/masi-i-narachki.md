@@ -13,7 +13,7 @@ keywords: [table, tables, order, waiter, round, send, kitchen, bar, note, extra,
 Open **Tables**. The rooms are at the top, and next to each one how many tables are taken out of the total. The room is drawn the way the owner set it up.
 
 1. A free table is in its own colour.
-2. A taken table is amber (yellow-orange) and shows the open amount. It can also show how many minutes it has been open and the waiter's initials, depending on the settings.
+2. A taken table is amber (yellow-orange) and shows the open amount. It can also show how long it has been open and the waiter's initials, depending on the settings: up to one hour in minutes (45′), then in hours and minutes (2 h 15′), and a table open for longer than a day shows when it was opened (since 07.12 14:30).
 3. **Ready** on the table means that the kitchen or the bar has finished the order.
 
 With **All** and **Mine** you choose whether you see all tables or only yours. **Open** is the sum of all open tables. On a phone, the tables are shown as buttons in a grid.
@@ -29,11 +29,11 @@ Tap a taken table and its order opens. With the arrow at the top left you go bac
 Tap an item that is not sent yet. A window opens with:
 
 1. − and + for the quantity.
-2. The quick notes of its category, for example "no sugar", and the notes for everything. A note with a price is an extra and is charged.
+2. The quick notes of its category, for example “no sugar”, and the notes for everything. A note with a price is an extra and is charged.
 3. A field for your own note.
 4. **Seat** from 1 to 8, to charge by seat later.
 
-Tap **OK**. The manager sets the quick notes in **Menu**. See [How do I arrange the categories, favourites and quick notes?](../meni-i-kategorii/)
+Tap **OK**. The manager sets the quick notes in **Menu**. See [How do I set up the categories, favourites and quick notes?](../meni-i-kategorii/)
 
 ## Send to the kitchen and the bar
 Tap **Send**. In brackets it says how many items are being sent. Each item goes to the kitchen or the bar, depending on its category.

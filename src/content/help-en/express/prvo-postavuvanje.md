@@ -15,13 +15,15 @@ When a manager or the owner opens the till for the first time, it opens the setu
 
 1. **What kind of place is it?** Choose **Shop** or **Café / restaurant**. If the company's package has no tables, Café / restaurant is grey.
 2. Tap **Next**.
-3. **What do we start from?** Choose **My own products** if you already have the products or will bring them in from Excel. Or choose a ready menu: **Café-bar (Macedonian menu)** for a café or restaurant, or **Small shop**. Under the name it says how many categories and products it has. You change the prices later.
+3. **What do we start from?** Choose **My own products** if you already have the products or will bring them in from Excel. Or choose a ready menu: **Café-bar (Macedonian menu)** for a café or restaurant, or **Small shop**. Under the name it says how many categories and products it has. You change the prices later. With **Café-bar (Macedonian menu)**, the question **Keep stock of the drinks sold by the bottle or can?** appears under the menus. With **Yes**, the water, soft drinks, beer and wine sold by the bottle are counted: each sale takes one. With **No** (the starting choice), everything is sold without counting. You can change it later for each product or for a whole category, in **Products and prices**.
 4. Tap **Next**.
 5. Only for a café or restaurant: **Rooms and tables**. Write the name of each room (for example Hall and Terrace) and with − and + choose how many tables it has. With **New room** you add one more, and with × you take it away. You arrange the layout later, by touch.
 6. Tap **Set it up**.
 7. **The till is ready** opens. Here you have three buttons: **Try in training** (one practice receipt, nothing is printed), **This device** (which fiscal printer this device prints on) and **Menu**.
 
 Only the owner (the administrator) sees the ready menu, because it adds products.
+
+Want to enter the company data, the people or the printer first? On the first step, tap **Settings**. There, in **This device** and in the guide, you work freely. The selling screens bring you back to the steps until you tap **Set it up**.
 
 > **Important**
 > The steps can be run again. What you already have is not added twice: a category with the same name is reused, a product with the same name is skipped, and a room that already exists keeps its tables.

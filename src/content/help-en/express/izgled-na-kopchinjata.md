@@ -20,7 +20,7 @@ At the very top is **This is how the till will look**: a few buttons from your p
 6. **Text and price**: **Normal text** or **Larger text**, and **With price** or **No price** on the button.
 
 ## Where the colour comes from
-Each button takes the colour of its category. You choose it in **Manage**, **Menu**. See [How do I arrange the categories, favourites and quick notes?](../meni-i-kategorii/)
+Each button takes the colour of its category. You choose it in **Manage**, **Menu**. See [How do I set up the categories, favourites and quick notes?](../meni-i-kategorii/)
 
 A product can have its own colour, different from the category. That colour, and the picture too, is chosen on the product itself in **Products and prices**, in the **The till button** section. See [How do I add a product and change prices?](../proizvodi-i-ceni/)
 

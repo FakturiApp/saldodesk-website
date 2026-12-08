@@ -9,7 +9,7 @@ keywords: [layout, floor plan, tables, room, hall, terrace, bar, wall, door, cha
 ---
 <!-- English translation of src/content/help/express/raspored-na-masi.md. Translate again when that file changes. -->
 
-Tap ⚙ **Settings** at the top right, then **Tables**. The layout is under **Rooms' layout**. The same is also in **Manage**, the **Tables** tab.
+Tap ⚙ **Settings** at the top right, then **Table display and layout**. The layout is under **Rooms' layout**. The same is also in **Manage**, the **Table layout** tab.
 
 The room is drawn on a grid of squares, just as the waiters see it. At the top are the rooms, for example Hall and Terrace, with the number of tables in brackets.
 
@@ -56,7 +56,7 @@ At the bottom of the card: **Duplicate** makes the same table next to it, **Remo
 **Undo** takes back the last change. When you are done, tap **Save** at the top, next to **Undo**. The waiters see the new layout when they open **Tables** again.
 
 > **Important**
-> A table that has an open order cannot be deleted. If you take it away, saving fails and the till says "The table is taken." First charge the table or close it, then save.
+> A table that has an open order cannot be deleted. If you take it away, saving fails and the till says “The table is taken.” First charge the table or close it, then save.
 
 The strength of the table colours (pale, strong or full) is changed in **The till's look**, with **Colour strength**.
 

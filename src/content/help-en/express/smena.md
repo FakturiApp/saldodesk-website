@@ -50,7 +50,7 @@ Tap **X report**. The printer prints the takings so far. Nothing is closed. The 
 ## Selling without a shift
 The manager can set whether selling is allowed without an open shift: **Settings**, the **Selling** section, **Selling without a shift**: **Allowed** or **Only in a shift**.
 
-When it is **Allowed**, the window for opening a shift can be closed with ×. The till then sells, and at the top it says "You are selling without a shift. These receipts count in no shift's cash." From that message you can open the shift whenever you want.
+When it is **Allowed**, the window for opening a shift can be closed with ×. The till then sells, and at the top it says “You are selling without a shift. These receipts count in no shift's cash.” From that message you can open the shift whenever you want.
 
 When it is **Only in a shift**, the window does not close until the shift is opened.
 

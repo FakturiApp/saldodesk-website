@@ -32,7 +32,7 @@ The **Shift lead**, the **Manager** and the owner give discounts and different p
 
 If a **Cashier / waiter** taps **Discount** or **Price**, **Manager approval** opens. The shift lead or the manager enters their PIN and taps **Approve**. The approval applies to the whole receipt, until it is charged.
 
-If the PIN does not belong to someone who may give discounts, the till says "That PIN is not a manager's of this company." The items stay, and the approval can be asked for again.
+If the PIN does not belong to someone who may give discounts, the till says “That PIN is not a manager's of this company.” The items stay, and the approval can be asked for again.
 
 ## The quick percentages
 The manager sets the quick buttons (for example 5, 10, 20): ⚙ **Settings**, the **Selling** section, the **Quick discounts (%)** field. Up to 6 values are possible. They only make entering faster; who may give a discount stays the same.

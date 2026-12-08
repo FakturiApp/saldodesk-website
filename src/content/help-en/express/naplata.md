@@ -24,7 +24,7 @@ The customer pays part by card and the rest in cash:
 
 1. Choose **Split**.
 2. On the keypad, enter how much goes **By card**.
-3. The till shows **Rest in cash**. For it, choose a banknote or **Exact**.
+3. The till shows **Rest in cash**. For it, choose a banknote or **Exact**, or tap **Cash given** and enter the amount on the keypad. The change is worked out from it.
 4. Tap **Print the receipt**.
 
 You cannot pay more than the total by card. Change is given only in cash.
@@ -33,9 +33,9 @@ You cannot pay more than the total by card. Change is given only in cash.
 The manager sets the banknote buttons: ⚙ **Settings**, the **Selling** section, the **Quick banknotes** field (for example 100, 500, 1000, 2000). The till also offers the first rounded amount above the total by itself.
 
 ## When the fiscal printer does not print
-If the till says "The fiscal printer did not print", check the printer: the paper, the lid and the cable. Then tap **Try again**. The receipt is not lost and is never printed twice.
+If the till says “The fiscal printer did not print”, check the printer: the paper, the lid and the cable. Then tap **Try again**. The receipt is not lost and is never printed twice.
 
-If the till says "The fiscal printer did not say whether the receipt came out", look at the paper. If the receipt is there, tap **Yes, it is printed**. If it is not, tap the other button and the till prints it.
+If the till says “The fiscal printer did not say whether the receipt came out”, look at the paper. If the receipt is there, tap **Yes, it is printed**. If it is not, tap the other button and the till prints it.
 
 If there is no connection, the till says that the receipt is waiting and will print by itself as soon as the internet is back. Do not tap again; just wait.
 
@@ -43,7 +43,7 @@ If there is no connection, the till says that the receipt is waiting and will pr
 If an earlier receipt on this device is not finished (another table or another cart), the till says so, with its amount. Tap **Finish the earlier one** and then charge this one. Tap **Forget it** only if you are sure that receipt was not printed.
 
 ## After the payment
-If the till is set to ask for a PIN after each receipt, after **Next receipt** it locks and asks **Who is selling? Enter a PIN**.
+If the till is set to ask for a PIN after each receipt, after **Next receipt** it locks and asks **Who is selling?**: the seller enters their own PIN.
 
 All issued receipts are in **Receipts**. See [Where do I see the issued receipts, and can I void one?](../smetki/)
 

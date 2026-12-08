@@ -18,13 +18,13 @@ Open **Manage**, then **Products and prices**. Only the owner (the administrator
 6. If it is **Yes**, in **Quantity (in stock now)** enter how many are on the shelf, or leave it empty.
 7. Tap **Save**.
 
-The quantity goes in as an Adjustment document. Empty means nothing in stock.
+Empty means nothing in stock. If the company also has the office, the quantity shows in Documents as an Adjustment.
 
 ## Is stock kept: Yes or No
 1. **Yes**: for bottles, cans and goods with a barcode. Every sale takes from the stock.
 2. **No**: for coffee, tea, cocktails and food made on the spot. They are sold without being counted.
 
-A café starts with **No**, a shop with **Yes**; you can always change the choice.
+A café starts with **No**, a shop with **Yes**; you can always change the choice. When you choose the ready café-bar menu, the setup steps ask **Keep stock of the drinks sold by the bottle or can?** With **Yes**, the water, soft drinks, beer and wine sold by the bottle are counted, while coffee, draught drinks and what is made on the spot are not.
 
 If you only have Express, selling does not stop even when the stock is zero, and the till does not warn you; the stock just goes down. If the company also has the office (Complete or Pro), a product with **Yes** is sold only while it is in stock. When it runs out, on a tap the till says **Not enough stock**, how many are left and what to do: enter the goods with a Goods receipt in the office, or change the product to **No** if it is not counted.
 
@@ -33,7 +33,19 @@ What is ordered on an open table is held until the table is charged and the rece
 A product can also be added at the till: scan an unknown barcode. See [How do I sell on Quick sale?](../brza-prodazba/)
 
 ## Changing a product
-Tap the product in the list. Change the name, price, VAT, category, barcode or **Is stock kept?** and tap **Save**. It can be changed to **No** only when the stock is 0.
+Tap the product in the list. Change the name, price, VAT, category, barcode or **Is stock kept?** and tap **Save**.
+
+If you change a counted product to **No**, its stock becomes 0 with an Adjustment. If the company also has the office, the window first tells you how much is in stock.
+
+## A whole category at once
+Choose the category in the filters at the top. Above the list it says how many of its products have their stock kept, for example “Stock kept: 3 of 5 products in this category.” Tap **Yes for all** or **No for all**. The window says what will change. Confirm with the same button.
+
+With **No for all**, if you have Express alone, the stock of those products is set to 0. If the company also has the office, a product that has stock stays as it is, and the message names it. For it, first set **In stock** to 0.
+
+Each product can still be changed on its own afterwards.
+
+## How much do I have in stock (Complete and Pro)
+When the company also has the office, each counted product in the list shows how much is in stock, for example “20 in stock”. Open the product and in the **In stock** field enter how much you have now. With **Save**, an Adjustment is made in Documents. The same number also shows in the office, in **Products**.
 
 Under **On the till** choose **For sale** or **Hidden**. A hidden product is not on the till, but it is not deleted.
 
@@ -66,4 +78,4 @@ If someone else changed a price while you were working, nothing is overwritten: 
 4. Look at what will happen to each row: **New**, **Change**, **Same**, **Repeat** or **Refused** (with the reason).
 5. Tap the button to bring them in. Nothing is entered before that.
 
-The till recognises an existing product by its barcode, and if there is no barcode, by its name. The category must already exist. All quantities go in with one Adjustment.
+The till recognises an existing product by its barcode, and if there is no barcode, by its name. The category must already exist. If the company also has the office, all the quantities from the file show in Documents as one Adjustment.

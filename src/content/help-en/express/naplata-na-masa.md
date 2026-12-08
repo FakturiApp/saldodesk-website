@@ -29,7 +29,7 @@ In the same window there is a **Discount** row: **No discount**, the quick perce
 The shift lead or the manager gives discounts. If a cashier / waiter chooses a discount, **Manager approval** opens before the payment. The quick percentages are set in **Settings**, under **Quick discounts (%)**.
 
 ## After the payment
-If the whole table is paid, the till goes back to **Tables** and the table is free. If part of it is paid, the paid items stay greyed out with the label "paid", and the bottom shows how much has been paid. If you then remove all the unpaid items, the table closes by itself.
+If the whole table is paid, the till goes back to **Tables** and the table is free. If part of it is paid, the paid items stay greyed out with the label “paid”, and the bottom shows how much has been paid. If you then remove all the unpaid items, the table closes by itself.
 
 > **Important**
 > Items that have not been sent are not part of the payment. If an item is being paid at the same moment on another device, the till says so and does not charge it twice.

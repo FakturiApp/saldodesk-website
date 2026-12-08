@@ -41,7 +41,7 @@ If you tapped the wrong name, tap **Back**. The receipts you issue are recorded 
 ## Locking the till
 On a shared till, the till can ask for a PIN by itself after each receipt, or after a few minutes without a touch. This is set in **Settings**, in the **Selling** section, under **Locking**.
 
-A locked till shows **Who is selling? Enter a PIN**. It opens only with a PIN. Not even refreshing the page unlocks it.
+A locked till shows **Who is selling?** and asks for a PIN. It opens only with a PIN. Not even refreshing the page unlocks it.
 
 ## A device locked to the till
 If the device is set up with **Lock to the till**, a padlock is in place of the last button. The employee cannot leave the till; the button asks for a manager with a PIN.
@@ -52,9 +52,9 @@ At the top of **Manage** there are tabs:
 1. **Day**: the turnover of the day, and the month to Excel.
 2. **Products and prices**: only the owner (the administrator) sees it.
 3. **Menu**: favourites, category colours and quick notes.
-4. **Tables** (hospitality only): the layout of the rooms.
+4. **Table layout** (hospitality only): the layout of the rooms.
 5. **People**: the employees and their PINs.
 
 The settings and **Computers** are in ⚙ **Settings** at the top right.
 
-On the far right is the "?" button. It opens this guide.
+On the far right is the “?” button. It opens this guide at the question about the screen you are on. With **Back** at the top of the guide you go back there.

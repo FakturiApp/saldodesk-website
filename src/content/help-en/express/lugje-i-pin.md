@@ -19,10 +19,10 @@ Open **Manage**, then **People** (the same is also in ⚙ **Settings**, the **Pe
 The till says that the person is added and shows a username and password. With them, the employee signs in on their own phone or tablet. Write them down right away: they will not be shown again. On the till, they sign in with the PIN.
 
 ## Roles
-1. **Cashier / waiter**: sells and charges, without discounts and voids.
+1. **Cashier / waiter** (in a shop **Cashier**): sells and charges, without discounts and voids.
 2. **Shift lead**: the same, plus discounts, a different price, voids and deleting a sent item.
 3. **Manager**: all of that, plus **Manage**: the shift, the X report, closing the shift, the menu, the tables, the reports and the settings.
-4. **Kitchen / bar**: sees only the orders.
+4. **Kitchen / bar** (hospitality only): sees only the orders.
 
 The owner may do everything. Only the owner adds and changes people, and only the owner sees **Products and prices** and **Computers**.
 

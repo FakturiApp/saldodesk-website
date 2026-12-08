@@ -15,12 +15,12 @@ Tap ⚙ **Settings** at the top right, the **This device** section, and tap the 
 If you are not a manager, the till says that a manager sets up the device and offers **Switch person**. The manager signs in with their PIN.
 
 ## What is on the This device screen
-1. **What this device is**: **Till**, and in a café or restaurant also **Waiter**, **Kitchen** or **Bar**. A device set up as kitchen or bar opens straight on the orders screen.
+1. **What this device is** (hospitality only): **Till**, **Waiter**, **Kitchen** or **Bar**. A device set up as kitchen or bar opens straight on the orders screen. In a shop every device is a till, so this question is not there.
 2. **Prints on**: the fiscal printer this device prints on. Next to a printer on another computer, a dot shows whether that computer is on. The simulator is marked as a simulator.
 3. **Lock to the till**: the employees cannot leave the till for the office from this device.
 4. **Training**: practice without real receipts. See [How do I train a new employee without real receipts?](../obuka/)
 
-Tap **Done**.
+Tap **Done**. The till goes back to where you opened the screen from, for example **Settings** or **Shift**. **Back** at the top does the same.
 
 If the device has not chosen its own printer, it prints on the default one: **Settings**, the **Devices and printers** section, **Fiscal printer**.
 

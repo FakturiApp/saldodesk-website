@@ -13,7 +13,7 @@ Tap ⚙ **Settings** at the top right, next to your initials. It is a separate p
 The menu has four groups:
 
 1. **Company**: **Company details**, **Package and users**, **People** and **Data**.
-2. **Selling and look**: **Selling**, **The till's look**, and in hospitality also **Tables** and **Kitchen**.
+2. **Selling and look**: **Selling**, **The till's look**, and in hospitality also **Table display and layout** and **Kitchen**.
 3. **Devices**: **This device**, **Devices and printers** and **Computers**.
 4. **You and help**: **My profile** and **Help**.
 
@@ -31,17 +31,17 @@ On a wide screen the menu is on the left, in groups. On a phone you first see al
 4. **Data**: **Open products and prices** to import prices from Excel, and **Download Excel** with the turnover for the chosen month, for the accountant.
 
 ## Selling
-1. **The till's warehouse**: which warehouse the goods are taken from when selling.
+1. **The till’s warehouse**: which warehouse the goods are taken from when selling.
 2. **Quick banknotes**: the buttons when charging, for example 100, 500, 1000, 2000.
 3. **Quick discounts (%)**: up to 6 percentages, for example 5, 10, 20, as buttons in the discount window.
-4. **Selling without a shift**: **Allowed** or **Only in a shift**. With "only in a shift" there is no receipt until a shift is opened.
+4. **Selling without a shift**: **Allowed** or **Only in a shift**. With “only in a shift” there is no receipt until a shift is opened.
 5. **Locking**: **Stays signed in** or **PIN after each receipt**, and after how many minutes without a touch the till locks by itself (never, 1, 2, 5 or 15 minutes).
 6. **Scale (weight barcode)**: the first two digits on the labels from the scale (for example 27, 28) and whether the label carries the **Weight** or the **Price**.
 
 ## The till's look
 Size, shape, colour and colour strength of the buttons, picture and text. See [How do I change the look of the till's buttons?](../izgled-na-kopchinjata/)
 
-## Tables (hospitality only)
+## Table display and layout (hospitality only)
 Under **A table on the plan** you choose what is shown on each table on the **Tables** screen: drawn chairs or none, how many minutes it has been open, and the waiter's initials.
 
 Under **Rooms' layout** is the layout itself: tables with pictures, walls and equipment, which you place wherever you want. See [How do I draw the table layout?](../raspored-na-masi/)

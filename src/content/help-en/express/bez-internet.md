@@ -25,8 +25,8 @@ The owner sets it up, in ⚙ **Settings**, the **Computers** section. It is easi
 
 1. Tap **Download SaldoDesk for Windows** and install it.
 2. Tap **Connect a computer**. The till shows a **Connection text** and how long it is valid. Tap **Copy**.
-3. In SaldoDesk for Windows on that computer, choose "Connect to SaldoDesk on a server" and paste the text. When the computer is connected, you see it in **Computers**.
-4. In the computer's card, enter a **Code** (for example K1) and tap **Save**. Under "Can work offline" choose **Yes**, and with **Choose users** choose the cashiers who sell on it.
+3. In SaldoDesk for Windows on that computer, choose “Connect to SaldoDesk on a server” and paste the text. When the computer is connected, you see it in **Computers**.
+4. In the computer's card, enter a **Code** (for example K1) and tap **Save**. Under “Can work offline” choose **Yes**, and with **Choose users** choose the cashiers who sell on it.
 5. On that computer, open SaldoDesk Express from the desktop.
 
 ## What works without the server
@@ -36,7 +36,7 @@ The computer sells without the server for at most 5 of the company's working day
 
 A bar at the top of the screen says what is happening: that there is no connection to the server, how many receipts are not sent yet, and that they are being sent. With **Send now** you send them right away, and with **Receipts** you see them.
 
-In **Receipts**, next to each receipt it says **Not sent**, **Sent**, **Held on the server** or **Set aside**. A receipt that is held or set aside needs to be checked by someone in the office.
+In **Receipts**, next to each receipt it says **Not sent**, **Sent**, **Held on the server** or **Set aside**. A receipt that is held or set aside needs to be checked by the manager.
 
 > **Important**
 > If the computer is without the server for too long, the till is read-only: no new receipts and no new sign-ins. Selling continues as soon as the connection is back. If working offline is switched off on the server, no new receipts are issued on that computer, and the unsent ones are sent by themselves.

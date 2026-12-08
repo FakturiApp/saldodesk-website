@@ -22,7 +22,9 @@ By touch: the categories are at the top, and the products under them. **Favourit
 By search: in the **Search a product or scan** field, type part of the name or the code. If only one product matches, press Enter and it is added. You can also type a barcode there.
 
 ## Quantity
-Before the product: tap **Quantity ×**, enter a number and tap **OK**. The next product you scan or tap is added with that quantity. Typing "3*barcode" in the search field does the same.
+Before the product: tap **Quantity of next item**, enter a number and tap **OK**. The button then shows, for example, “3 × the next item”, and the next product you scan or tap is added with that quantity. If you change your mind, tap **Cancel** next to it. **Clear all** also cancels the quantity. Typing “3*barcode” in the search field does the same.
+
+A product sold by the piece is sold only in whole numbers. Decimals, for example 1.5, are entered only for weighed goods.
 
 After the product: tap the item in the receipt and use the − and + buttons, or **Quantity** for an exact number.
 
@@ -44,12 +46,15 @@ On a touch screen, you can also remove the item by swiping it to the left. For *
 If you scan a barcode that no product has, **Unknown barcode** opens. The owner (administrator) can enter the product right away: name, VAT, **Quantity (in stock now)** and **Price incl. VAT**, then **Add and sell**. Other employees see that only the administrator adds a new product. In training, no new products are added.
 
 ## Park
-The customer forgot something? Tap **Park**. The receipt is put aside, and the till is empty for the next customer. When they come back, tap **Parked** and choose their receipt by the time and the amount.
+The customer forgot something? Tap **Park**. The receipt is put aside, and the till is empty for the next customer. When they come back, tap **Parked** and choose their receipt. Each parked receipt shows the time, the amount and the first items.
 
-A parked receipt comes back only when the current one is empty. Parked receipts are kept on this device.
+If you are typing another receipt at that moment, it is parked first, and then the parked one comes back. Parked receipts are kept on this device.
 
 ## Clear the receipt
-Tap **Clear all** above the receipt, then confirm with **Clear all**.
+Tap **Clear all** above the receipt, then confirm with **Clear all**. On a phone, the button is in the receipt window.
+
+## Lock
+If you step away from the till, tap **Lock** at the top right above the products. The till asks for a PIN, so everyone sells under their own name.
 
 ## Payment
 When everything is entered, tap **Charge**. See [How do I take payment and print the fiscal receipt?](../naplata/)
