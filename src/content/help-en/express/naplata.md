@@ -35,6 +35,8 @@ The manager sets the banknote buttons: ⚙ **Settings**, the **Selling** section
 ## When the fiscal printer does not print
 If the till says “The fiscal printer did not print”, check the printer: the paper, the lid and the cable. Then tap **Try again**. The receipt is not lost and is never printed twice.
 
+If the till says “A receipt was left open on the printer” (for example, the paper ran out in the middle of a receipt), put paper in and tap **Check the printer**. The till shows the receipt that is open on the printer. Tap **Finish it**: the printer finishes the same receipt and prints no new one. While that receipt is open, no other receipt can be printed.
+
 If the till says “The fiscal printer did not say whether the receipt came out”, look at the paper. If the receipt is there, tap **Yes, it is printed**. If it is not, tap the other button and the till prints it.
 
 If there is no connection, the till says that the receipt is waiting and will print by itself as soon as the internet is back. Do not tap again; just wait.

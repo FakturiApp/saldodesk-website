@@ -18,6 +18,8 @@ Here are the messages the till shows most often, and what to do.
 ## The fiscal printer does not print
 “The fiscal printer did not print.” Check the paper, the cover and the cable, and whether the printer is on. Then tap **Try again**. The receipt is not lost and is not printed twice.
 
+“A receipt was left open on the printer.” Put paper in if it ran out, then tap **Check the printer** and **Finish it**. If the receipt is not from the till, the owner finishes it with **Finish it as it is**. You find the same button in **Receipts**, on the receipt that did not print.
+
 “The fiscal printer did not say whether the receipt came out.” Look at the paper. If the receipt is printed, tap **Yes, it is printed**. If it is not, tap the other button.
 
 A receipt that was left unfinished shows in **Receipts**, marked **Not finished**. See [Where do I see the issued receipts, and can I void one?](../smetki/)
