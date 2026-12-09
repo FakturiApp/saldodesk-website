@@ -26,7 +26,7 @@ export const signupUrl = (lang: Lang) => `${APP_URL}?signup=1&lang=${lang}`
 export const loginUrl = (lang: Lang) => `${APP_URL}?lang=${lang}`
 /** SaldoDesk Express's own door (the app's `/kasa`): the till's sign-up, with its packages. */
 export const kasaSignupUrl = (lang: Lang) => `${APP_URL}kasa?signup=1&lang=${lang}`
-/** SaldoDesk Complete: the office's sign-up, opening the firm on Complete (Стандард + Express), a 30-day trial. */
+/** SaldoDesk Complete: the office's sign-up, opening the firm on Complete (Основен + the whole Express + Магацинско, Набавки, Финансии), a 30-day trial. */
 export const completeSignupUrl = (lang: Lang) => `${APP_URL}?signup=1&lang=${lang}&package=complete`
 
 /** The pages besides the home page. One slug in every language, so switching

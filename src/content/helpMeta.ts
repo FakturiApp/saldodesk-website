@@ -50,8 +50,8 @@ export function planBadge(lang: Lang, slug: string, module: string | null | unde
   if (slug === 'partner-kreditni-limit') {
     const finance = MODULES.find((m) => m.key === 'finance')!
     return lang === 'mk'
-      ? `Предупредувањето: во секој пакет · блокадата: ${joinPackNames(finance.in, lang)}`
-      : `The warning: every package · the block: ${joinPackNames(finance.in, lang)}`
+      ? `Предупредувањето: во секој пакет · блокадата: во ${joinPackNames(finance.in, lang)} или како додаток`
+      : `The warning: every package · the block: in ${joinPackNames(finance.in, lang)}, or as an add-on`
   }
   const key = SLUG_MODULE[slug] ?? (module as ModKey | null | undefined)
   return key && MODULES.some((m) => m.key === key) ? moduleBadge(key, lang) : null
