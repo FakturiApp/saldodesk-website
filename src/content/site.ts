@@ -65,8 +65,8 @@ export const MODULES: { key: ModKey; icon: ModIcon; in: PackKey[]; addon?: numbe
   { key: 'import_export', icon: 'globe', in: ['pro'], addon: 500 },
   { key: 'waste', icon: 'leaf', in: ['pro'], addon: 300 },
   { key: 'webpage', icon: 'store', in: ['pro'], addon: 400 },
-  { key: 'service', icon: 'wrench', in: [], addon: 600 },
-  { key: 'rentals', icon: 'printer', in: [], addon: 900 },
+  { key: 'service', icon: 'wrench', in: ['pro'], addon: 600 },
+  { key: 'rentals', icon: 'printer', in: ['pro'], addon: 900 },
 ]
 
 /** The till's own parts, which the app sells only inside a package (module_catalog.py:
