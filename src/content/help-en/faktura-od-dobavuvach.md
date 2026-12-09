@@ -34,9 +34,9 @@ This way there is no draft: the invoice is issued right away. The cost price of 
 ## Without a goods receipt
 When the goods arrived together with the invoice:
 
-1. In **Documents** → **Purchasing**, click **Receipt invoice**, then the blue "+" button. **New receipt invoice** opens.
+1. In **Documents** → **Purchasing**, click **Receipt invoice**, then the blue “+” button. **New receipt invoice** opens.
 2. Leave the **Goods receipt (open)** field empty.
-3. Pick the **Supplier** and enter the **Supplier invoice number** and **Invoice date**. An inactive supplier (**Active** is not ticked on their card) is in the list with "inactive", and under the field there is a yellow "The supplier is inactive", but the invoice is still saved and issued.
+3. Pick the **Supplier** and enter the **Supplier invoice number** and **Invoice date**. An inactive supplier (**Active** is not ticked on their card) is in the list with “inactive”, and under the field there is a yellow “The supplier is inactive”, but the invoice is still saved and issued.
 4. If the company has more than one warehouse, pick in **Warehouse** where the goods go in.
 5. Enter the lines: **Product**, **Qty** and **Cost** (the price without VAT from the invoice). Here the cost must be entered.
 6. Click **Issue**. If you are not done yet, click **Save draft**.
@@ -72,7 +72,7 @@ The cancelled invoice keeps its number even when it is the last receipt invoice 
 
 The invoice you issue again stays in the warehouse of its goods receipt. If you change the **Warehouse** on the draft, **Issue** is refused. Set the warehouse back to the goods receipt's, then issue.
 
-**Cancel only the invoice** does not bring back the selling prices. If the invoice raised the selling and dealer price on its own (the "By themselves from the markup" setting), they stay. Change them on the product if needed.
+**Cancel only the invoice** does not bring back the selling prices. If the invoice raised the selling and dealer price on its own (the “By themselves from the markup” setting), they stay. Change them on the product if needed.
 
 Cancelling does not work when:
 - the invoice is paid, or there is a received credit note on it (or on the goods receipt);

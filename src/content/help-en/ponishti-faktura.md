@@ -44,7 +44,7 @@ A cancelled invoice made from a dispatch note has no **Edit and issue again**. M
 ## When the Cancel button is missing or doesn't work
 - The invoice has been sent to UJP. Then it is corrected with a **Storno**, a credit note or a return note, depending on what the customer decided. See [Storno or credit note: when to use which?](../storno-ili-ko/).
 - The invoice is to an individual without a tax number or to a foreign customer and has already been printed (or you clicked **Handed to the buyer**). It too is corrected with a **Storno**, a credit note or a return note. See [Storno or credit note: when to use which?](../storno-ili-ko/).
-- The button is there, but after **Confirm** the app says "VAT is filed up to …". That means the invoice is dated up to a day for which VAT is already filed, so it may not be cancelled or changed. Make a credit note (it gets today's date). See [Why can't I change a document from a filed VAT period?](../podnesen-ddv-period/).
+- The button is there, but after **Confirm** the app says “VAT is filed up to …”. That means the invoice is dated up to a day for which VAT is already filed, so it may not be cancelled or changed. Make a credit note (it gets today's date). See [Why can't I change a document from a filed VAT period?](../podnesen-ddv-period/).
 - Your account doesn't have the **Delete & cancel** permission. Ask your administrator.
 
 ## Delete invoice

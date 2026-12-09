@@ -11,12 +11,12 @@ related: [avans-od-kupuvach, iskoristi-avans, ponuda-vo-faktura, storno-ili-ko]
 
 When the customer pays before the sale, you issue an advance invoice for the money they paid. Later, on the real invoice, the advance is deducted.
 
-The app offers the advance invoice, but it never issues it on its own. It offers it on the payment, in the **Payments** section of the invoice and after you save a bank statement: everywhere it says "… den. of advance left without an advance invoice".
+The app offers the advance invoice, but it never issues it on its own. It offers it on the payment, in the **Payments** section of the invoice and after you save a bank statement: everywhere it says “… den. of advance left without an advance invoice”.
 
 ## From the payment
 1. Open the payment (in **Payments**, click the row).
 2. Click **Issue an advance invoice**.
-3. The **Advance invoice** window opens. The date is the date of the payment. If that date falls in a VAT period that has already been filed, today's date is used, with the note "payment from …: the period is filed".
+3. The **Advance invoice** window opens. The date is the date of the payment. If that date falls in a VAT period that has already been filed, today's date is used, with the note “payment from …: the period is filed”.
 4. Check the **Amount incl. VAT**. The whole advance is filled in, and you can lower it.
 5. **VAT** shows 18 %. Change it if needed.
 6. Click **Issue**.
@@ -25,7 +25,7 @@ The app offers the advance invoice, but it never issues it on its own. It offers
 1. Open the proforma.
 2. At the bottom, in the **Advance** section, click **Record a payment**.
 3. In **Amount**, enter how much the customer paid (the full amount of the proforma is filled in to start). Check the **Date** and click **Save**. The payment is kept as an advance for the proforma.
-4. Under the payment it says "… den. of advance left without an advance invoice". Click **Issue an advance invoice**.
+4. Under the payment it says “… den. of advance left without an advance invoice”. Click **Issue an advance invoice**.
 5. The **Advance invoice** window opens. The date is the date of the payment. **Amount incl. VAT** is filled in, and **VAT** follows the rates on the proforma.
 6. Click **Issue**.
 

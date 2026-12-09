@@ -15,7 +15,7 @@ When the customer pays, you record the payment on their invoice. That way the in
 2. Below the invoice is the **Payments** section. Click **Record a payment**.
 3. **Amount** already shows how much is still owed. If the customer has an open credit note (CN), the amount is already lowered by it (see below). If the customer paid a different amount, change it.
 4. **Date** is today. If the money arrived on another day, change it.
-5. If you like, choose the **Payment method** (by name, for example "Bank payment") and fill in the **Reference**.
+5. If you like, choose the **Payment method** (by name, for example “Bank payment”) and fill in the **Reference**.
 6. Look at the **Closes** section: these are the documents the payment closes, and how much on each. If the customer has an open CN, it is first, ticked, with a minus.
 7. Click **Save**.
 
@@ -30,7 +30,7 @@ The app itself suggests which documents the money closes: first the document you
 - You can change the amount on each row. An amount you entered yourself stays, even when you untick another row.
 - If you untick a row, its money goes to the next open invoice. Under **Left as an advance** is only what does not close any document. The row stays in the list, so you can tick it again.
 - If the customer paid more than they owe, the extra also stays as an advance. For what an advance is, see [What is an advance and where do I see it?](../avans-od-kupuvach/).
-- If the invoice was already lowered by a credit note made from it, its row says why, for example "Billed 13.283,00 · CN 1/2026 −741,00". That credit note is not a separate row: the invoice already owes less.
+- If the invoice was already lowered by a credit note made from it, its row says why, for example “Billed 13.283,00 · CN 1/2026 −741,00”. That credit note is not a separate row: the invoice already owes less.
 
 If the money went to the wrong invoice, that is fixed on the payment itself. See [The payment closed the wrong invoice. How do I move it?](../premesti-plakjanje/).
 
@@ -42,10 +42,10 @@ Sometimes the customer pays less, because they deducted the credit note (CN) you
 
 1. On the invoice, click **Record a payment**.
 2. In **Closes**, the CN is first, ticked, with a minus: −741,00. Below it is the invoice, with 13.283,00.
-3. **Amount** is already 12.542,00, the invoice minus the CN. Under the list you see the calculation: "Invoices 13.283,00 − CN 741,00 = 12.542,00". **Allocated** is 12.542,00: that is the money.
+3. **Amount** is already 12.542,00, the invoice minus the CN. Under the list you see the calculation: “Invoices 13.283,00 − CN 741,00 = 12.542,00”. **Allocated** is 12.542,00: that is the money.
 4. Click **Save**.
 
-The invoice becomes **Paid**, and the CN **Closed**. In the invoice's **Payments** section, next to the payment, it says what it is made of: "(payment 12.542,00 + set off CN 1/2026 741,00)". The CN says in which payment it was set off.
+The invoice becomes **Paid**, and the CN **Closed**. In the invoice's **Payments** section, next to the payment, it says what it is made of: “(payment 12.542,00 + set off CN 1/2026 741,00)”. The CN says in which payment it was set off.
 
 A payment that sets off a CN does not leave an advance: the CN covers only what the money does not cover.
 - The customer paid the whole invoice (13.283,00) and did not deduct the CN: untick the CN. **Amount** becomes 13.283,00 (if you did not change it by hand), and the CN stays open for later. If you leave it ticked, the CN is set off against the customer's next open invoice, if there is one; if there is none, it stays at 0 and is not set off.
@@ -72,7 +72,7 @@ A set-off is a payment of 0. In the **Payments** list, in the **Account** column
 ## Account and statement
 If the company has a bank account entered, the account is already chosen: the main account, the only account, or for a document in a foreign currency, the account in that currency. If there are several accounts, you can choose another one in **Account**. Next to the chosen account is **Statement no.**
 
-A payment through an account without a statement number gets the **Awaiting statement** mark. See [How do I enter a bank statement?](../vnesi-izvod/). If the customer paid in cash, choose "Cash payment" in **Payment method**: then the payment has no account and does not wait for a statement.
+A payment through an account without a statement number gets the **Awaiting statement** mark. See [How do I enter a bank statement?](../vnesi-izvod/). If the customer paid in cash, choose “Cash payment” in **Payment method**: then the payment has no account and does not wait for a statement.
 
 ## Paying a supplier
 What we pay a supplier is recorded the same way: on their invoice (**Receipt invoice**, **Cost invoice** or **Import cost invoice**), in the **Payments** section, with **Record a payment**.

@@ -58,7 +58,7 @@ This applies only to the screen you are on now.
 4. The **Setup steps** button: set up again from the start.
 
 ## Devices and printers
-**Fiscal printer** is the company's main printer. Each device can choose its own in **This device**. With **Add a fiscal printer** you add a new one.
+**Fiscal printer** is the company's main printer. Each device can choose its own in **This device**. With **Add a fiscal printer** the owner adds a new one. Only the owner adds and sets up the fiscal printers: the manager does not have them here, and the till says that the owner sets them up.
 
 **Computers** (owner only): the till computer, for selling without the internet. See [Does the till work without the internet?](../bez-internet/)
 

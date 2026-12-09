@@ -20,7 +20,7 @@ Turnover by warehouse and by employee is in **Reports** → **Warehouses & emplo
 5. For **Warehouse**, a click on a row opens **By period** for that warehouse only.
 6. **Export to Excel** takes the same list.
 
-## Who the "employee" is
+## Who the “employee” is
 The employee is whoever prepared the document. Documents are counted, not work. If someone made the invoice instead of a colleague, the turnover goes to the one who made it.
 
 Documents without a preparer, for example those the app made by itself, are in the **Automatic** row.

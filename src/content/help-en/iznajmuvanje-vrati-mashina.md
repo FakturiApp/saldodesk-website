@@ -20,8 +20,8 @@ With **Return machine**, the machine's rental ends: the machine goes back into s
 ## Unbilled months
 If some month before the return has not been billed, the **Unbilled months** window opens instead of the return. After the return, those months can no longer be billed.
 
-- "Calculate the month …": bills that month. The button appears when there is a reading that closes the month and if you have the **Billing & reports** right.
-- A month that is "waiting" (the month before it, or the month of the move, has not been billed) is billed after you bill that earlier month. The window then shows the months again.
+- “Calculate the month …”: bills that month. The button appears when there is a reading that closes the month and if you have the **Billing & reports** right.
+- A month that is “waiting” (the month before it, or the month of the move, has not been billed) is billed after you bill that earlier month. The window then shows the months again.
 - **Return without billing**: the machine is returned, and those months stay unbilled.
 - **Cancel**: nothing is returned.
 

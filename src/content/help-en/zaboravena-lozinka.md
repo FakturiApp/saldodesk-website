@@ -49,8 +49,8 @@ Make it while you still know your password.
 A new code replaces the old one, and the old one is no longer valid.
 
 ## If it does not work
-- "The recovery code or username is not correct." Then check the username (or e-mail) and the code.
-- If the **Company (tax number)** field is open too: "The recovery code, the username or the company tax number is not correct." Then check the company's tax number too.
-- "Too many attempts. Wait a few minutes and try again." After a few wrong attempts, sign-in waits a few minutes.
-- The main account does not have the recovery code: its password can be reset only by another account with the "Owner" role, as above. An administrator who does not have every permission cannot reset it, so keep the code, or make a new one in **My profile** while you still know the password.
+- “The recovery code or username is not correct.” Then check the username (or e-mail) and the code.
+- If the **Company (tax number)** field is open too: “The recovery code, the username or the company tax number is not correct.” Then check the company's tax number too.
+- “Too many attempts. Wait a few minutes and try again.” After a few wrong attempts, sign-in waits a few minutes.
+- The main account does not have the recovery code: its password can be reset only by another account with the “Owner” role, as above. An administrator who does not have every permission cannot reset it, so keep the code, or make a new one in **My profile** while you still know the password.
 - Nobody in the company can help you (for example, yours is the only account) and you do not have the code: call SaldoDesk. Once we have checked that it is you, we give you a new recovery code, and you log in with it as above, in “With the recovery code”.

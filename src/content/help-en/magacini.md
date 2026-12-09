@@ -12,7 +12,7 @@ A warehouse is any place where you keep goods: the main warehouse, a shop, a ser
 
 1. At the top, click **Products**.
 2. Click **Warehouses**.
-3. At the very bottom, in "New warehouse…", type the name.
+3. At the very bottom, in “New warehouse…”, type the name.
 4. If you like, type a **Code** in the field next to it: 1 to 5 letters or digits, for example M1.
 5. Click **Add**.
 

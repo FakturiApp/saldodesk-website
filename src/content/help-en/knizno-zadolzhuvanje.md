@@ -26,7 +26,7 @@ You make a debit note when the customer has to pay more than the invoice says: a
 For a bonus, promotion or cost that is not tied to one invoice:
 
 1. At the top, click **Documents**, then **Credit notes**.
-2. Click **Credit/debit note (issued)**, then the blue "+" button.
+2. Click **Credit/debit note (issued)**, then the blue “+” button.
 3. Next to **Type**, click **Debit**, and next to **Mode**, click **Standalone (bonus/promo)**.
 4. Pick the **Customer**.
 5. For each line, enter a **Description**, the **Amount** without VAT and the **VAT**.

@@ -10,7 +10,7 @@ related: [magacini, niska-zaliha, prenos-megju-magacini, zaliha-na-proizvod]
 
 When one warehouse (a shop, for example) is short of goods that another one has, it sends a request. The warehouse that has the goods sends them with a transfer. See [How do I move stock from one warehouse to another?](../prenos-megju-magacini/).
 
-The **Low stock** screen and minimum stock are there only when the company has both "Warehouse management" and "Purchasing".
+The **Low stock** screen and minimum stock are there only when the company has both “Warehouse management” and “Purchasing”.
 
 ## How do I request
 From the **Low stock** screen:
@@ -27,7 +27,7 @@ You can also send a request while you are writing an invoice: if the document's 
 2. Tick the requests you are sending. For a product with serial numbers, pick the units too.
 3. Click **Dispatch**, then **Dispatch** again in the question that opens.
 
-The app makes one transfer for each direction (from one warehouse to another). While the goods are on the way, the request is "In transit". When the warehouse that asked for them receives the transfer, the request is "Received". If **A transfer lands in the destination immediately** is turned on in **Settings** → **Company**, there is no "In transit" step: the request is "Received" right away.
+The app makes one transfer for each direction (from one warehouse to another). While the goods are on the way, the request is “In transit”. When the warehouse that asked for them receives the transfer, the request is “Received”. If **A transfer lands in the destination immediately** is turned on in **Settings** → **Company**, there is no “In transit” step: the request is “Received” right away.
 
 ## If it cannot be sent
 - **Refuse**: pick or write a reason. The warehouse that asked sees the refusal on the **Low stock** screen. Refused requests are under **Refused**.

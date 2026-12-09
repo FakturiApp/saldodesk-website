@@ -23,11 +23,11 @@ The app does not send anything to the operator. You enter the figures yourself, 
 Once you have sent the report to the operator, record that in the app too:
 1. Under **Year** and **Month**, click **Mark as reported**.
 2. Check the seven figures. Change the **Report date** if needed and, if you like, write a **Note**.
-3. Click **Report**. The month now shows "Reported" with the date.
+3. Click **Report**. The month now shows “Reported” with the date.
 
 A reported month keeps the figures as they were reported. If something changes later (an import invoice, a packaging type, pallets), under each figure it says **Reported**, **Now** and **Difference**.
 
-To correct it, click **Reopen**. The month is "Being corrected", and what was reported stays saved. When you report again to the operator, click **Mark as reported** again. Every report stays in the **Reports** table: when, what and who.
+To correct it, click **Reopen**. The month is “Being corrected”, and what was reported stays saved. When you report again to the operator, click **Mark as reported** again. Every report stays in the **Reports** table: when, what and who.
 
 A month without import invoices can also be marked as reported, with seven zeros. For months reported before the app, click **Enter a reported month** and enter the figures as they were sent.
 
@@ -45,13 +45,13 @@ Only an account with the **Waste: manage** right has **Mark as reported**, **Reo
 
 ## Warnings
 Under the figures, a yellow bar tells you how many warnings there are. The month can be reported with them too, but each one means something has not been counted:
-- "no packaging type" means the product has no type, so its packaging is not counted;
-- "Pallets not entered" means it is not known what pallets the shipment arrived on;
-- "how many pieces fit on one pallet is not entered" means the type has no number for that pallet kind;
-- "By hand: kilograms not entered" means the shipment is counted by hand, but the kilograms are missing;
-- "The pallet is not counted: invoice … no longer carries it" means the shipment is **On the same pallet as…** another import invoice, but that one no longer has its own pallets (it is itself on someone else's pallet, has no pallet, is by hand, is not reported, or is cancelled), so the pallet is not counted anywhere. Pick another invoice, or enter the pallets on this one.
+- “no packaging type” means the product has no type, so its packaging is not counted;
+- “Pallets not entered” means it is not known what pallets the shipment arrived on;
+- “how many pieces fit on one pallet is not entered” means the type has no number for that pallet kind;
+- “By hand: kilograms not entered” means the shipment is counted by hand, but the kilograms are missing;
+- “The pallet is not counted: invoice … no longer carries it” means the shipment is **On the same pallet as…** another import invoice, but that one no longer has its own pallets (it is itself on someone else's pallet, has no pallet, is by hand, is not reported, or is cancelled), so the pallet is not counted anywhere. Pick another invoice, or enter the pallets on this one.
 
-Click the warning. The place where you fix it opens: the product, the packaging type or the import invoice. If the **Suggestion** column has an "Accept: …" button, one click gives the suggested type to the product.
+Click the warning. The place where you fix it opens: the product, the packaging type or the import invoice. If the **Suggestion** column has an “Accept: …” button, one click gives the suggested type to the product.
 
 ## The shipments and the year
 Under the warnings is every import invoice of the month, with the kilograms by material and how the pallets were counted. A click on the row opens the invoice.

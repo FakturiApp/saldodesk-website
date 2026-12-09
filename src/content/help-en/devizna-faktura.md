@@ -12,18 +12,18 @@ related: [devizna-troshoci, faktura-od-dobavuvach, vnesi-priemnica, otpad-amball
 An import invoice is an invoice from a foreign supplier, in a foreign currency. As soon as you issue it, the goods are in stock, at a temporary (provisional) rate. You add the payments and the import costs (customs, transport…) later, on the same invoice.
 
 1. At the top, click **Documents**, then **Purchasing**.
-2. Click **Import invoice**, then the blue "+" button. **New import invoice** opens.
-3. In **Supplier**, pick the supplier. **Currency** fills in by itself if the supplier has its own currency. If not, pick it. An inactive supplier (**Active** is not ticked on their card) is in the list with "inactive", and under the field there is a yellow "The supplier is inactive", but the invoice is still saved and issued.
+2. Click **Import invoice**, then the blue “+” button. **New import invoice** opens.
+3. In **Supplier**, pick the supplier. **Currency** fills in by itself if the supplier has its own currency. If not, pick it. An inactive supplier (**Active** is not ticked on their card) is in the list with “inactive”, and under the field there is a yellow “The supplier is inactive”, but the invoice is still saved and issued.
 4. Enter the **Supplier invoice number** and the **Invoice date** (the date written on the invoice). **Received on** is today.
 5. If the company has more than one warehouse, pick in **Warehouse** where the goods go in.
 6. In **Rate (provisional)**, enter a rate for the currency, for example today's. The grey number in the field is only an example: enter the rate yourself.
 7. Enter the lines: **Product**, **Qty** and **Cost** (the price from the invoice, in the invoice's currency).
-8. In **Customs group**, pick which group from the customs declaration the product belongs to. If you need a second one, pick "+ Group 2".
+8. In **Customs group**, pick which group from the customs declaration the product belongs to. If you need a second one, pick “+ Group 2”.
 9. Click **Issue**. If you are not done yet, click **Save draft**.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/800"><img src="/help-img/buy-devizna-nova.webp" alt="New import invoice and the Rate (provisional) field" width="1280" height="800" loading="lazy" decoding="async"><span class="shot-ring" style="left:50.23%;top:59.90%;width:10.00%;height:4.75%"></span><span class="shot-tag is-above is-left" style="bottom:40.10%;right:44.77%">Click here</span></span><figcaption>New import invoice and the Rate (provisional) field</figcaption></figure>
 
-On the issued invoice, the green section under the lines says "Initial: the prices are not final". This means the cost price is temporary: at the provisional rate and with the costs entered so far. With **Issue**, the app right away also makes an **Import receipt**, marked "provisional" until you finalize the import invoice. You find it under **Connected documents**. The next step is [How do I enter import costs and finalize the import invoice?](../devizna-troshoci/).
+On the issued invoice, the green section under the lines says “Initial: the prices are not final”. This means the cost price is temporary: at the provisional rate and with the costs entered so far. With **Issue**, the app right away also makes an **Import receipt**, marked “provisional” until you finalize the import invoice. You find it under **Connected documents**. The next step is [How do I enter import costs and finalize the import invoice?](../devizna-troshoci/).
 
 ## If you made a mistake
 - You change a draft with **Edit**.

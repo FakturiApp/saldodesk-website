@@ -9,7 +9,7 @@ related: [oznachi-podnesena, storno-ili-ko, ponishti-faktura]
 ---
 <!-- English translation of src/content/help/podnesen-ddv-period.md. Translate again when that file changes. -->
 
-The message "VAT is filed up to …" means someone marked VAT-04 as filed. Everything up to that date is locked, so the books stay the same as they were reported to UJP (the Public Revenue Office).
+The message “VAT is filed up to …” means someone marked VAT-04 as filed. Everything up to that date is locked, so the books stay the same as they were reported to UJP (the Public Revenue Office).
 
 ## What is locked
 Issued documents that are in the VAT books, dated up to that day:

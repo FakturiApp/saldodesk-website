@@ -11,7 +11,7 @@ related: [faktura-od-dobavuvach, vnesi-priemnica, vnesi-plakjanje, knizno-zadolz
 When the supplier sends you a credit note (for goods you returned to them, for a bonus or a discount) or a debit note for an extra charge, you enter it as a **Received credit/debit note**.
 
 1. At the top, click **Documents**, then **Credit notes**.
-2. Click **Credit/debit note (received)**, then the blue "+" button. **Received credit/debit note** opens.
+2. Click **Credit/debit note (received)**, then the blue “+” button. **Received credit/debit note** opens.
 3. In **Document the goods arrived on**, type a number or the supplier's name and choose the goods receipt, the Receipt invoice or the foreign-currency invoice. **Supplier** fills in by itself.
 4. Enter the **Supplier's number** (the number of their document) and the **Invoice date**, the date written on it. **Receipt date** is today.
 5. Choose **Returned goods** or **Money only**, then continue below.

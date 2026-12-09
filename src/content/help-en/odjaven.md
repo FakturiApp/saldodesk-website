@@ -10,14 +10,14 @@ related: [zaboravena-lozinka, smeni-korisnik, prava-na-smetka]
 
 A sign-in does not last forever. The app takes you back to the sign-in screen in these cases:
 
-- It says "Your session has expired. Please sign in again." This means the time for which a sign-in is valid has passed. Sign in again; nothing saved is lost.
+- It says “Your session has expired. Please sign in again.” This means the time for which a sign-in is valid has passed. Sign in again; nothing saved is lost.
 - Your account's password was changed or reset, on another computer or by the administrator. Then every place where you were signed in is signed out. You change your own password in **My profile**. See [How do I change my password, PIN, theme or language?](../moj-profil/).
-- The administrator deactivated your account. Then the sign-in says "Wrong username or password." even with the right password. Ask them.
+- The administrator deactivated your account. Then the sign-in says “Wrong username or password.” even with the right password. Ask them.
 - Someone clicked **Sign out** in the menu under your name.
 
-If the **Company (tax number)** field appears under the password, your username exists in more than one company: enter your company's tax number and sign in again. If it then says "Wrong username, password or company tax number.", check all three, including the tax number, digit by digit.
+If the **Company (tax number)** field appears under the password, your username exists in more than one company: enter your company's tax number and sign in again. If it then says “Wrong username, password or company tax number.”, check all three, including the tax number, digit by digit.
 
-The locked screen ("Locked") is not a sign-out: the app locked itself because nobody was working. Click your name and carry on. See [How do I switch to another user on the same computer?](../smeni-korisnik/).
+The locked screen (“Locked”) is not a sign-out: the app locked itself because nobody was working. Click your name and carry on. See [How do I switch to another user on the same computer?](../smeni-korisnik/).
 
 ## How long a sign-in lasts
 The administrator decides that for the whole company:

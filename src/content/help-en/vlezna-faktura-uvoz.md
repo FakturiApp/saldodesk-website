@@ -17,11 +17,11 @@ For an ordinary cost (electricity, phone, rent), enter a [Cost invoice](../vlezn
 
 ## Enter the invoice
 1. At the top, click **Documents**, then **Purchasing**.
-2. Click **Import cost invoice**, then the blue "+" button. **New import cost invoice** opens.
+2. Click **Import cost invoice**, then the blue “+” button. **New import cost invoice** opens.
 3. Choose the **Supplier** and enter the **Supplier invoice number**.
 4. **Invoice date** is empty: enter the date written on the invoice. **Receipt date** is today, the day the invoice reached you. **Due date** fills in by itself when the supplier has agreed payment terms.
 5. On the line, in **Cost type**, choose what the cost is: **Transport**, **Customs processing**, **Insurance**, **Other** or **Duties paid on your behalf**. What each type does is written below.
-6. Under the type, in the "Pick an import invoice…" field, type a number or a supplier and choose the import invoice the cost is for. Only issued import invoices are offered. The line can be linked only to an import invoice that has goods: the cost is spread over the goods, so an import invoice with only services is refused. If you do not know yet which one it is for, leave the field empty.
+6. Under the type, in the “Pick an import invoice…” field, type a number or a supplier and choose the import invoice the cost is for. Only issued import invoices are offered. The line can be linked only to an import invoice that has goods: the cost is spread over the goods, so an import invoice with only services is refused. If you do not know yet which one it is for, leave the field empty.
 7. In **Description**, write what it is, if you like. For **Other**, the description is required: the cost stands on the import invoice under that name.
 8. In **Amount excl. VAT**, enter the amount, and in **VAT** choose the rate: 18 %, 10 %, 5 % or 0 %. For **Duties paid on your behalf**, the rate becomes 0 % by itself: duties are re-invoiced without VAT, because VAT paid at customs is part of their amount. If you chose the rate on that line by hand, it stays, so change it to 0 %. The app refuses any other rate.
 9. Once you enter the amount, an empty row appears under the line. Enter the next line there. If one cost is for two shipments, enter it as two lines, each with its own import invoice.
@@ -51,19 +51,19 @@ You find the invoices waiting for an import invoice quickly: in the **Import cos
 ## Linking from the import invoice
 1. Open the import invoice. Under **Costs** there is the **Cost invoices** section.
 2. Click **Link an invoice**. The lines without an import invoice from issued import cost invoices appear, from any supplier, newest first. You can search by invoice number or by supplier.
-3. Tick the lines for this import invoice and click "Link the selected".
+3. Tick the lines for this import invoice and click “Link the selected”.
 
 The line now stands in **Cost invoices**: the invoice number, the supplier, the type and the amount in denars. The amount here can only be read. It is changed on the invoice.
 
 To remove it, click **Unlink** next to it and confirm. The line stays on the invoice, without an import invoice, and can be linked again.
 
-For what the yellow "… goes into the price of the goods twice" on the import invoice means, see [How do I enter import costs and finalize the import invoice?](../devizna-troshoci/).
+For what the yellow “… goes into the price of the goods twice” on the import invoice means, see [How do I enter import costs and finalize the import invoice?](../devizna-troshoci/).
 
 ## Payment
 When you pay, click **Record a payment** on the invoice. The invoice is a debt to the supplier, the same as a **Cost invoice**. An invoice from a domestic supplier can also go into an offset.
 
 ## A foreign supplier
-If the supplier is foreign, **Currency** appears on the screen. When the currency is not MKD, **Exchange rate** appears too. Enter it. In the price of the goods, the line goes in in denars, at that rate. Such an invoice does not go into the purchase VAT book. You see it in **For the accountant**, as a possible internal invoice 240. See [What does "For the accountant" show (forms 240, 220 and 500)?](../za-smetkovoditelot/).
+If the supplier is foreign, **Currency** appears on the screen. When the currency is not MKD, **Exchange rate** appears too. Enter it. In the price of the goods, the line goes in in denars, at that rate. Such an invoice does not go into the purchase VAT book. You see it in **For the accountant**, as a possible internal invoice 240. See [What does “For the accountant” show (forms 240, 220 and 500)?](../za-smetkovoditelot/).
 
 ## If you made a mistake
 - The invoice has **Edit** and **Void**. With **Edit** you change the lines (the type, the import invoice, the amount), and the price of the goods is recalculated. On an issued invoice, the supplier, the currency and the exchange rate cannot be changed: void it and enter it again.

@@ -11,7 +11,7 @@ related: [skeniraj-stavki, nacrt-ili-izdadena, nema-zaliha, pechati-faktura, fak
 You make an invoice in **Documents**. When you issue it, it gets a number, and the goods leave stock.
 
 1. At the top, click **Documents**.
-2. Click the blue "+" button at the end of the row of document types.
+2. Click the blue “+” button at the end of the row of document types.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/en/napravi-faktura-plus.webp" alt="The blue “+” button in Documents" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:59.27%;top:27.78%;width:2.50%;height:4.44%"></span><span class="shot-tag is-above is-left" style="bottom:72.22%;right:39.48%">Click here</span></span><figcaption>The blue “+” button in Documents</figcaption></figure>
 
@@ -32,11 +32,11 @@ The invoice opens, now with its own number. From here you can print it. See [How
 > **Important**
 > **Issue** issues the invoice right away: it gets a number, and the goods leave stock. If you are not done yet, click **Save draft**. The difference is explained in [What is a draft, and what is an issued invoice?](../nacrt-ili-izdadena/).
 
-If the "Not enough in stock" window opens after **Issue**, see [It says "Not enough in stock". What do I do?](../nema-zaliha/).
+If the “Not enough in stock” window opens after **Issue**, see [It says “Not enough in stock”. What do I do?](../nema-zaliha/).
 
 If the goods have already left with a dispatch note (see [How do I make a dispatch note?](../ispratnica/)), make the invoice from it. See [How do I make an invoice from a dispatch note?](../faktura-od-ispratnica/).
 
 ## Discount as a percentage or as an amount
-Next to the **Disc.** field there is a "%" sign: the discount is a percentage. Click "%" and the field becomes an amount: next to it, it says "den.", and the number you enter is taken off the price of each unit. For example, a price of 1.000 and a discount of 100 den. means 900 per unit. Another click on "den." turns it back into a percentage. A line does not have both a percentage and an amount entered by hand: when you switch, what was entered in the other unit is deleted.
+Next to the **Disc.** field there is a “%” sign: the discount is a percentage. Click “%” and the field becomes an amount: next to it, it says “den.”, and the number you enter is taken off the price of each unit. For example, a price of 1.000 and a discount of 100 den. means 900 per unit. Another click on “den.” turns it back into a percentage. A line does not have both a percentage and an amount entered by hand: when you switch, what was entered in the other unit is deleted.
 
 It is the same in **Edit** on the document. On the printed invoice the column is **Discount**, and each row shows whether it is a percentage or an amount.

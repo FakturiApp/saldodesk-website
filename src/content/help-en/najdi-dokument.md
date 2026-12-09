@@ -29,4 +29,4 @@ All documents are in **Documents**.
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/en/najdi-ponisteni.webp" alt="The Cancelled button" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:90.79%;top:34.52%;width:6.55%;height:4.44%"></span><span class="shot-tag is-above is-left" style="bottom:65.48%;right:5.93%">Click here</span></span><figcaption>The Cancelled button</figcaption></figure>
 
 ## Searching from anywhere
-You can also find a document from the **Search** field at the top, on any page, for example "invoice 7". See [How do I find something in the app?](../prebaruvanje/).
+You can also find a document from the **Search** field at the top, on any page, for example “invoice 7”. See [How do I find something in the app?](../prebaruvanje/).

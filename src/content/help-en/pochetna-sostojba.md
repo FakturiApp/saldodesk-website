@@ -46,7 +46,7 @@ Each import makes an **Opening balance** document. You find it in **Documents** 
 ## Only once
 The opening balance can be set until you click **Finish setup** in **Import data**, also when you have already issued invoices or goods receipts. After that the app refuses it, and a wrong quantity is fixed with a stocktake or an adjustment. See [How do I do a stocktake?](../popis/) and [Write-off, adjustment or disposal: when to use which?](../trebovanje-nivelacija-otpis/).
 
-If you forgot some products and the setup is not finished yet, add them to the file and set the opening balance again. Products that already have an opening balance are skipped. If all products already have one, the app says "The opening balance for these products is already entered."
+If you forgot some products and the setup is not finished yet, add them to the file and set the opening balance again. Products that already have an opening balance are skipped. If all products already have one, the app says “The opening balance for these products is already entered.”
 
 > **Important**
-> Test documents do not lock the opening balance, but they stay in the books. Before the real work, delete them with "Start over". See How do I delete the test data before the real work?. "Start over" also opens the opening balance again if the setup is already finished.
+> Test documents do not lock the opening balance, but they stay in the books. Before the real work, delete them with “Start over”. See How do I delete the test data before the real work?. “Start over” also opens the opening balance again if the setup is already finished.

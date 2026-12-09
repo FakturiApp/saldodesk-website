@@ -7,7 +7,7 @@ related: [prava-na-smetka, zaboravena-lozinka, smeni-korisnik, moj-profil]
 ---
 <!-- English translation of src/content/help/nova-smetka.md. Translate again when that file changes. -->
 
-Everyone who works in the app needs their own account. Their name appears as "Prepared by" on every document they make.
+Everyone who works in the app needs their own account. Their name appears as “Prepared by” on every document they make.
 
 Only an account with the **Manage accounts** right opens accounts, for example the owner.
 
@@ -17,12 +17,12 @@ Only an account with the **Manage accounts** right opens accounts, for example t
 4. In **Full name**, enter the real name. It is printed on documents.
 5. In **Role (template)**, pick what the person may do. Under the field it says what the role gives:
 
-- "Owner": everything;
-- "Accountant": documents, e-Invoice, reports, costs, payments, archiving;
-- "Cashier / Salesperson": sales documents and stock, without costs;
-- "Employee": view only;
-- "Technician": offered only when the company has the Service module;
-- "Rental operator": offered only when the company has the Rentals module.
+- “Owner”: everything;
+- “Accountant”: documents, e-Invoice, reports, costs, payments, archiving;
+- “Cashier / Salesperson”: sales documents and stock, without costs;
+- “Employee”: view only;
+- “Technician”: offered only when the company has the Service module;
+- “Rental operator”: offered only when the company has the Rentals module.
 
 6. If the person needs a little more or less than the role, click **Show every permission** and tick or untick the rights.
 
@@ -43,7 +43,7 @@ That way only that person knows their password. Later the person changes the pas
 
 ## When something is gray or does not save
 - A right you do not have yourself is gray: nobody can give a right they do not have.
-- Only an account that itself has everything can give the "Owner" role.
+- Only an account that itself has everything can give the “Owner” role.
 - If **Show every permission** is not there, your account does not have the **Manage permissions** right. Then you pick only a role.
 
 > **Important**

@@ -14,7 +14,7 @@ Everyone sees only the tiles they have permission for. If on the default Home a 
 ## Add a tile
 1. At the top, click **Home**.
 2. Click **+ Add**.
-3. In the **Add a tile** window, click **Add** next to the tile you need. Where it says "already on Home", you already have that tile.
+3. In the **Add a tile** window, click **Add** next to the tile you need. Where it says “already on Home”, you already have that tile.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/en/general-pochetna.webp" alt="Home and the + Add button" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:84.05%;top:21.85%;width:4.39%;height:4.44%"></span><span class="shot-tag is-above is-left" style="bottom:78.15%;right:13.76%">Click here</span></span><figcaption>Home and the + Add button</figcaption></figure>
 

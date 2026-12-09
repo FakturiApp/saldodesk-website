@@ -13,7 +13,7 @@ The company's name, address and tax number are printed on every document and go 
 1. At the top right, click your name, then **Settings**. **Company** opens.
 2. If you know the company's number at UJP, enter it in **EPDD ID (eUJP ID)**. At UJP it is under Profile → User details; it is not the tax number.
 3. Enter the **Tax number**. Only the owner can change it.
-4. Click **Test connection**. It should say "The connection works ✅". The button takes the EPDD ID and the tax number as they are entered, so you don't have to click **Save** first. If it says "Enter the company ЕДБ.", the **Tax number** field is empty. The tax number must have exactly 13 digits.
+4. Click **Test connection**. It should say “The connection works ✅”. The button takes the EPDD ID and the tax number as they are entered, so you don't have to click **Save** first. If it says “Enter the company ЕДБ.”, the **Tax number** field is empty. The tax number must have exactly 13 digits.
 5. Click **Fill from UJP**. The name and address fill in by themselves from UJP. This button also works with the entered numbers, before **Save**, when both the tax number and the EPDD ID are entered.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/en/settings-firma.webp" alt="The company details and Fill from UJP" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:73.44%;top:57.82%;width:21.95%;height:5.28%"></span><span class="shot-tag is-above is-left" style="bottom:42.18%;right:15.59%">Click here</span></span><figcaption>The company details and Fill from UJP</figcaption></figure>

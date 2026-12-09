@@ -75,10 +75,11 @@ const ctaHref = (k: PackKey) => (k === 'express' ? kasaSignupUrl(lang) : k === '
     <section class="wrap pb-14" aria-labelledby="ladder-title">
       <h2 id="ladder-title" class="text-[1.75rem] font-extrabold md:text-[2.25rem]">{L.title}</h2>
       <p class="mt-3 max-w-3xl text-mut md:text-lg">{L.text}</p>
-      <div class="mt-7 grid w-full grid-cols-2 gap-1 rounded-[1.4rem] border border-line bg-surface p-1.5 sm:inline-flex sm:w-auto sm:rounded-full" role="group" aria-label={`${P.month} / ${P.year}`}>
+      <!-- On a phone „Годишно“ gets the wider half: its badge must fit inside it down to 320 px. -->
+      <div class="mt-7 grid w-full grid-cols-[4fr_5fr] gap-1 rounded-[1.4rem] border border-line bg-surface p-1.5 sm:inline-flex sm:w-auto sm:rounded-full" role="group" aria-label={`${P.month} / ${P.year}`}>
         <button type="button" data-set-period="month" class="period-btn min-h-12 rounded-2xl px-5 py-2.5 text-[0.9375rem] font-bold sm:rounded-full">{P.month}</button>
-        <button type="button" data-set-period="year" class="period-btn flex min-h-12 flex-col items-center justify-center gap-1 rounded-2xl px-3 py-2 text-[0.9375rem] font-bold sm:block sm:rounded-full sm:px-5">
-          <span>{P.year}</span> <span class="rounded-full bg-hi px-2 py-0.5 text-xs whitespace-nowrap text-hi-ink sm:ml-1">{P.yearBadge}</span>
+        <button type="button" data-set-period="year" class="period-btn flex min-h-12 flex-col items-center justify-center gap-0.5 rounded-2xl px-2 py-1.5 text-[0.9375rem] font-bold sm:block sm:rounded-full sm:px-5 sm:py-2">
+          <span>{P.year}</span> <span class="rounded-full bg-hi px-2 py-0.5 text-xs whitespace-nowrap text-hi-ink max-[359px]:text-[0.6875rem] sm:ml-1">{P.yearBadge}</span>
         </button>
       </div>
 

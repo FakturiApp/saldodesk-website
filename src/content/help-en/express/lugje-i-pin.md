@@ -24,7 +24,7 @@ The till says that the person is added and shows a username and password. With t
 3. **Manager**: all of that, plus **Manage**: the shift, the X report, closing the shift, the menu, the tables, the reports and the settings.
 4. **Kitchen / bar** (hospitality only): sees only the orders.
 
-The owner may do everything. Only the owner adds and changes people, and only the owner sees **Products and prices** and **Computers**.
+The owner may do everything. Only the owner adds and changes people, only the owner sees **Products and prices** and **Computers**, and only the owner adds the fiscal printers.
 
 ## Approval with a PIN
 When someone does not have the right for something, the till opens **Manager approval**. Then someone who has that right enters their PIN:

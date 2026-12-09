@@ -17,7 +17,7 @@ When several people work on one computer, you do not have to sign out every time
 
 Everything done from that moment on is under the new person's name.
 
-If there is something unsaved on the screen, the app first asks "You have unsaved changes. Continue?". A new document you started is not lost: when you come back to your account and open the same screen, the app offers to bring it back with **Restore**.
+If there is something unsaved on the screen, the app first asks “You have unsaved changes. Continue?”. A new document you started is not lost: when you come back to your account and open the same screen, the app offers to bring it back with **Restore**.
 
 ## What switching asks for: password, PIN or nothing
 This is set for each account separately, by someone who manages the accounts:
@@ -35,4 +35,4 @@ The app can lock itself when nobody is using it:
 2. In **Auto-lock (minutes)**, enter how many minutes. Empty means it does not lock.
 3. Click **Save**.
 
-The locked screen says "Locked". Click your name and enter what it asks for, then carry on where you left off.
+The locked screen says “Locked”. Click your name and enter what it asks for, then carry on where you left off.

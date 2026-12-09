@@ -13,7 +13,7 @@ A package type tells how much the packaging of one piece weighs, by material. Pr
 
 1. At the top, click **Waste**, then **Package types**.
 2. Click **+ New type**. The **New package type** window opens.
-3. In **Type**, write a name, for example "A4 printer box".
+3. In **Type**, write a name, for example “A4 printer box”.
 4. Click **+ Component**. A row appears for one part of the packaging. Fill it in:
 
 - **Description**: for example box per piece, shared box, styrofoam, bag;
@@ -42,7 +42,7 @@ If the supplier packs differently from some date on, don't change the old type, 
 
 The versions are in **Versions**, above the components. Each invoice counts the version that applies on its date.
 
-If you made a mistake, just fix the version and click **Save**. A wrong date is fixed in **Valid from**; a version entered by mistake is deleted with **Delete version**. The first version ("from the start") always stays.
+If you made a mistake, just fix the version and click **Save**. A wrong date is fixed in **Valid from**; a version entered by mistake is deleted with **Delete version**. The first version (“from the start”) always stays.
 
 ## Copy, archive, delete
 - **Copy** makes a new type with the same components. It is good for similar packaging.

@@ -42,7 +42,7 @@ A partner may have an open standalone credit note: your credit note (CN) to the 
 
 1. If the customer deducted the CN from their payment, tick the CN.
 2. The invoices are already ticked according to the amount (step 7 above). Also tick the invoice the CN is for, if it is not ticked.
-3. The ticked invoices are closed with the amount and the CN together. Under the list you see the calculation, for example "Invoices 13.283,00 − CN 741,00 = 12.542,00". The CN covers only what the line's amount does not cover: if the amount pays all the ticked invoices, the CN is not set off and stays open.
+3. The ticked invoices are closed with the amount and the CN together. Under the list you see the calculation, for example “Invoices 13.283,00 − CN 741,00 = 12.542,00”. The CN covers only what the line's amount does not cover: if the amount pays all the ticked invoices, the CN is not set off and stays open.
 4. With **Save**, the line closes both the invoices and the CN.
 
 A CN dated after the statement's **Date** is grey and cannot be ticked. A set-off without money is not done with a statement: on the CN, click **Set off**. See [How do I record a payment for an invoice?](../vnesi-plakjanje/).

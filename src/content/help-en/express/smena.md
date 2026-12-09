@@ -16,7 +16,7 @@ If there is no open shift on the device, quick sale and the **Shift** screen fir
 2. If you entered an amount, choose **Enter on the fiscal printer** (the printer records it as an official cash in) or **Already there** (if it is already entered on the printer).
 3. Tap **Open shift**.
 
-If the printer did not record the starting cash, the shift is still open and the till says why. Enter it later with **Put cash in**.
+If the printer did not record the starting cash, the shift is still open and the till says why. The cash is already counted in the shift, so do not enter it again with **Put cash in**: it would be counted twice.
 
 If the device has no fiscal printer chosen yet, the till says so and offers **This device**. See [How do I set up the device and the fiscal printer?](../ured-i-pechatach/)
 

@@ -1,5 +1,5 @@
 ---
-title: What does "For the accountant" show (forms 240, 220 and 500)?
+title: What does “For the accountant” show (forms 240, 220 and 500)?
 topic: vat
 screens: [vat.accountant]
 module: null

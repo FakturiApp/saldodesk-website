@@ -7,7 +7,7 @@ keywords: [product, products, item, price, prices, vat, barcode, excel, import, 
 ---
 <!-- English translation of src/content/help/express/proizvodi-i-ceni.md. Translate again when that file changes. -->
 
-Open **Manage**, then **Products and prices**. Only the owner (the administrator) sees this tab. All prices here include VAT, the way the till shows them.
+Open **Manage**, then **Products and prices**. Only the owner (the administrator) sees this tab. The manager does not see it. All prices here include VAT, the way the till shows them.
 
 ## New product
 1. Tap **New product**.
@@ -69,7 +69,7 @@ The picture shows on the till only if it is turned on in **The till's look**. Se
 5. Under **Round to** choose **No**, 1, 5 or 10.
 6. The list shows the old and the new price for each product. Tap the button to save.
 
-If someone else changed a price while you were working, nothing is overwritten: the till says why and loads the list again.
+If someone else changed a price while you were working, nothing is overwritten: the till says why and loads the list again. The same applies when you change the price of one product: the till loads the list and the product again, with the new price, and the window says why. Check the price and save again.
 
 ## Import from Excel
 1. Tap **Import from Excel**.

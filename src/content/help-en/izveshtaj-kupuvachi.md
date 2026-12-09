@@ -28,6 +28,6 @@ The **Last purchase** column is the day the customer last bought, with an invoic
 > **Important**
 > For **Lost**, the numbers are from the previous period, not this one. That is the turnover that left with those customers. Above the totals it says which period that is.
 
-Fiscal receipts without a customer are gathered in one row, "Fiscal receipts: no customer".
+Fiscal receipts without a customer are gathered in one row, “Fiscal receipts: no customer”.
 
 Only an account with the **Costs & margins** right sees **Profit** and **Lowest margin**.

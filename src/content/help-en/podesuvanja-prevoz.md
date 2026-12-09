@@ -14,10 +14,10 @@ You enter the vehicles and drivers once, in **Settings** → **Transport**. Afte
 ## Vehicles
 1. At the top right, click your name, then **Settings**.
 2. Click **Transport**.
-3. Under **Vehicles**, enter **Type** (for example "passenger", "truck" or "trailer"; another word works too), **Make**, **Registration number** and, if you want, **Load capacity (tonnes)**.
+3. Under **Vehicles**, enter **Type** (for example “passenger”, “truck” or “trailer”; another word works too), **Make**, **Registration number** and, if you want, **Load capacity (tonnes)**.
 4. Click **Add vehicle**.
 
-The same registration number can't be entered twice: not with different spaces, not in lowercase, not in Latin letters. "SK 2782 AU" and "sk2782au" are the same vehicle.
+The same registration number can't be entered twice: not with different spaces, not in lowercase, not in Latin letters. “SK 2782 AU” and “sk2782au” are the same vehicle.
 
 To change one, click **Edit** next to the vehicle, make the change and click **Save vehicle**. **Remove** takes the vehicle off the list. Orders and waybills already printed don't change.
 

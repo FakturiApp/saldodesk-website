@@ -14,7 +14,7 @@ The **Check by scanning** button is at the top of the document. It is on a goods
 
 1. Open the document and click **Check by scanning**.
 2. The cursor is in the **Code** field. Scan the products one after another. The reader presses Enter by itself; if you type the code by hand, press Enter. With **Scan with the camera** next to the field, you scan with the phone's camera: the window reads code after code, each code counts the same as one scanned with a reader, and what happened is written in the window.
-3. Each product from the document is in its own row, with the **Scanned** and **On the document** columns. The **Status** column says "Complete", how many are missing or how many are extra.
+3. Each product from the document is in its own row, with the **Scanned** and **On the document** columns. The **Status** column says “Complete”, how many are missing or how many are extra.
 4. At the top there is a short summary: whether everything is complete, or for how many products something is missing or extra.
 
 If the same product is on two or more lines, they are checked together, in one row. The quantities are added up, and under the name it says how many lines the row is from.

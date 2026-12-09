@@ -37,15 +37,15 @@ The machine leaves stock, the contract gets a number IZN-…, and the machine's 
 
 1. At the top, pick **Contract for an existing machine**.
 2. In **Machine**, pick the machine. Next to each machine it says which customer it is with, or **free**.
-3. If the machine is with a customer, under it it says who has it and what will happen: "The machine is with … (IZN-…). It will be moved to …: the contract with … ends on … with a final calculation, the new one starts from the same meters."
+3. If the machine is with a customer, under it it says who has it and what will happen: “The machine is with … (IZN-…). It will be moved to …: the contract with … ends on … with a final calculation, the new one starts from the same meters.”
 4. In **Partner**, pick the new customer, and in **Start** the day of the move (today or earlier).
 5. In **Starting meter counters**, enter the meters on that day. They are filled in from the last reading; change them if the machine has printed since.
-6. In "Final calculation with …" (the old customer), pick **Invoice now** or **Later**. Without a choice, it is not saved.
+6. In “Final calculation with …” (the old customer), pick **Invoice now** or **Later**. Without a choice, it is not saved.
    - **Invoice now**: the invoice for the last part of the month with the old customer is made right after the move.
    - **Later**: the calculation stays as a row in **Billing** and is invoiced with the month's calculation.
 7. Click **Save**, then **Move** in the question. If a month with the old customer has not been calculated, the window for the uncalculated months opens instead of that question (below).
 
-Only an account with the **Billing & reports** permission sees the "Final calculation with …" question; without that permission it works like **Later**.
+Only an account with the **Billing & reports** permission sees the “Final calculation with …” question; without that permission it works like **Later**.
 
 With one save, the old machine changes customer:
 - the old customer's contract for that machine ends on the day of the move, with a final calculation, as with **Return**. If the move is on the billing day, and the last calculation already ends with the reading from that day, the old customer does not pay new rent. If the machine was the last one on that contract, the contract is archived;
@@ -58,4 +58,4 @@ If a month with the old customer has not been calculated, the app asks first, ju
 > A machine that is already with the same customer is not moved. A machine is added to their contract with **+ Add machine**. A machine returned with **Return** is in stock: for it, pick **New machine + contract**.
 
 > **Important**
-> The machine must be in stock. If **Serial number** says "No free units in stock.", first enter the goods receipt for the machine. See [How do I enter a goods receipt when the goods arrive?](../vnesi-priemnica/). A company with **Allow issuing without stock** turned on can also do it another way: an account with the **Issue without stock** permission ticks **The machine has not been received yet** and enters the number in **The machine’s serial number**. The stock shows −1 until the goods receipt with that number arrives. See [It says "Not enough in stock". What do I do?](../nema-zaliha/).
+> The machine must be in stock. If **Serial number** says “No free units in stock.”, first enter the goods receipt for the machine. See [How do I enter a goods receipt when the goods arrive?](../vnesi-priemnica/). A company with **Allow issuing without stock** turned on can also do it another way: an account with the **Issue without stock** permission ticks **The machine has not been received yet** and enters the number in **The machine’s serial number**. The stock shows −1 until the goods receipt with that number arrives. See [It says “Not enough in stock”. What do I do?](../nema-zaliha/).

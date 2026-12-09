@@ -75,6 +75,10 @@ const mk = {
   'legal.todo': 'текстот го подготвува правник',
   '404.title': 'Страницата не постои',
   '404.back': 'Назад на почетната',
+  '404.description': 'Оваа страница не постои на SaldoDesk. Од почетната стигнувате до сè друго.',
+  'desc.uslovi': 'Условите за користење на SaldoDesk, програмата за фактури, залиха и каса.',
+  'desc.privatnost': 'Како SaldoDesk ги чува и користи податоците на вашата фирма.',
+  'desc.express': 'SaldoDesk Express, каса на допир за ресторан, продавница или кафич. Погледнете како работи.',
 }
 
 const en: typeof mk = {
@@ -114,6 +118,10 @@ const en: typeof mk = {
   'legal.todo': 'a lawyer is preparing this text',
   '404.title': 'Page not found',
   '404.back': 'Back to the home page',
+  '404.description': 'This page does not exist on SaldoDesk. The home page takes you everywhere else.',
+  'desc.uslovi': 'The terms of use of SaldoDesk, the program for invoices, stock and the till.',
+  'desc.privatnost': 'How SaldoDesk keeps and uses your company’s data.',
+  'desc.express': 'SaldoDesk Express, a touch till for a restaurant, shop or café. See how it works.',
 }
 
 export type Key = keyof typeof mk

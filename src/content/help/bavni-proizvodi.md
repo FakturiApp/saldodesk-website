@@ -2,7 +2,7 @@
 title: Кои производи стојат на залиха и не се продаваат?
 topic: reports
 screens: [reports.slow]
-module: null
+module: analysis
 top: false
 related: [izveshtaj-proizvodi, izveshtaj-po-period]
 ---

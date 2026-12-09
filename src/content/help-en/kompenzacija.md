@@ -11,7 +11,7 @@ related: [faktura-od-dobavuvach, vlezna-faktura-trosok, partner-dolg, ponishti-p
 You make an offset when the same partner is both your customer and your supplier: they owe you on your invoices, and you owe them on theirs. Instead of both of you paying, the debts close against each other. No money moves.
 
 1. At the top, click **Documents**, then **Credit notes**.
-2. Click **Offset**, then the blue "+" button.
+2. Click **Offset**, then the blue “+” button.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/600"><img src="/help-img/en/buy-kompenzacija-plus.webp" alt="The “+” button for a new offset" width="1280" height="600" loading="lazy" decoding="async"><span class="shot-ring" style="left:61.08%;top:33.34%;width:2.50%;height:5.33%"></span><span class="shot-tag is-above is-left" style="bottom:66.66%;right:37.67%">Click here</span></span><figcaption>The “+” button for a new offset</figcaption></figure>
 
@@ -23,7 +23,7 @@ You make an offset when the same partner is both your customer and your supplier
 The offset gets a number, and the ticked invoices are closed up to the amount offset. With **Print** you print the offset statement, for both companies to sign.
 
 ## A credit note in the offset
-Your standalone credit note (CN) to the partner is under **They owe us**, and their received credit note to you is under **We owe them**, with a minus. Ticked, it lowers its own side. Under the column you see the calculation, for example "Invoices 13.283,00 − CN 741,00 = 12.542,00", and **Offset** and **Remaining** are counted from the lowered side.
+Your standalone credit note (CN) to the partner is under **They owe us**, and their received credit note to you is under **We owe them**, with a minus. Ticked, it lowers its own side. Under the column you see the calculation, for example “Invoices 13.283,00 − CN 741,00 = 12.542,00”, and **Offset** and **Remaining** are counted from the lowered side.
 
 On the printed statement, the credit note stands with a minus, on its own side. After **Save**, the credit note is **Closed**.
 

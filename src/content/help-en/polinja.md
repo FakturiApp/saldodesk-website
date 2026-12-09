@@ -32,7 +32,7 @@ Some fields (for example Tags and Picture for products) need the Warehouse opera
 Click **+ New part** and give it a name. Then move fields into it in **Part**. An empty part isn't shown on the form. **Restore default** brings the parts and the order back to how they were at the start.
 
 ## Your own field
-If you need a field that isn't there, for example "Region", add it in **Custom fields**, below the list:
+If you need a field that isn't there, for example “Region”, add it in **Custom fields**, below the list:
 1. In **Field name**, write the name.
 2. In **Type**, choose **Text**, **Number**, **Yes / No**, **List**, **Date** or **Multi-select**.
 3. For a list, write the choices in **Values (comma separated)**, for example Skopje, Bitola, Ohrid.

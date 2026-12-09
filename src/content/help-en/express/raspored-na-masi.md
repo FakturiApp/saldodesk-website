@@ -56,7 +56,7 @@ At the bottom of the card: **Duplicate** makes the same table next to it, **Remo
 **Undo** takes back the last change. When you are done, tap **Save** at the top, next to **Undo**. The waiters see the new layout when they open **Tables** again.
 
 > **Important**
-> A table that has an open order cannot be deleted. If you take it away, saving fails and the till says “The table is taken.” First charge the table or close it, then save.
+> A table that has an open bill cannot be deleted. If you take it away and tap **Save**, the till puts it back on the plan and says which table has an open bill. First charge the table or close the bill, then delete the table and save.
 
 The strength of the table colours (pale, strong or full) is changed in **The till's look**, with **Colour strength**.
 

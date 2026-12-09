@@ -8,7 +8,7 @@ related: [nova-smetka, zaboravena-lozinka, smeni-korisnik]
 ---
 <!-- English translation of src/content/help/prava-na-smetka.md. Translate again when that file changes. -->
 
-The rights of each account are changed in **Settings** → **Accounts**. On the screen the rights are called "permissions". To open the account you need the **Manage accounts** permission. To change the role or a permission, you also need the **Manage permissions** permission.
+The rights of each account are changed in **Settings** → **Accounts**. On the screen the rights are called “permissions”. To open the account you need the **Manage accounts** permission. To change the role or a permission, you also need the **Manage permissions** permission.
 
 1. At the top right, click your name, then **Settings**.
 2. Click **Accounts**.
@@ -17,7 +17,7 @@ The rights of each account are changed in **Settings** → **Accounts**. On the 
 ## New role
 This needs the **Manage permissions** permission. Without it the **Role** field is gray and there is no **Save** below it.
 1. In **Role**, choose the new role.
-2. Click **Save** below it. It says "The role is saved".
+2. Click **Save** below it. It says “The role is saved”.
 
 The account then has exactly the role's permissions. Permissions that were ticked separately before are removed.
 
@@ -30,10 +30,10 @@ This too needs the **Manage permissions** permission. Without it the **Show ever
 
 3. Click **Save** below the permissions.
 
-Such an account has "its own permissions", and that is written next to **Show every permission**. With **Back to the role**, it again gets only the role's permissions.
+Such an account has “its own permissions”, and that is written next to **Show every permission**. With **Back to the role**, it again gets only the role's permissions.
 
 ## Other things in editing
-- **Full name**: change it and click **Save**. The new name appears as "Prepared by" on all documents of that account, the old ones too. So only correct the name, for example a typo. The change is recorded in **Account history** under the editing: the old and the new name, who changed it and when. The color and the language are not recorded.
+- **Full name**: change it and click **Save**. The new name appears as “Prepared by” on all documents of that account, the old ones too. So only correct the name, for example a typo. The change is recorded in **Account history** under the editing: the old and the new name, who changed it and when. The color and the language are not recorded.
 - **Change username**: enter the **New username**, in **Confirm the current username** write the old one, and in **Your current password** your own password. The person then signs in with the new name.
 - **More details**: the account's email, language, warehouse, color, picture and PIN. On your own account, the email and the PIN are not changed here, but in **My profile**, with your password. See [How do I change my password, PIN, theme or language?](../moj-profil/).
 - **Switch mode**: what **Switch user** asks for on this account. See [How do I switch to another user on the same computer?](../smeni-korisnik/).

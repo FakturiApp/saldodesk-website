@@ -23,7 +23,7 @@ For a café, bar or restaurant. It has everything the shop has, and also:
 3. **Quick sale**: selling without a table, for example a drink to take away.
 
 ## What else it has
-In **Manage** the owner and the manager see the day's takings, edit the products, prices and the menu, and add the employees. The till is set up in ⚙ **Settings** at the top right.
+In **Manage** the owner and the manager see the day's takings and edit the menu. Only the owner edits the products and prices and adds the employees. The till is set up in ⚙ **Settings** at the top right.
 
 Each employee has their own name and PIN, so for every receipt you know who issued it. A new employee can practise in training, without real receipts. The till keeps working even when the internet goes down for a moment.
 

@@ -12,7 +12,7 @@ A quote and a proforma don't change the stock, and the customer owes nothing for
 
 ## New quote
 1. At the top, click **Documents**, then **Sales**.
-2. Click **Offer**, then the blue "+" button at the end of the row of document types.
+2. Click **Offer**, then the blue “+” button at the end of the row of document types.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/en/sell-ponuda-plus.webp" alt="The blue “+” button for a new quote" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:59.22%;top:27.78%;width:2.50%;height:4.44%"></span><span class="shot-tag is-above is-left" style="bottom:72.22%;right:39.53%">Click here</span></span><figcaption>The blue “+” button for a new quote</figcaption></figure>
 
@@ -32,7 +32,7 @@ A proforma is made the same way: in the row of types, click **Proforma**.
 
 If the customer paid an advance on the proforma: to deduct the advance, click **Invoice with changes** and tick it in the **Advance** section. See [The customer paid in advance. How do I issue an advance invoice?](../avansna-faktura/).
 
-After the invoice, the quote says "Another document was made from this one. Changes are made there:" with the invoice number. The **Edit** and **Make invoice** buttons are gone.
+After the invoice, the quote says “Another document was made from this one. Changes are made there:” with the invoice number. The **Edit** and **Make invoice** buttons are gone.
 
 ## Cancel a quote or proforma
 An issued quote or proforma that is no longer valid is cancelled: open it and click **Cancel**. The app asks first. The reservations from the document are released. If an invoice has already been made from it, the invoice stays.

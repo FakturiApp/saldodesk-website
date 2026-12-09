@@ -10,23 +10,23 @@ related: [nov-proizvod, zaliha-na-proizvod, rezervacija, serii-i-rokovi]
 
 With serial numbers, each device (printer, copier…) is tracked on its own: when it was received, which warehouse it is in, and who it was sold to.
 
-Serial numbers come with the "Warehouse management" or "Rentals" module.
+Serial numbers come with the “Warehouse management” or “Rentals” module.
 
 ## How to turn them on
 - On a new product: tick **Serial numbers** before you click **Save**.
-- On a product that already exists: open it and tick **Serial numbers**. If the product has stock, the **Enable serial numbers** window opens. For each warehouse, write the numbers of the devices that are there, one per line, exactly as many as are in stock. Click **Save**. If in **Settings** → **Company**, **Serial numbers at receipt** is set to "optional", you can also enter fewer. The devices without a number get one when they are sold.
+- On a product that already exists: open it and tick **Serial numbers**. If the product has stock, the **Enable serial numbers** window opens. For each warehouse, write the numbers of the devices that are there, one per line, exactly as many as are in stock. Click **Save**. If in **Settings** → **Company**, **Serial numbers at receipt** is set to “optional”, you can also enter fewer. The devices without a number get one when they are sold.
 
 A service has no serial numbers.
 
 ## How to turn them off
-Serial numbers can be turned off only when the product has no stock: 0 in every warehouse, and no sale issued without stock that is still waiting for goods. Open the product, untick **Serial numbers**, then click **Save**. While there is stock or a shortfall, the field is locked and next to it it says "Cannot be turned off while there is stock or a shortfall". They also cannot be turned off while any machine of that model is rented out to a client, because when it comes back, it has to carry its own number.
+Serial numbers can be turned off only when the product has no stock: 0 in every warehouse, and no sale issued without stock that is still waiting for goods. Open the product, untick **Serial numbers**, then click **Save**. While there is stock or a shortfall, the field is locked and next to it it says “Cannot be turned off while there is stock or a shortfall”. They also cannot be turned off while any machine of that model is rented out to a client, because when it comes back, it has to carry its own number.
 
 ## On receipt (goods receipt)
 When you choose such a product, under the line it says **Serial numbers** and how many have been entered, for example 0/2. In the field next to it, type or scan the number and press Enter. Repeat for each device.
-If the line says "(the rest: at sale)", your company also receives devices without a number. Then the device's number is written in when it is sold. This is set in **Settings** → **Company**, under **Serial numbers at receipt**.
+If the line says “(the rest: at sale)”, your company also receives devices without a number. Then the device's number is written in when it is sold. This is set in **Settings** → **Company**, under **Serial numbers at receipt**.
 
 ## On sale (invoice)
-Under the line it says **Serial numbers** 0/1. In the field "search in stock…", type part of the number or scan it, and choose the device. If the device was received without a number, type the number from the device. It is recorded when you issue the invoice. The invoice is not issued until every device has its own number.
+Under the line it says **Serial numbers** 0/1. In the field “search in stock…”, type part of the number or scan it, and choose the device. If the device was received without a number, type the number from the device. It is recorded when you issue the invoice. The invoice is not issued until every device has its own number.
 
 ## Where a device is
 1. In **Products**, click **Serial number**.

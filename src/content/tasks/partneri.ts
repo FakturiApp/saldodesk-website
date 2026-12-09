@@ -11,10 +11,10 @@ export const TASKS: Task[] = [
       en: 'Each partner’s debt, what is unpaid, and an account card with the balance on every line.',
     },
     steps: [
-      { mk: 'Во „Партнери“ отворете го партнерот.', en: 'In "Partners", open the partner.' },
+      { mk: 'Во „Партнери“ отворете го партнерот.', en: 'In “Partners”, open the partner.' },
       { mk: 'Горе стојат долгот и рокот за плаќање.', en: 'The debt and the payment terms are at the top.' },
-      { mk: '„Отворени ставки“: што не е платено и колку доцни.', en: '"Open items": what is unpaid and how late it is.' },
-      { mk: '„Финансиска картица“: сите документи и плаќања, со салдо.', en: '"Account card": every document and payment, with the balance.' },
+      { mk: '„Отворени ставки“: што не е платено и колку доцни.', en: '“Open items”: what is unpaid and how late it is.' },
+      { mk: '„Финансиска картица“: сите документи и плаќања, со салдо.', en: '“Account card”: every document and payment, with the balance.' },
       { mk: 'Печатете ја или извезете ја во Excel.', en: 'Print it or export it to Excel.' },
     ],
     help: ['partner-kartichka', 'partner-dolg', 'koj-mi-dolzhi'],

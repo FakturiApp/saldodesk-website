@@ -44,7 +44,7 @@ The invoice is **Paid**, and the CN **Closed**.
 - Money that closes an invoice which has already deducted an advance from it: it can't be taken out or reduced while that invoice stands. First storno it or cancel it.
 
 ## What is recorded
-The change shows in **Payment history**. The **Allocated** / **Closed** row says how much the payment closed before the change and how much it closes after it. Each credit note (the customer's CN or the supplier's received credit note) that you added, changed or removed has its own **Allocated** / **Credit note** row: added "CN 1/2026 741,00", changed "441,00 → 400,00", removed "741,00 → 0,00". The change is also recorded in the history of each invoice whose paid amount changed.
+The change shows in **Payment history**. The **Allocated** / **Closed** row says how much the payment closed before the change and how much it closes after it. Each credit note (the customer's CN or the supplier's received credit note) that you added, changed or removed has its own **Allocated** / **Credit note** row: added “CN 1/2026 741,00”, changed “441,00 → 400,00”, removed “741,00 → 0,00”. The change is also recorded in the history of each invoice whose paid amount changed.
 
 A payment in denars can't close an invoice in euros. If the payment was actually abroad, tick **Payment abroad** in the same window, choose the **Currency** and enter the **Exchange rate**. Then write the amount in the currency in **Amount**: the number isn't converted by itself, only the label next to the field changes, so 61.500 denars left as they are would be saved as 61.500 EUR.
 

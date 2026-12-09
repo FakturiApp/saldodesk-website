@@ -10,7 +10,7 @@ related: [lista-za-narachka, magacini, zaliha-na-proizvod]
 
 The app gathers the products that are below their minimum stock on one screen, **Low stock**. For it to work, the products first need a minimum stock.
 
-The **Low stock** screen and the minimum stock are there only when the company has both "Warehouse management" and "Purchasing".
+The **Low stock** screen and the minimum stock are there only when the company has both “Warehouse management” and “Purchasing”.
 
 ## First: set a minimum stock
 For one product:
@@ -31,10 +31,10 @@ If a warehouse needs to keep its own stock (for example a shop), open the produc
 2. For each product it says how much is **Free** (in stock, minus what is reserved), what the **Minimum** is and how much is **Short**.
 3. The **Level** column tells you where the shortage is:
    - **Company**: there is not enough in the whole company. Click **Add to order**: the product goes onto the **Order list**. If the product has no default supplier, the app asks who to order it from.
-   - **Warehouse**: only that warehouse is below its number. If another warehouse has free goods, there is a **Fetch from warehouse** button. See [How do I request goods from another warehouse?](../barania-od-magacin/). If under **Short** it also says "the company is low by …", the goods are short in the whole company too, so there is also **Add to order**.
+   - **Warehouse**: only that warehouse is below its number. If another warehouse has free goods, there is a **Fetch from warehouse** button. See [How do I request goods from another warehouse?](../barania-od-magacin/). If under **Short** it also says “the company is low by …”, the goods are short in the whole company too, so there is also **Add to order**.
 4. At the top you can pick just one warehouse or just one supplier.
 
-The **State** column says what has already been done, for example "Request sent" or "On the order list". When the goods arrive, the product leaves the screen by itself.
+The **State** column says what has already been done, for example “Request sent” or “On the order list”. When the goods arrive, the product leaves the screen by itself.
 
 > **Important**
 > A product's minimum stock is for the whole company, not for each warehouse. A warehouse warns only if it has its own **Min. stock** on the **Stock** tab.

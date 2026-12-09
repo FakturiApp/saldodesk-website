@@ -13,15 +13,15 @@ related: [magacini, niska-zaliha, popisni-preseci, ceni-na-proizvod]
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/en/products-zalihi.webp" alt="The Stock tab in Products" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:8.58%;top:28.10%;width:4.88%;height:4.44%"></span><span class="shot-tag is-above is-right" style="bottom:71.90%;left:11.02%">Click here</span></span><figcaption>The Stock tab in Products</figcaption></figure>
 
-3. For each product you see **In stock**, **Minimum stock**, **Cost price** and **Stock value**. Below the table are the totals: how many products, how many pieces and what they are worth. The **Minimum stock** column (and the **Below minimum** label) is there only if the company has the "Purchasing" module. Only an account with the **Costs & margins** permission sees **Cost price** and **Stock value**.
+3. For each product you see **In stock**, **Minimum stock**, **Cost price** and **Stock value**. Below the table are the totals: how many products, how many pieces and what they are worth. The **Minimum stock** column (and the **Below minimum** label) is there only if the company has the “Purchasing” module. Only an account with the **Costs & margins** permission sees **Cost price** and **Stock value**.
 4. If the company has more than one warehouse, choose one in the **All warehouses** field. Then the figures are for that warehouse only.
 
 **Stock** shows only the products whose stock is not zero (and those below zero). If you want to see the ones without stock too, click **Columns & filters** and untick **Only with stock**.
 
 What the colors and labels mean:
-- A red figure with a minus means more was sold than there was. The stock comes back when the goods arrive. See [It says "Not enough in stock". What do I do?](../nema-zaliha/).
+- A red figure with a minus means more was sold than there was. The stock comes back when the goods arrive. See [It says “Not enough in stock”. What do I do?](../nema-zaliha/).
 - **Below minimum** next to the name means the stock is below the product's minimum stock.
-- "in transit" means some of the goods are on their way between two warehouses. That part cannot be sold until it is received.
+- “in transit” means some of the goods are on their way between two warehouses. That part cannot be sold until it is received.
 
 ## One product
 1. In **Products**, click the product.

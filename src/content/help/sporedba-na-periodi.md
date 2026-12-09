@@ -2,7 +2,7 @@
 title: Како да споредам два периода, на пример овој и минатиот месец?
 topic: reports
 screens: [reports.compare]
-module: null
+module: analysis
 top: false
 related: [izveshtaj-po-period, izveshtaj-kupuvachi, izveshtaj-proizvodi]
 ---
@@ -18,7 +18,7 @@ related: [izveshtaj-po-period, izveshtaj-kupuvachi, izveshtaj-proizvodi]
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/1000"><img src="/help-img/reports-sporedba.webp" alt="Споредба на два периода" width="1280" height="1000" loading="lazy" decoding="async"><span class="shot-ring" style="left:62.44%;top:24.70%;width:7.64%;height:3.40%"></span><span class="shot-tag is-above is-left" style="bottom:75.30%;right:33.74%">Кликнете тука</span></span><figcaption>Споредба на два периода</figcaption></figure>
 
 
-4. Табелата ги покажува **Промет** (без и со ДДВ), **Добивка**, **Маржа** и **Документи** — за **Период А**, за **Период Б** и **Промена** во проценти. Кај маржата промената е во процентни поени (п.п.).
+4. Табелата ги покажува **Промет** (без и со ДДВ), **Добивка**, **Маржа** и **Документи**: за **Период А**, за **Период Б** и **Промена** во проценти. Кај маржата промената е во процентни поени (п.п.).
 5. Под табелата, во **Купувачи** и **Производи**, се тие што **Најмногу пораснале** и **Најмногу паднале** меѓу двата периода.
 6. Ако сакате само дел, изберете **Купувач**, **Производ**, **Категорија**, **Бренд** или **Магацин**.
 7. **Извези во Excel** ја зема истата споредба.

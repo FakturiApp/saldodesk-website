@@ -11,11 +11,11 @@ export const TASKS: Task[] = [
       en: 'An invoice in a minute. Stock and the customer’s debt update by themselves.',
     },
     steps: [
-      { mk: 'На „Почетна“ кликнете „Нова фактура“.', en: 'On "Home", click "New invoice".' },
+      { mk: 'На „Почетна“ кликнете „Нова фактура“.', en: 'On “Home”, click “New invoice”.' },
       { mk: 'Изберете го купувачот.', en: 'Choose the customer.' },
       { mk: 'Внесете производ. Цената и залихата се појавуваат сами.', en: 'Enter a product. The price and stock appear by themselves.' },
       { mk: 'Внесете ја количината.', en: 'Enter the quantity.' },
-      { mk: 'Кликнете „Издади“. Фактурата добива број.', en: 'Click "Issue". The invoice gets its number.' },
+      { mk: 'Кликнете „Издади“. Фактурата добива број.', en: 'Click “Issue”. The invoice gets its number.' },
     ],
     help: ['napravi-faktura', 'nacrt-ili-izdadena', 'pechati-faktura'],
   },

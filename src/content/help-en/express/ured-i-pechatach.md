@@ -25,13 +25,15 @@ Tap **Done**. The till goes back to where you opened the screen from, for exampl
 If the device has not chosen its own printer, it prints on the default one: **Settings**, the **Devices and printers** section, **Fiscal printer**.
 
 ## Add a fiscal printer
+The owner adds the fiscal printers. The manager does not have the **Add a fiscal printer** button: the till says that the owner adds and sets up the fiscal printers.
+
 1. Tap **Add a fiscal printer** (in **This device** if there is no printer at all, or in **Settings**, the **Devices and printers** section).
 2. Choose **A real printer** or **Simulator to try**.
 3. Enter a **Name**, for example Till 1.
 4. For a real printer, in **Where it is plugged in** enter the port on this computer, for example COM3.
 5. Tap **Add**.
 
-The till reads the printer's settings at once. If it fails, the printer is still added, and the till tells you to check that it is on.
+The till reads the printer's settings at once. If it fails, the printer is still added. The window stays open and says why, and tells you to check that it is on. Tap **OK**.
 
 A printer plugged into another computer is connected by the installer. The simulator prints nothing and reports nothing: it is only for trying out the till.
 

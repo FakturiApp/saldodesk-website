@@ -11,7 +11,7 @@ related: [storno-ili-ko, povratnica, pechati-faktura]
 An export invoice is a sale to a foreign customer, in a foreign currency (e.g. EUR). The goods leave stock just as with an ordinary invoice.
 
 1. At the top, click **Documents**, then **Sales**.
-2. Click **Export invoice**, then the blue "+" button at the end of the row of document types.
+2. Click **Export invoice**, then the blue “+” button at the end of the row of document types.
 3. In **Customer**, pick the foreign customer. **Currency** is filled in from the partner. If it is empty, enter it (e.g. EUR).
 4. If needed, change the **Due date**, **Date of supply** and **Delivery date**.
 5. Enter the products, the quantity and the price. The price is in the invoice's currency, not in denars. **VAT** on each line is 0 %; change it only if needed.
@@ -23,7 +23,7 @@ An export invoice is a sale to a foreign customer, in a foreign currency (e.g. E
 8. In **Rate (provisional)**, enter how many denars one unit of the currency is worth (e.g. 61,5 for 1 EUR). Click **Issue**.
 The invoice gets a number, and the goods leave stock. The customer's debt is kept in the invoice's currency, and payments are entered in that currency, with a rate.
 
-The invoice says "At UJP: 510 …" and that the app does not send this type yet. For now the customer gets it printed. See [How do I print the invoice?](../pechati-faktura/).
+The invoice says “At UJP: 510 …” and that the app does not send this type yet. For now the customer gets it printed. See [How do I print the invoice?](../pechati-faktura/).
 
 > **Important**
 > An issued export invoice can no longer be changed: only the draft has **Edit**. Until it is locked, you cancel a wrong export invoice with **Cancel**.

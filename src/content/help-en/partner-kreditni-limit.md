@@ -22,8 +22,8 @@ The **Finance** section is visible only to an account with the **View payments &
 
 ## What happens on the invoice
 When you make an **Invoice / Dispatch note** or a **Dispatch note** for that customer, the app adds up their debt and the new document:
-- When the total gets close to the limit, it says "The customer is getting close to the credit limit".
-- When it goes over, it says "The customer is over the credit limit", together with the limit, the current debt, the debt with this document and how much it is over the limit.
+- When the total gets close to the limit, it says “The customer is getting close to the credit limit”.
+- When it goes over, it says “The customer is over the credit limit”, together with the limit, the current debt, the debt with this document and how much it is over the limit.
 
 The warning is at the top, right below the customer and the date, above the lines.
 
@@ -34,7 +34,7 @@ While there is room, above the total it quietly shows **Up to the limit** and ho
 Without blocking ticked, this is only a warning. The document can be issued.
 
 ## When blocking is ticked
-If the customer is over the limit, after **Issue** it says "The customer is over the credit limit: the document won't be issued until they pay". The document stays a draft. Nothing is lost.
+If the customer is over the limit, after **Issue** it says “The customer is over the credit limit: the document won't be issued until they pay”. The document stays a draft. Nothing is lost.
 
 The same goes when you change the customer with **Edit** on an invoice or dispatch note that is already issued. If the new customer is over the limit, the change is not saved and the document stays on the old customer.
 
@@ -43,12 +43,12 @@ Blocking applies to invoices, dispatch notes and export invoices. On an export i
 When the customer pays, or when the limit on the card is raised, open the draft and click **Issue** again.
 
 > **Important**
-> Blocking works only if the company has the "Finance / Banking" module. Without it, only the warning remains and the invoice is issued.
+> Blocking works only if the company has the “Finance / Banking” module. Without it, only the warning remains and the invoice is issued.
 
 ## When exactly it warns
-"Getting close" shows up when the debt reaches 80 % of the limit. You change that percentage in **Settings** → **Company**, in **Credit-limit warning (%)**.
+“Getting close” shows up when the debt reaches 80 % of the limit. You change that percentage in **Settings** → **Company**, in **Credit-limit warning (%)**.
 
 Each user chooses how to see the warning: in **My profile** → **Windows and cards**, under **Credit limit reached**, choose **A bar at the top**, **A window to confirm** (asks before the document is saved) or **Nothing**.
 
 ## A salesperson without the finance permission
-An account without the **View payments & debt** permission sees neither the debt nor the amount of the limit. On the card and on the invoice it sees only whether the customer may buy on credit: "Has a limit: … left", "The limit is reached" or "Blocked".
+An account without the **View payments & debt** permission sees neither the debt nor the amount of the limit. On the card and on the invoice it sees only whether the customer may buy on credit: “Has a limit: … left”, “The limit is reached” or “Blocked”.

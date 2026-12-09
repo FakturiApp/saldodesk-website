@@ -11,11 +11,11 @@ export const TASKS: Task[] = [
       en: 'One bank statement, one line per partner. Invoices close by themselves.',
     },
     steps: [
-      { mk: 'Во „Плаќања“ кликнете „Внеси извод“.', en: 'In "Payments", click "Enter a statement".' },
+      { mk: 'Во „Плаќања“ кликнете „Внеси извод“.', en: 'In “Payments”, click “Enter a statement”.' },
       { mk: 'Внесете го бројот на изводот.', en: 'Enter the statement number.' },
       { mk: 'Изберете партнер и внесете износ.', en: 'Choose the partner and enter the amount.' },
       { mk: 'Видете кои фактури се затвораат.', en: 'See which invoices it closes.' },
-      { mk: 'Кликнете „Зачувај“.', en: 'Click "Save".' },
+      { mk: 'Кликнете „Зачувај“.', en: 'Click “Save”.' },
     ],
     help: ['vnesi-izvod', 'vnesi-plakjanje', 'avans-od-kupuvach'],
   },

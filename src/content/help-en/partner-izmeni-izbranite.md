@@ -25,7 +25,7 @@ With **Change the selected** you change one field on many partners at once. For 
 - A partner always has at least one role. If you take away someone's only role, that partner stays as it is and is listed with the reason. The others are changed.
 - If someone changes one of the selected partners in the meantime, **Save** saves nothing and asks for **Show** again.
 - You can change at most 1.000 partners at once.
-- Every changed partner has the change on its **History** tab: "Changed (several at once)", with the old and the new value.
+- Every changed partner has the change on its **History** tab: “Changed (several at once)”, with the old and the new value.
 - If you made a mistake, tick the same partners and change the value back the same way.
 
 Only an account with the **Manage** right (group **Partners & products**) has **Change the selected**. If you do not have it, ask the administrator.

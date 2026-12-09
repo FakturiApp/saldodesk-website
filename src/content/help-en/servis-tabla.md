@@ -24,7 +24,7 @@ Click a tile to see exactly the tickets it counts.
 ## Workshop
 Each column is one status: **Received**, **Diagnosing**, **Awaiting approval**, **Approved**, **Awaiting parts**, **In repair** and **Ready**. Click a card to open the ticket.
 
-The card says how many days are left until the legal deadline ("29 days left"). Five days before the deadline, the label turns red. When the deadline passes, it says "deadline missed" and by how many days.
+The card says how many days are left until the legal deadline (“29 days left”). Five days before the deadline, the label turns red. When the deadline passes, it says “deadline missed” and by how many days.
 
 The last column, **Awaiting pickup (unrepaired)**, appears when there are devices that ended as **Unrepairable** or **Cancelled** and the client has not picked them up yet (see [The client cancelled or the device cannot be repaired. What do I do?](../servis-otkazano/)).
 

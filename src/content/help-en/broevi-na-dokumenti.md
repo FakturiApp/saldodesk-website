@@ -15,10 +15,10 @@ How the number looks is changed in **Settings** → **Company**, at the very bot
 1. At the top right, click your name, then **Settings**.
 2. Go to the very bottom, to **Document names and numbers**.
 3. **How the number looks** holds the parts of the number: **Number** and **Year** are always there. Pick a sign between them: -, /, a dot, a space or nothing.
-4. For a prefix (for example FAK-15/2026), click **Add a part** and pick **Prefix**. Each document type gets its own standard code. With the "Warehouse management" module there is also **Warehouse code** (for example M1-15/2026); you write the code on each warehouse. See [How do I add a new warehouse?](../magacini/).
+4. For a prefix (for example FAK-15/2026), click **Add a part** and pick **Prefix**. Each document type gets its own standard code. With the “Warehouse management” module there is also **Warehouse code** (for example M1-15/2026); you write the code on each warehouse. See [How do I add a new warehouse?](../magacini/).
 5. In **Year format**, pick 2026 or 26.
 6. In **Leading zeros**, pick whether the number is 15, 015, 0015…
-7. Under them it says "Example": that is how the next number will look.
+7. Under them it says “Example”: that is how the next number will look.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/640"><img src="/help-img/en/settings-numeracija.webp" alt="How document numbers look" width="1280" height="640" loading="lazy" decoding="async"><span class="shot-ring" style="left:31.95%;top:47.57%;width:8.99%;height:5.94%"></span><span class="shot-tag is-above is-right" style="bottom:52.43%;left:36.45%">Click here</span></span><figcaption>How document numbers look</figcaption></figure>
 

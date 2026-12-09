@@ -10,18 +10,18 @@ related: [najdi-dokument, sporedi, pochetna-plochki]
 At the top left, next to the SaldoDesk logo, is the **Search** field. From it you search for partners, products, documents and everything else, from any page.
 
 1. Click in the **Search** field (or press Ctrl and K).
-2. Type part of the name, a number, code, barcode, phone or city. For example "bitola" or "invoice 7". A product is also found by its alternate barcodes.
+2. Type part of the name, a number, code, barcode, phone or city. For example “bitola” or “invoice 7”. A product is also found by its alternate barcodes.
 3. The results appear right away, in groups: **Partners**, **Products**, **Documents** and the others.
 4. Click a result to open it.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/en/general-prebaruvanje.webp" alt="The results below the Search field" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:16.68%;top:2.17%;width:18.75%;height:4.72%"></span><span class="shot-tag is-below is-right" style="top:6.89%;left:26.06%">Click here</span></span><figcaption>The results below the Search field</figcaption></figure>
 
-Below each result it says where it was found, for example "Found in: City".
+Below each result it says where it was found, for example “Found in: City”.
 
 ## You don't have to type it exactly
-- You can type in Latin letters: "kopir centar" finds "Kopir Centar" written in Cyrillic.
-- A small typo doesn't matter. If there is no exact match, at the top it says "No exact match for …" and the results for the closest word are shown.
-- Several words are searched together: "komerc bitola" finds the partner with both words.
+- You can type in Latin letters: “kopir centar” finds “Kopir Centar” written in Cyrillic.
+- A small typo doesn't matter. If there is no exact match, at the top it says “No exact match for …” and the results for the closest word are shown.
+- Several words are searched together: “komerc bitola” finds the partner with both words.
 
 ## Full search
 If there are many results, press Enter or click **Show all** next to the group. The **Search** page opens. There:

@@ -25,7 +25,7 @@ The service settings are in **Service**: click the gear button (**Settings**) to
 A higher threshold, or an empty field (no threshold), can be saved only by an account with the **Generate documents** permission. Anyone can set a lower threshold.
 
 > **Important**
-> A change to **Holding period (days)**, **Days to answer** and **Days to resolve** applies only to new intakes and complaints. A deadline already promised to a client does not move. **Extension (days)** also applies to open complaints: the number in the settings at the moment you click the complaint's extend button is used (the button shows that number, e.g. "Extend +8 days").
+> A change to **Holding period (days)**, **Days to answer** and **Days to resolve** applies only to new intakes and complaints. A deadline already promised to a client does not move. **Extension (days)** also applies to open complaints: the number in the settings at the moment you click the complaint's extend button is used (the button shows that number, e.g. “Extend +8 days”).
 
 ## Device categories
 Click **Device categories** and tick which categories from **Products** are offered in **Device type** at intake. If you tick none, all are offered. Click **Save**.
@@ -33,7 +33,7 @@ Click **Device categories** and tick which categories from **Products** are offe
 For a new category, click **Manage the categories in Products**.
 
 ## Your own fields
-**Machine fields** are for data that stays on the machine for good. **Intake fields** are for each visit, for example "Urgency".
+**Machine fields** are for data that stays on the machine for good. **Intake fields** are for each visit, for example “Urgency”.
 1. Click **Machine fields** or **Intake fields**.
 2. Enter the **Field name** and choose the **Type**. For a list type, write the choices in **Values (comma separated)**.
 3. If the field must be filled in, tick **Required**.

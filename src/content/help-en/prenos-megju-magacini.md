@@ -8,7 +8,7 @@ related: [magacini, barania-od-magacin, popis, trebovanje-nivelacija-otpis]
 ---
 <!-- English translation of src/content/help/prenos-megju-magacini.md. Translate again when that file changes. -->
 
-Goods are moved between warehouses with a **Transfer**, in two steps: **Dispatch** when the goods leave and **Receive** when they arrive. While they travel, the goods are "in transit": they are still yours, but they can't be sold. The cost value of the goods doesn't change in the transfer.
+Goods are moved between warehouses with a **Transfer**, in two steps: **Dispatch** when the goods leave and **Receive** when they arrive. While they travel, the goods are “in transit”: they are still yours, but they can't be sold. The cost value of the goods doesn't change in the transfer.
 
 If **A transfer lands in the destination immediately** is turned on in **Settings** → **Company**, the **Receive** step isn't there: after **Dispatch**, the transfer is **Received** right away.
 
@@ -16,7 +16,7 @@ You can also make a transfer from a request from another warehouse. See [How do 
 
 ## Dispatch
 1. At the top, click **Documents**, then **Internal**.
-2. Click **Transfer**, then the blue "+" button. **New transfer** opens.
+2. Click **Transfer**, then the blue “+” button. **New transfer** opens.
 3. In **From warehouse**, choose where the goods leave from, and in **To warehouse**, where they go.
 4. In the **Product** field, choose the product, and in **Qty**, enter how much you are sending. Below the product it says how much there is in the warehouse it leaves from.
 5. If the product has serial numbers, choose which pieces travel.
@@ -36,4 +36,4 @@ The goods are in the new warehouse, and the transfer shows **Received**. If less
 The transfer has **Edit** and **Cancel**. **Cancel** returns all the goods to the warehouse they left from.
 
 ## Only one warehouse
-For a transfer you need at least two warehouses. If the company has only one, **New transfer** says that a transfer needs a second warehouse. A second warehouse can be added only with the "Warehouse operations" module. See [How do I add a new warehouse?](../magacini/).
+For a transfer you need at least two warehouses. If the company has only one, **New transfer** says that a transfer needs a second warehouse. A second warehouse can be added only with the “Warehouse operations” module. See [How do I add a new warehouse?](../magacini/).

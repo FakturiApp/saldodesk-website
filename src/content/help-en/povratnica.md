@@ -29,7 +29,7 @@ The return note is issued right away. Under **Linked documents** you see the cre
 
 You send that credit note to UJP (the Public Revenue Office) like any other: open it and click **Sign & send (UJP)**. See [How do I send an invoice to UJP?](../e-faktura-ujp/).
 
-You can also start a return note from **Documents**: **Credit notes**, then **Return note** and the blue "+" button. In **Original invoice**, search for the invoice by number or by customer.
+You can also start a return note from **Documents**: **Credit notes**, then **Return note** and the blue “+” button. In **Original invoice**, search for the invoice by number or by customer.
 
 ## Stornoed or rejected invoice
 - If the invoice has been stornoed, the return note is only for the goods, without a credit note. The storno already returned the money.
@@ -38,7 +38,7 @@ You can also start a return note from **Documents**: **Credit notes**, then **Re
 ## Wrong return note
 Open it and click **Cancel**. Everything goes back to how it was before it: the goods leave stock again, and the credit note and the write-off are cancelled. If the returned goods have already been sold or moved, the app doesn't allow it and tells you why.
 
-If the credit note from the return note has already been sent to UJP, the return note can't be cancelled. The app says "The automatic credit note is already at UJP: correct it with a debit note". Then make a debit note. See [The customer has to pay extra. How do I make a debit note?](../knizno-zadolzhuvanje/).
+If the credit note from the return note has already been sent to UJP, the return note can't be cancelled. The app says “The automatic credit note is already at UJP: correct it with a debit note”. Then make a debit note. See [The customer has to pay extra. How do I make a debit note?](../knizno-zadolzhuvanje/).
 
 > **Important**
 > A return note is for goods that really come back. If the customer returns nothing but should pay less, make a credit note. See [Storno or credit note: when to use which?](../storno-ili-ko/).

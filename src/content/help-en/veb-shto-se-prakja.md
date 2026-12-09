@@ -36,7 +36,7 @@ A change goes to the web by itself, usually in less than a minute: when you save
 - A new product with **Show on web** is created in the store as a draft. You publish it, once you have added a description and pictures.
 - If you untick **Show on web**, or the product is no longer **Active**, the product goes to the store's trash. If you tick it again, the same product comes back from the trash; if the trash has already been emptied, it is created again, as a draft.
 - Categories and brands are never deleted from the store.
-- A product without a **Selling price** goes without a price. The app does not send 0,00. It is counted in "Products without a price".
+- A product without a **Selling price** goes without a price. The app does not send 0,00. It is counted in “Products without a price”.
 - A service goes without stock.
 
 > **Important**

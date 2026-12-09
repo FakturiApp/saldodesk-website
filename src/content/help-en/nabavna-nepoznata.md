@@ -1,5 +1,5 @@
 ---
-title: What does "unknown" instead of a cost mean?
+title: What does “unknown” instead of a cost mean?
 topic: documents
 screens: [documents.view.receipt, documents.new.receipt, documents.new.receipt_invoice, reports.period, reports.products]
 module: null
@@ -8,7 +8,7 @@ related: [vnesi-priemnica, faktura-od-dobavuvach]
 ---
 <!-- English translation of src/content/help/nabavna-nepoznata.md. Translate again when that file changes. -->
 
-If you leave the **Cost** field empty on a goods receipt, the goods receipt is still issued and the goods go into stock. Instead of a price, the line says "unknown" in red.
+If you leave the **Cost** field empty on a goods receipt, the goods receipt is still issued and the goods go into stock. Instead of a price, the line says “unknown” in red.
 This means:
 
 - The goods can be sold right away.

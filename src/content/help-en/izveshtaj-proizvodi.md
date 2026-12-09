@@ -25,7 +25,7 @@ What the rows mean:
 - **Quantity** is what was sold minus what came back with a return note.
 - The **service** tag means the product is a service, so it has no cost.
 - **Free-text lines** are lines written without a product.
-- Under the buttons it may say "Document rounding". With it, the total is the same as in **By period**.
+- Under the buttons it may say “Document rounding”. With it, the total is the same as in **By period**.
 
 ## Received
 1. In **Products**, click **Received**.

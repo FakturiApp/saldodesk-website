@@ -30,7 +30,7 @@ For example: all toners from one brand go up 5 %. You don't have to change them 
 
 8. If it's all right, click **Save**. The button says how many products will change.
 
-The prices are without VAT. With **By a percentage** and **By an amount**, the new price is rounded to two decimals. A price made from a price with VAT (**With VAT to whole denars** and both markups) is kept with four decimals, so the price with VAT stays whole. With **By a percentage** and **By an amount**, a product that doesn't have that price isn't changed, and the list says "no price: not changed". With **A new price**, such a product gets the new price too.
+The prices are without VAT. With **By a percentage** and **By an amount**, the new price is rounded to two decimals. A price made from a price with VAT (**With VAT to whole denars** and both markups) is kept with four decimals, so the price with VAT stays whole. With **By a percentage** and **By an amount**, a product that doesn't have that price isn't changed, and the list says “no price: not changed”. With **A new price**, such a product gets the new price too.
 
 Every change is recorded on the product itself, in the **Changes** tab.
 

@@ -23,7 +23,7 @@ These are the slow sellers: they have stock, but they have not sold for a certai
 
 In the table, **Last sold** is the date the product was last sold. **Days unsold** is how many days have passed since then.
 
-## What "has not sold" means
+## What “has not sold” means
 - A sale is an invoice, an export invoice or a printed fiscal receipt.
 - A product that has never sold is counted from the day it arrived. That is why a new product is not slow.
 

@@ -32,7 +32,7 @@ The new product's card opens. It can now be used on documents.
 You do not enter the cost here. It is calculated by itself from the goods receipts. See [Selling, dealer and cost price: which is which?](../ceni-na-proizvod/).
 
 ## Further down the form
-Below the prices there are sections that open with a click: **Other** (weight, warranty, extra barcodes, a note; tags and the picture are there only with the "Warehouse management" module), **Declaration** (for the declaration label) and, if it is there, **Purchasing** (minimum stock and default supplier). Fill them in only if you need them.
+Below the prices there are sections that open with a click: **Other** (weight, warranty, extra barcodes, a note; tags and the picture are there only with the “Warehouse management” module), **Declaration** (for the declaration label) and, if it is there, **Purchasing** (minimum stock and default supplier). Fill them in only if you need them.
 
 ## The same product in several variants
 Open an existing product and click **Duplicate** at the top. A new product opens with the same details. The **Code** and barcodes are empty, because they must be new. Change what you need and click **Save**.
@@ -41,4 +41,4 @@ Open an existing product and click **Duplicate** at the top. A new product opens
 If the product is not there on a goods receipt, type the name in the product field and click **Create new** under it. A small window opens with **Name**, **Code** and **VAT**. Click **Create**, and the product goes onto the line right away. Fill it in later (price, category…) in **Products**.
 
 > **Important**
-> Two products cannot have the same code or the same barcode. If under **Code** or **Barcode** it says "A product with … already exists", that product has already been entered. Click its name next to the message and use it instead of making a new one.
+> Two products cannot have the same code or the same barcode. If under **Code** or **Barcode** it says “A product with … already exists”, that product has already been entered. Click its name next to the message and use it instead of making a new one.

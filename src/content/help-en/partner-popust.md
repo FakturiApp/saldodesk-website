@@ -23,12 +23,12 @@ The agreed discount is entered once, on the customer. After that it is offered b
 ## Several rules
 A customer can have several rules, for example 10 % on everything and 15 % on one brand.
 - A rule for a category or brand also applies to all their subcategories and sub-brands.
-- When several rules apply to one product, the narrowest one wins: the one deepest in its category or brand. For example, if "Toners" is a subcategory of "Consumables", for a toner 15 % on "Toners" comes before 10 % on "Consumables". The **Everything** rule applies only if no other one fits.
+- When several rules apply to one product, the narrowest one wins: the one deepest in its category or brand. For example, if “Toners” is a subcategory of “Consumables”, for a toner 15 % on “Toners” comes before 10 % on “Consumables”. The **Everything** rule applies only if no other one fits.
 - Only between rules on the same level does the order decide: the first one from the top wins. You change the order with the arrows ↑ and ↓ in the **Priority** column.
 
 A rule is deleted with **Delete** in its row. The discount is then no longer offered.
 
 ## On the invoice
-When you choose a product on a new invoice for that customer, **Disc.** fills in by itself. You can change the percentage by hand, on that line only. A fixed amount shows by itself below **Disc.**, as "−amount ✕", and is removed with ✕. If you want to change it, click "%" next to the field: the amount goes into the field and can be changed. See [How do I make and issue an invoice?](../napravi-faktura/).
+When you choose a product on a new invoice for that customer, **Disc.** fills in by itself. You can change the percentage by hand, on that line only. A fixed amount shows by itself below **Disc.**, as “−amount ✕”, and is removed with ✕. If you want to change it, click “%” next to the field: the amount goes into the field and can be changed. See [How do I make and issue an invoice?](../napravi-faktura/).
 
 The discount is offered only on sales. It is not offered on purchasing (goods receipt, incoming invoice), where the price from the supplier's invoice applies, nor on an export invoice.

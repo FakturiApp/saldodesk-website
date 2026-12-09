@@ -13,7 +13,7 @@ const lang = Astro.params.lang as Lang
 const page = Astro.params.page as 'uslovi' | 'privatnost'
 const t = useT(lang)
 ---
-<Base lang={lang} page={page} title={t(`page.${page}`)}>
+<Base lang={lang} page={page} title={t(`page.${page}`)} description={t(`desc.${page}`)}>
   <section class="wrap py-20">
     <h1 class="text-[2.4rem] md:text-[3.5rem]">{t(`page.${page}`)}</h1>
     <p class="mt-6"><Todo lang={lang}>{t('legal.todo')}</Todo></p>

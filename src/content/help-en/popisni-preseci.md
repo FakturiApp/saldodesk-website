@@ -19,7 +19,7 @@ The answer is in **Stock snapshots**. A snapshot is the stock recorded on a give
 4. The table has every product that had stock: **Warehouse**, **Quantity**, **Unit cost** and **Value**. At the top right is the **Total value** of all the stock that day. **Unit cost**, **Value** and **Total value** are visible only to an account with the **Costs & margins** permission.
 5. For the table in Excel, click **Excel**.
 
-If there is no snapshot yet, the screen says "No snapshots yet. The first one is taken at the end of the month." There is no table yet, but **Take a snapshot** is there: you can take the first snapshot right away (see below) or wait for the end of the month.
+If there is no snapshot yet, the screen says “No snapshots yet. The first one is taken at the end of the month.” There is no table yet, but **Take a snapshot** is there: you can take the first snapshot right away (see below) or wait for the end of the month.
 
 ## A snapshot on another day
 Sometimes you need a snapshot on the day of the stocktake, not at the end of the month. You can also take the snapshot later, for a day that has already passed.

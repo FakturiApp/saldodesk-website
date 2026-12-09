@@ -9,17 +9,17 @@ related: [tovaren-list, podesuvanja-prevoz]
 ---
 <!-- English translation of src/content/help/paten-nalog.md. Translate again when that file changes. -->
 
-The travel order is the official form "Travel order for the transport of goods". The app draws the whole form on a plain A4 sheet, in landscape.
+The travel order is the official form “Travel order for the transport of goods”. The app draws the whole form on a plain A4 sheet, in landscape.
 
 1. At the top, click **Documents**, then **Transport**.
 2. Click **+ New travel order**.
-3. The company, head office, place, today's date and "own needs" are already filled in. Any field can be changed.
+3. The company, head office, place, today's date and “own needs” are already filled in. Any field can be changed.
 4. In **Driver**, choose a driver from the list or type another name.
 5. For the first **Vehicle**, choose a vehicle from the list: the type, make, registration number and load capacity fill in. Any field can be overwritten. The second vehicle (for example a trailer) is optional.
-6. In **Route**, write the route, for example "Skopje Shtip".
+6. In **Route**, write the route, for example “Skopje Shtip”.
 7. Click **Save**.
 
-The order gets a number based on the day in **Date of issue**: 01.11.2026 is "0111/26", the second one on the same day is "0111-2/26".
+The order gets a number based on the day in **Date of issue**: 01.11.2026 is “0111/26”, the second one on the same day is “0111-2/26”.
 
 ## Printing
 1. On the saved order, click **Print**. A new tab opens with the form.

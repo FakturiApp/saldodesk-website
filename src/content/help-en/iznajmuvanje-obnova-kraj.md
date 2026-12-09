@@ -8,7 +8,7 @@ related: [iznajmuvanje-vrati-mashina, iznajmuvanje-povekje-mashini]
 ---
 <!-- English translation of src/content/help/iznajmuvanje-obnova-kraj.md. Translate again when that file changes. -->
 
-The contract is valid until its end. In **Rentals** → **Contracts**, the **Validity** column says "Active", "Expiring" (less than 6 months left until the end), "Expired" or "Archived".
+The contract is valid until its end. In **Rentals** → **Contracts**, the **Validity** column says “Active”, “Expiring” (less than 6 months left until the end), “Expired” or “Archived”.
 
 A contract with **Auto-renew** (the ♻ sign) extends itself by 12 months at each end and does not expire.
 
@@ -29,7 +29,7 @@ In **Contract terms**, in the **Edit** section, you change the **End**, **Auto-r
 
 ## End of the rental
 - When the machine comes back, click **Return** next to it. See [The customer is returning the machine. What do I do?](../iznajmuvanje-vrati-mashina/). The contract ends with the last machine returned.
-- After the contract's end, the months are no longer invoiced ("the contract has expired"), but the machine stays in **Machines** until you return it.
+- After the contract's end, the months are no longer invoiced (“the contract has expired”), but the machine stays in **Machines** until you return it.
 
 > **Important**
 > **Archive** only hides the contract: nothing goes back into stock and nothing is charged, and the machines stay in **Machines**, with no contract. If the machine is coming back to you, use **Return**. An archived contract is brought back with **Restore from archive**.

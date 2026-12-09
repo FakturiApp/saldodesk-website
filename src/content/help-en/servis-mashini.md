@@ -23,10 +23,10 @@ At the top you see the type, brand, model, serial number and client. Under **Ser
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/760"><img src="/help-img/en/service-mashina.webp" alt="The machine's card and its visits" width="1280" height="760" loading="lazy" decoding="async"><span class="shot-ring" style="left:1.88%;top:61.09%;width:70.00%;height:28.75%"></span><span class="shot-tag is-above is-right" style="bottom:38.91%;left:36.88%">Click here</span></span><figcaption>The machine's card and its visits</figcaption></figure>
 
 - **Edit**: changes the type, brand, model, serial number, our number, the default accessories and the note, and **Client** (who has the machine).
-- A machine moves to another client only when it has no open ticket. The old tickets stay with the previous client. Every change shows on the card, under **Change of client**: "Moved from … to …", with the date.
+- A machine moves to another client only when it has no open ticket. The old tickets stay with the previous client. Every change shows on the card, under **Change of client**: “Moved from … to …”, with the date.
 - **Archive machine**: the machine is no longer offered at intake and goes to **Archived**. **Restore from archive** brings it back.
 - **Sold by us**: shows if the machine was linked to one of your sales at intake.
-- **Parts for this machine**: click **Choose the model** and choose the model. From then on, the parts for that model in **Products** open from here. This section shows only with the "Warehouse management" module. See [How do I mark which machines a toner or part is for?](../kompatibilnost-modeli/).
+- **Parts for this machine**: click **Choose the model** and choose the model. From then on, the parts for that model in **Products** open from here. This section shows only with the “Warehouse management” module. See [How do I mark which machines a toner or part is for?](../kompatibilnost-modeli/).
 
 ## QR sticker
 1. On the card, click **Sticker**.

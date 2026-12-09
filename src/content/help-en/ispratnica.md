@@ -11,7 +11,7 @@ related: [faktura-od-ispratnica, nema-zaliha, napravi-faktura]
 You write a dispatch note when the goods leave for the customer before the invoice. The goods leave stock right away, and you make the invoice later, from the dispatch note.
 
 1. At the top, click **Documents**, then **Sales**.
-2. Click **Dispatch note**, then the blue "+" button at the end of the row of document types.
+2. Click **Dispatch note**, then the blue “+” button at the end of the row of document types.
 3. **New document** opens with **Dispatch note** selected. In **Customer**, pick the customer. **Date** is the delivery date, the day the goods leave. The same date also goes on the invoice made from the dispatch note.
 4. If the company has more than one warehouse, pick in **Warehouse** which one the goods leave from.
 5. In **Product**, pick the product. In **Qty**, enter the quantity. **Price** fills in by itself. The customer pays by the invoice, not by the dispatch note.
@@ -20,7 +20,7 @@ You write a dispatch note when the goods leave for the customer before the invoi
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/en/sell-ispratnica-izdadi.webp" alt="A filled-in dispatch note and the Issue button" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:90.41%;top:92.51%;width:4.98%;height:4.00%"></span><span class="shot-tag is-above is-left" style="bottom:7.49%;right:7.10%">Click here</span></span><figcaption>A filled-in dispatch note and the Issue button</figcaption></figure>
 
-The dispatch note gets a number, and the goods leave stock. If "Not enough in stock" opens after **Issue**, see [It says "Not enough in stock". What do I do?](../nema-zaliha/).
+The dispatch note gets a number, and the goods leave stock. If “Not enough in stock” opens after **Issue**, see [It says “Not enough in stock”. What do I do?](../nema-zaliha/).
 
 If you are not done yet, click **Save draft** instead of **Issue**.
 

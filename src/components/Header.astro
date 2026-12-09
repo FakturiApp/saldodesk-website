@@ -35,12 +35,12 @@ const moon = '<path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z"/>'
 
     <div class="ml-auto flex items-center gap-1.5">
       <div class="hidden lg:block"><LangSwitch lang={lang} page={page} subpath={subpath} /></div>
-      <button type="button" data-theme-toggle class="hidden h-10 w-10 shrink-0 place-items-center rounded-full text-mut hover:bg-surface-2 hover:text-tx lg:grid"
+      <button type="button" data-theme-toggle class="hidden h-11 w-11 shrink-0 place-items-center rounded-full text-mut hover:bg-surface-2 hover:text-tx lg:grid"
               data-label-light={t('theme.toLight')} data-label-dark={t('theme.toDark')} aria-label={t('theme.toLight')} title={t('theme.toLight')}>
         <svg class="theme-sun h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" set:html={sun} />
         <svg class="theme-moon h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={moon} />
       </button>
-      <a href={loginUrl(lang)} class="hidden whitespace-nowrap rounded-full px-3 py-2 text-[0.9375rem] font-semibold text-tx hover:bg-surface-2 lg:inline-block xl:px-3.5">{t('cta.login')}</a>
+      <a href={loginUrl(lang)} class="hidden min-h-11 items-center whitespace-nowrap rounded-full px-3 py-2 text-[0.9375rem] font-semibold text-tx hover:bg-surface-2 lg:inline-flex xl:px-3.5">{t('cta.login')}</a>
       <!-- On a phone the call to try it lives in the bar at the bottom (MobileCta). -->
       <a href={trialHref} class="pill pill-accent pill-sm hidden sm:inline-flex" data-event="cta_trial_click" data-section="header">
         <span>{t('cta.trial')}</span><span class="pill-arrow"><Arrow /></span>

@@ -35,6 +35,6 @@ Tick **Compare with last year**. Next to each row, **Last year** and **Change** 
 - A document in euros or another currency counts in denars, at the rate on the document itself.
 
 ## Cost and profit
-Cost is at the real price. If the supplier's price arrives later, the profit changes on the sales themselves, in their month. See [What does "unknown" instead of a cost mean?](../nabavna-nepoznata/). Services have no cost.
+Cost is at the real price. If the supplier's price arrives later, the profit changes on the sales themselves, in their month. See [What does “unknown” instead of a cost mean?](../nabavna-nepoznata/). Services have no cost.
 
 Only an account with the **Costs & margins** right sees the **Cost**, **Profit** and **Margin** columns. If you do not see them, ask the administrator for the right. The whole **Reports** screen needs the **View reports** right.

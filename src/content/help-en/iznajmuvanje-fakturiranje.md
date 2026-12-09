@@ -28,23 +28,23 @@ The invoices are in **Documents**, with today's date. You check and issue the dr
 ## Contracts in euros
 A contract in a foreign currency (for example EUR) is invoiced in denars, at a rate you enter.
 
-1. When the month has such a contract, the "EUR rate" field appears next to **Calculate** in **Draft** and **Issue**.
+1. When the month has such a contract, the “EUR rate” field appears next to **Calculate** in **Draft** and **Issue**.
 2. Enter the rate, for example 61,5. Without a rate, the month is not calculated.
 3. Click **Calculate**. The contract's prices are converted into denars at that rate.
 
-While the app checks whether the month needs a rate, **Calculate** in **Draft** and **Issue** waits. If the check fails, it says "Could not check whether the month needs an exchange rate, so Draft and Issue wait." Click **Try again**.
+While the app checks whether the month needs a rate, **Calculate** in **Draft** and **Issue** waits. If the check fails, it says “Could not check whether the month needs an exchange rate, so Draft and Issue wait.” Click **Try again**.
 
-Automatic billing has no one to ask for the rate, so it leaves such contracts uninvoiced. Above the table it then says "Waiting for a rate", with the contract numbers. Enter the rate and click **Calculate**. **Invoice** on a single row asks for the rate in the window.
+Automatic billing has no one to ask for the rate, so it leaves such contracts uninvoiced. Above the table it then says “Waiting for a rate”, with the contract numbers. Enter the rate and click **Calculate**. **Invoice** on a single row asks for the rate in the window.
 
 ## Not billed
 Under the buttons, **Not billed** lists every contract that was not calculated, and why:
 
-- "already calculated for this month": the month has already been invoiced. Nothing is invoiced twice.
-- "no reading to close the month": there is no reading yet close to the billing day in the next month. Enter it and click **Calculate** again.
-- "the contract starts later" or "the contract has expired": the month is outside the contract.
-- "the price cannot be calculated: check the contract's rates". There are copies without a price. The app does not invoice 0,00; put a price in the contract's **Edit terms**.
-- "waiting: the month the machine was moved has not been calculated; calculate that month first" or "waiting: an earlier month of this contract has not been calculated; calculate that month first". The machine came from another customer (moved, or rented on a new contract after the old one ended), and an earlier month of the new contract can still be calculated. Calculate that month first, then this one. That way neither the copies nor the rent for it stay uninvoiced.
-- "the copies are already on a later invoice. If that is a mistake, delete its calculation and calculate in order". The month was skipped, and the next one has already been calculated (see Important below). The draft can be deleted (a draft for several machines is deleted as a whole). See [A rental month was billed wrong. How do I bill it again?](../iznajmuvanje-presmetka-odnovo/).
+- “already calculated for this month”: the month has already been invoiced. Nothing is invoiced twice.
+- “no reading to close the month”: there is no reading yet close to the billing day in the next month. Enter it and click **Calculate** again.
+- “the contract starts later” or “the contract has expired”: the month is outside the contract.
+- “the price cannot be calculated: check the contract's rates”. There are copies without a price. The app does not invoice 0,00; put a price in the contract's **Edit terms**.
+- “waiting: the month the machine was moved has not been calculated; calculate that month first” or “waiting: an earlier month of this contract has not been calculated; calculate that month first”. The machine came from another customer (moved, or rented on a new contract after the old one ended), and an earlier month of the new contract can still be calculated. Calculate that month first, then this one. That way neither the copies nor the rent for it stay uninvoiced.
+- “the copies are already on a later invoice. If that is a mistake, delete its calculation and calculate in order”. The month was skipped, and the next one has already been calculated (see Important below). The draft can be deleted (a draft for several machines is deleted as a whole). See [A rental month was billed wrong. How do I bill it again?](../iznajmuvanje-presmetka-odnovo/).
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/760"><img src="/help-img/en/rentals-ne-se-presmetani.webp" alt="The Not billed list after the calculation" width="1280" height="760" loading="lazy" decoding="async"><span class="shot-ring" style="left:1.88%;top:41.35%;width:95.47%;height:26.58%"></span><span class="shot-tag is-above is-right" style="bottom:58.65%;left:49.61%">Click here</span></span><figcaption>The Not billed list after the calculation</figcaption></figure>
 

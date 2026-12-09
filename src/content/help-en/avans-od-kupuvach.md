@@ -25,7 +25,7 @@ An advance is money the partner has paid that does not close any invoice yet. Th
 - On every open invoice of that customer, the **Payments** section says **This partner holds an advance of** and how much. To put it on the invoice, see [How do I use an advance on a new invoice?](../iskoristi-avans/).
 
 ## Advance invoice
-For money the customer paid before the sale, you issue an advance invoice. The app offers it everywhere it says "… den. of advance left without an advance invoice", but it never issues it on its own. See [The customer paid in advance. How do I issue an advance invoice?](../avansna-faktura/).
+For money the customer paid before the sale, you issue an advance invoice. The app offers it everywhere it says “… den. of advance left without an advance invoice”, but it never issues it on its own. See [The customer paid in advance. How do I issue an advance invoice?](../avansna-faktura/).
 
 ## How do I return the advance to the customer
 - From the payment: open the customer's payment and click **Return advance**. The amount is already filled in: how much of the payment is free. Change it if you are returning less, pick a date and an account, and click **Return advance**. An **Out** payment to the same customer is entered, in the same currency, and their advance goes down by that amount.

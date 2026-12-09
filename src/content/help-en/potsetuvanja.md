@@ -40,7 +40,7 @@ If you empty a field and save, the standard text comes back.
 - For the same invoice and the same day late, a message doesn't go out twice.
 - If you turn on the reminders when an invoice is already several days late, one message goes out for it, not several.
 - A paid invoice is not reminded.
-- If the customer paid you in advance and that money does not close any document yet (an unused advance), it is taken off their debt. If it covers the whole debt, no message goes out. If it covers part of it, the message shows the advance and the amount left to pay below the total open amount ("Вкупно отворено"). Only an advance in the same currency is taken off: an advance in euros does not lower a debt in denars.
+- If the customer paid you in advance and that money does not close any document yet (an unused advance), it is taken off their debt. If it covers the whole debt, no message goes out. If it covers part of it, the message shows the advance and the amount left to pay below the total open amount (“Вкупно отворено”). Only an advance in the same currency is taken off: an advance in euros does not lower a debt in denars.
 - An advance with an advance invoice issued for it is not taken off. It is used only through the final invoice.
 - If you later use the advance on another invoice, the reminder for the late invoice goes out the very next day, for the days late it has reached.
 

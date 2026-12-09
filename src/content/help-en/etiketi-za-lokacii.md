@@ -30,4 +30,4 @@ For one place: open the place and click **Print label**.
 What is printed on the label, and how big it is, is set once: at the top right, click your name, then **Settings**, then **Printing**, and choose **Location label**.
 
 > **Important**
-> The label opens the place by its text. If you rename the location on the products (for example from "A-1" to "A-01"), the old label no longer finds the place. Print the label again and stick on the new one.
+> The label opens the place by its text. If you rename the location on the products (for example from “A-1” to “A-01”), the old label no longer finds the place. Print the label again and stick on the new one.

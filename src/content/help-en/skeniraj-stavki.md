@@ -14,7 +14,7 @@ With a barcode reader, the lines are entered in the same **Product** field where
 2. Scan the barcode with the reader (or type the barcode and press Enter right away).
 3. If the product is not on the document yet, it fills the row with quantity 1, with the price and discount as if you had chosen it by hand. A new empty row opens, and the cursor goes to its **Product** field, so you can scan the next product right away.
 4. If the product is already on the document, the quantity of its last line goes up by 1. The empty row stays empty, and the cursor stays in it.
-5. Under the lines it says what happened, for example "+1 Toner HP 85A, now 3 pcs".
+5. Under the lines it says what happened, for example “+1 Toner HP 85A, now 3 pcs”.
 
 The field recognizes the main barcode, the extra barcodes and the product code. The QR code for a box adds as many pieces as there are in the box.
 

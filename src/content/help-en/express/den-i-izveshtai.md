@@ -17,8 +17,7 @@ The day is at the top. With ‹ and › you go to the previous or next day, and 
 3. **Average receipt**.
 4. **Versus last week**: a comparison with the same day last week, in percent. If there were no sales on that day, it says **No data from last week**.
 5. **Cash** and **Card**: how it was paid.
-6. **Void**: how many voids there were.
-7. **Open tables** (hospitality only): how many tables are not charged yet and how much they come to.
+6. **Open tables** (hospitality only): how many tables are not charged yet and how much they come to.
 
 Further down:
 

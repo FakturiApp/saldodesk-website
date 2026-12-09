@@ -8,7 +8,7 @@ related: [partner-nov, partner-kartichka]
 ---
 <!-- English translation of src/content/help/partner-kategorii.md. Translate again when that file changes. -->
 
-Categories split partners into groups, for example "Wholesale" and "Retail". You can then filter by category in **Partners** and in **Reports**.
+Categories split partners into groups, for example “Wholesale” and “Retail”. You can then filter by category in **Partners** and in **Reports**.
 
 ## Create categories
 1. At the top, click **Partners**.

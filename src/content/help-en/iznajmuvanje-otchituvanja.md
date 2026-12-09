@@ -30,4 +30,4 @@ The top shows how many readings were **Saved** and how many were **Rejected**. A
 The month is calculated when there is a reading close to the billing day in the next month, at most half a month before or after it. For example, if you bill on the 1st, September is calculated with the reading from around 1 October. Without such a reading the month waits. See [How do I invoice the rentals for the month?](../iznajmuvanje-fakturiranje/).
 
 > **Important**
-> The machine's meter only goes up. The app does not accept a number lower than the previous reading, or higher than the next one, and it says which reading it clashes with, for example: "The B/W counter 14000 is lower than the previous reading (14946 from 01.10.2026)." Check the number on the machine and enter it again.
+> The machine's meter only goes up. The app does not accept a number lower than the previous reading, or higher than the next one, and it says which reading it clashes with, for example: “The B/W counter 14000 is lower than the previous reading (14946 from 01.10.2026).” Check the number on the machine and enter it again.

@@ -24,7 +24,7 @@ After the merge:
 > **Important**
 > A merge can't be undone. Before **Merge**, check that both really are the same partner.
 
-## If "Duplicates" is missing
+## If “Duplicates” is missing
 The tab is visible only to an account with the **Manage** permission (group **Partners & products**). If you don't see it, ask your administrator.
 
-Inactive partners are not in the list. If it says "No duplicates", there are no two active partners with the same tax number or the same name.
+Inactive partners are not in the list. If it says “No duplicates”, there are no two active partners with the same tax number or the same name.

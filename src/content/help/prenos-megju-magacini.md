@@ -4,7 +4,7 @@ topic: documents
 screens: [documents.new.transfer, documents.view.transfer, documents.window.transfer_receive]
 module: null
 top: false
-related: [magacini, barania-od-magacin, popis, trebovanje-nivelacija-otpis]
+related: [magacini, barania-od-magacin, pokrij-prodadeno, popis, trebovanje-nivelacija-otpis]
 ---
 <!-- Copied by scripts/sync-help.mjs from the app repo. Do not edit here. -->
 
@@ -12,7 +12,9 @@ related: [magacini, barania-od-magacin, popis, trebovanje-nivelacija-otpis]
 
 Ако во **Подесувања** → **Фирма** е вклучено **Преносот веднаш влегува во магацинот**, чекорот **Прими** го нема: по **Испрати** преносот е веднаш **Примен**.
 
-Пренос може да направите и од барање на друг магацин — види [Како да побарам стока од друг магацин?](../barania-od-magacin/).
+Пренос може да направите и од барање на друг магацин. Види [Како да побарам стока од друг магацин?](../barania-od-magacin/).
+
+Ако продавницата продава без залиха, на крајот на денот продаденото го покрива еден пренос што се пополнува сам. Види [pokrij-prodadeno](../pokrij-prodadeno/).
 
 ## Испрати
 1. Горе кликнете **Документи**, па **Внатрешни**.
@@ -41,4 +43,4 @@ related: [magacini, barania-od-magacin, popis, trebovanje-nivelacija-otpis]
 На преносот има **Измени** и **Поништи**. **Поништи** ја враќа целата стока во магацинот од кој заминала.
 
 ## Само еден магацин
-За пренос ви требаат најмалку два магацини. Ако фирмата има само еден, на **Нов пренос** пишува дека преносот бара втор магацин. Втор магацин се додава само со модулот „Магацинско работење“ — види [Како да додадам нов магацин?](../magacini/).
+За пренос ви требаат најмалку два магацини. Ако фирмата има само еден, на **Нов пренос** пишува дека преносот бара втор магацин. Втор магацин се додава само со модулот „Магацинско работење“. Види [Како да додадам нов магацин?](../magacini/).

@@ -22,7 +22,7 @@ In the window:
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/en/products-serii-vkluchi.webp" alt="The Enable batches / expiry window" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:31.25%;top:26.39%;width:36.72%;height:18.61%"></span><span class="shot-tag is-above is-right" style="bottom:73.61%;left:49.61%">Click here</span></span><figcaption>The Enable batches / expiry window</figcaption></figure>
 
-If the product has no stock, the window says "No stock: tracking is turned on right away." Just click **Save**.
+If the product has no stock, the window says “No stock: tracking is turned on right away.” Just click **Save**.
 
 A service has no batches.
 
@@ -51,4 +51,4 @@ It is the same on the other documents that take goods out, for example on a tran
 Open the product and click the **Stock** tab. Below the warehouses is the **Series on stock** table: each batch, its **Expiry** and how much there is. The batches in stock come first, by expiry date, the nearest first.
 
 > **Important**
-> Batches can be turned off only when the product has no stock: 0 in every warehouse, and no sale issued without stock that is still waiting for goods. While there is stock or a shortfall, the field is locked and next to it it says "Cannot be turned off while there is stock or a shortfall".
+> Batches can be turned off only when the product has no stock: 0 in every warehouse, and no sale issued without stock that is still waiting for goods. While there is stock or a shortfall, the field is locked and next to it it says “Cannot be turned off while there is stock or a shortfall”.

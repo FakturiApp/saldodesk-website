@@ -10,7 +10,7 @@ related: [nova-smetka, zaboravena-lozinka, telefon]
 
 You open the account for your company yourself, on a computer or on a phone. It takes a few minutes.
 
-1. On the SaldoDesk website, click "Try it free". The app opens, straight on the form for a new company. If you are already in the app, click **No account? Open a new company** on the login screen.
+1. On the SaldoDesk website, click “Try it free”. The app opens, straight on the form for a new company. If you are already in the app, click **No account? Open a new company** on the login screen.
 2. In **Company name**, enter the name of the company. You can enter the **Tax number** now or later.
 3. In **Full name**, enter your name. It is printed on the documents you make.
 4. In **E-mail**, enter your e-mail address. You can also log in with it, and it is where we contact you about your company.
@@ -27,4 +27,4 @@ Now you are in the program. Your account is the main one: with it you open the a
 > The recovery code is shown only once. Without it and without the password, another account in the company with the **Manage accounts** right can give you access again. If there is none, call SaldoDesk: once we have checked that it is you, we give you a new recovery code.
 
 ## Next time
-On the website, click "Log in". If you are already logged in on that computer or phone, the program opens. If not, enter your username or e-mail and your password.
+On the website, click “Log in”. If you are already logged in on that computer or phone, the program opens. If not, enter your username or e-mail and your password.

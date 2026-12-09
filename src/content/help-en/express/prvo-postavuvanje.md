@@ -26,7 +26,7 @@ Only the owner (the administrator) sees the ready menu, because it adds products
 Want to enter the company data, the people or the printer first? On the first step, tap **Settings**. There, in **This device** and in the guide, you work freely. The selling screens bring you back to the steps until you tap **Set it up**.
 
 > **Important**
-> The steps can be run again. What you already have is not added twice: a category with the same name is reused, a product with the same name is skipped, and a room that already exists keeps its tables.
+> The steps can be run again. What you already have is not added twice: a category with the same name is reused, a product with the same name is skipped, and if the company already has rooms, the tables stay as they are and no new ones are added. The kind of place stays the one you already chose, unless you choose another.
 
 ## What comes next
 1. Choose a fiscal printer for the device: [How do I set up the device and the fiscal printer?](../ured-i-pechatach/)

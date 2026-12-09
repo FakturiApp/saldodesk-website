@@ -23,15 +23,15 @@ A partner is any customer or supplier. One partner can be both a customer and a 
 
 If you're entering several partners one after another, click **Save and new**. The partner is saved, and the form is cleared for the next one.
 
-## If "Fill from UJP" doesn't work
-- Below the field it says "Enter the EPDD ID (eUJP ID) in Settings → Company…": the company isn't connected to UJP yet. You enter that in **Settings** → **Company**, in the **EPDD ID (eUJP ID)** field. If you don't have access to the settings, ask your administrator. Until then, enter the details by hand.
-- "Not found in the UJP registry": check the number.
-- "The UJP registry is unavailable": try again later.
+## If “Fill from UJP” doesn't work
+- Below the field it says “Enter the EPDD ID (eUJP ID) in Settings → Company…”: the company isn't connected to UJP yet. You enter that in **Settings** → **Company**, in the **EPDD ID (eUJP ID)** field. If you don't have access to the settings, ask your administrator. Until then, enter the details by hand.
+- “Not found in the UJP registry”: check the number.
+- “The UJP registry is unavailable”: try again later.
 - For a foreign partner the button isn't there. You type the details by hand.
 
 ## If the partner already exists
-- While you type the name, "Similar partners already exist" may appear below **Name**. Click a name in the list: the partner opens in a new tab, so you can check whether it's the same one.
-- Two partners can't have the same tax number. If the number already exists, it says "A company with this tax number already exists" and the name of that partner.
+- While you type the name, “Similar partners already exist” may appear below **Name**. Click a name in the list: the partner opens in a new tab, so you can check whether it's the same one.
+- Two partners can't have the same tax number. If the number already exists, it says “A company with this tax number already exists” and the name of that partner.
 
 If you did enter the same partner twice, see [The same partner was entered twice. How do I merge them?](../partner-duplikati/).
 
@@ -44,7 +44,7 @@ Below the main fields there are sections that open with a click:
 
 The app remembers which sections you opened.
 
-## "e-invoice ✗"
+## “e-invoice ✗”
 A partner can be saved without a tax number or without a full address. Then **e-invoice ✗** appears next to their name, with what is missing. An e-Invoice can't be sent to them until that is filled in. When everything is filled in, it shows **e-invoice ready ✓**.
 
 > **Important**

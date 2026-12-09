@@ -1,5 +1,5 @@
 ---
-title: 'It says "Not enough in stock". What do I do?'
+title: 'It says “Not enough in stock”. What do I do?'
 topic: documents
 screens: [documents.new.invoice, documents.new.delivery, documents.window.stock_short]
 refusals: [stock.short]

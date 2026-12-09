@@ -10,11 +10,11 @@ related: [niska-zaliha, zaliha-na-proizvod]
 
 The **Order list** is a working list: what needs to be ordered and from whom. It is not a document: it is not sent to UJP (the Public Revenue Office) and it does not change the stock.
 
-The list is there only when the company has the "Purchasing" module, and only an account with the **Order list** right sees it.
+The list is there only when the company has the “Purchasing” module, and only an account with the **Order list** right sees it.
 
 ## How a product gets on the list
 - From the **Low stock** screen, with the **Add to order** button.
-- From the "Not enough in stock" window, with **Add to order**.
+- From the “Not enough in stock” window, with **Add to order**.
 - While you write a document: when you pick a product, the bar under the line has **Add to order**.
 
 The quantity is the product's **Reorder quantity**, but never less than what is missing. If the same product is already on the list for the same supplier, no second row is added.
