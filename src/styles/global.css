@@ -109,7 +109,8 @@
 @layer components {
   /* A small link (a badge) whose finger target reaches 44px without looking bigger. */
   .tap-pad { position: relative; }
-  .tap-pad::after { content: ''; position: absolute; inset: -0.5rem 0; }
+  /* 44 px to the finger around a 20 px line (release review 09.12), the look unchanged. */
+  .tap-pad::after { content: ''; position: absolute; inset: -0.8125rem 0; }
   .wrap { width: 100%; max-width: 76rem; margin-inline: auto; padding-inline: 1.25rem; }
   @media (min-width: 768px) { .wrap { padding-inline: 2rem; } }
 
