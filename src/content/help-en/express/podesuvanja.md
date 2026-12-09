@@ -34,9 +34,10 @@ On a wide screen the menu is on the left, in groups. On a phone you first see al
 1. **The till’s warehouse**: which warehouse the goods are taken from when selling.
 2. **Quick banknotes**: the buttons when charging, for example 100, 500, 1000, 2000.
 3. **Quick discounts (%)**: up to 6 percentages, for example 5, 10, 20, as buttons in the discount window.
-4. **Selling without a shift**: **Allowed** or **Only in a shift**. With “only in a shift” there is no receipt until a shift is opened.
-5. **Locking**: **Stays signed in** or **PIN after each receipt**, and after how many minutes without a touch the till locks by itself (never, 1, 2, 5 or 15 minutes).
-6. **Scale (weight barcode)**: the first two digits on the labels from the scale (for example 27, 28) and whether the label carries the **Weight** or the **Price**.
+4. **Card terminal**: **The bank’s terminal** means you charge on the terminal as before. **Practice simulator** acts as a terminal and charges no real money, so it is only for practice. See [How do I take payment and print the fiscal receipt?](../naplata/)
+5. **Selling without a shift**: **Allowed** or **Only in a shift**. With “only in a shift” there is no receipt until a shift is opened.
+6. **Locking**: **Stays signed in** or **PIN after each receipt**, and after how many minutes without a touch the till locks by itself (never, 1, 2, 5 or 15 minutes).
+7. **Scale (weight barcode)**: the first two digits on the labels from the scale (for example 27, 28) and whether the label carries the **Weight** or the **Price**.
 
 ## The till's look
 Size, shape, colour and colour strength of the buttons, picture and text. See [How do I change the look of the till's buttons?](../izgled-na-kopchinjata/)

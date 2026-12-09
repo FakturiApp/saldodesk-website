@@ -3,7 +3,7 @@ title: How do I take payment and print the fiscal receipt?
 topic: selling
 order: 3
 related: [brza-prodazba, smetki, problemi, podesuvanja]
-keywords: [payment, charge, pay, cash, card, change, split, fiscal, receipt, print, banknotes]
+keywords: [payment, charge, pay, cash, card, change, split, fiscal, receipt, print, banknotes, terminal, slip]
 ---
 <!-- English translation of src/content/help/express/naplata.md. Translate again when that file changes. -->
 
@@ -18,6 +18,21 @@ keywords: [payment, charge, pay, cash, card, change, split, fiscal, receipt, pri
 8. Tap **Next receipt**.
 
 With **Card** you enter nothing: tap **Print the receipt**.
+
+## Card through the terminal
+When the till is linked to a card terminal, the button at the bottom says **Charge on the terminal** with **Card** or **Split**.
+
+1. Tap **Charge on the terminal**. The till sends the card amount to the terminal.
+2. The customer inserts or taps the card on the terminal.
+3. When the terminal approves, the till prints the fiscal receipt by itself.
+
+If the card is declined or the customer cancels on the terminal, nothing is charged and nothing is printed. The customer can pay with another card or in cash.
+
+If the till says “The terminal did not answer”, do not charge again, because the card may already be charged. Tap **Ask the terminal**. If the terminal still does not answer, read the slip the terminal printed, and a manager confirms with **The slip says approved** or **Not approved**.
+
+If you close the payment after the card was charged and before the receipt printed, the till gives the money back to the card. If the terminal does not confirm the refund, the charge stays in **Receipts** under **Charged on a card, no receipt**, with a **Give back to the card** button.
+
+Where the terminal is linked: ⚙ **Settings**, the **Selling** section, the **Card terminal** field. Until a bank’s terminal is linked, you charge on the terminal as before and tap **Print the receipt**.
 
 ## Split payment
 The customer pays part by card and the rest in cash:
