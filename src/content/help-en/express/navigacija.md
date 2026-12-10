@@ -16,7 +16,7 @@ Next to it are the parts of the till:
 1. **Tables** (hospitality only): the rooms and tables, with the open orders.
 2. **Sale**, or **Quick sale** in hospitality: selling with a scanner or by tapping a product.
 3. **Kitchen** (hospitality only): the orders for the kitchen and the bar.
-4. **Receipts**: the receipts issued in the shift.
+4. **Receipts**: the receipts issued, from the shift, from today or from another period.
 5. **Shift**: the starting cash, cash in and cash out, the X report and closing the shift.
 6. **Manage**: the turnover, the products, the menu, the tables and the people. Only the manager and the owner see it.
 
@@ -29,7 +29,7 @@ On the right side of the menu:
 3. The clock, on a wider screen.
 4. ⚙ **Settings**: all the settings of SaldoDesk Express in one place. Everyone sees their own. See [What can be set up in the till?](../podesuvanja/)
 5. Your initials: tap them to change the person who is selling.
-6. The last button: **To the office** if the company also has the SaldoDesk office, and **Sign out** if it has only the till.
+6. The last button: **Office** if the company also has the SaldoDesk office, and **Sign out** if it has only the till. From the office, you come back to the till with the **Express** tab at the top.
 
 ## How to change the person who is selling
 1. Tap the initials at the top right.
@@ -49,7 +49,7 @@ If the device is set up with **Lock to the till**, a padlock is in place of the 
 ## The parts of Manage
 At the top of **Manage** there are tabs:
 
-1. **Day**: the turnover of the day, and the month to Excel.
+1. **Day**: the turnover for a day, a week, a month or another period, and **Period to Excel**.
 2. **Products and prices**: only the owner (the administrator) sees it.
 3. **Menu**: favourites, category colours and quick notes.
 4. **Table layout** (hospitality only): the layout of the rooms.

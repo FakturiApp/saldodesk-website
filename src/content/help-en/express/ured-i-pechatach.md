@@ -3,7 +3,7 @@ title: How do I set up the device and the fiscal printer?
 topic: devices
 order: 1
 related: [prvo-postavuvanje, obuka, bez-internet, smena, kujna-i-shank]
-keywords: [device, tablet, printer, fiscal, fiscal printer, simulator, com, port, lock, waiter, kitchen, bar, drawer, clock, time, periodic report, operations, paper]
+keywords: [device, tablet, printer, fiscal, fiscal printer, simulator, com, port, lock, waiter, kitchen, bar, drawer, clock, time, periodic report, operations, paper, operator, password, till number, deactivate, delete, tax groups]
 ---
 <!-- English translation of src/content/help/express/ured-i-pechatach.md. Translate again when that file changes. -->
 
@@ -22,7 +22,7 @@ If you are not a manager, the till says that a manager sets up the device and of
 
 Tap **Done**. The till goes back to where you opened the screen from, for example **Settings** or **Shift**. **Back** at the top does the same.
 
-If the device has not chosen its own printer, it prints on the default one: **Settings**, the **Devices and printers** section, **Fiscal printer**.
+If the device has not chosen its own printer, it prints on the default one: **Settings**, the **Devices and printers** section, **Fiscal device**.
 
 ## Add a fiscal printer
 The owner adds the fiscal printers. The manager does not have the **Add a fiscal printer** button: the till says that the owner adds and sets up the fiscal printers.
@@ -36,6 +36,16 @@ The owner adds the fiscal printers. The manager does not have the **Add a fiscal
 The till reads the printer's settings at once. If it fails, the printer is still added. The window stays open and says why, and tells you to check that it is on. Tap **OK**.
 
 A printer plugged into another computer is connected by the installer. The simulator prints nothing and reports nothing: it is only for trying out the till.
+
+## The company's printers: edit, deactivate, delete
+In ⚙ **Settings**, the **Devices and printers** section, under **The company's printers** is every fiscal printer of the company, as in the office. Only the owner sees this part.
+
+For each printer it says where it is plugged in or that it is a simulator, which computer it is on, and what its **Tax groups** are, for example 5% → Б · 18% → А. The tax groups are read from the printer itself and are not typed by hand. If they are not read yet, it says **not read yet**.
+
+1. **Edit**: change the **Name**, **Where it is plugged in** (only for a printer on this computer), **Operator (1 to 8)**, **Operator password** and **Till number**, then tap **Save**. The password has 4 to 6 digits. An empty password means the old one stays. The operator, the password and the till number must be the same as in the printer. Three wrong tries block the printer until it is turned off and on again.
+2. **Read from the device**: reads the tax groups and the tax number (EDB) from the printer again, for example after the service technician has reprogrammed it.
+3. **Deactivate**: the till asks first. A deactivated printer is no longer offered for printing. If it was the default printer, the till no longer prints on it: choose another one in **Fiscal device** and tap **Save**. **Activate** brings it back.
+4. **Delete**: only for a printer that has never printed anything, for example one added by mistake. The till asks first. A printer that has printed is not deleted. Deactivate it instead.
 
 ## Fiscal printer: state, drawer, time and periodic report
 The **Fiscal printer** screen gathers the fiscal printer's work that is not selling. Open it from ⚙ **Settings**, the **Devices and printers** section, with the **State and operations** button.

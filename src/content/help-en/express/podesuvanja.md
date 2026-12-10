@@ -4,7 +4,7 @@ topic: settings
 order: 1
 top: true
 related: [izgled-na-kopchinjata, raspored-na-masi, ured-i-pechatach, popust-i-cena, kujna-i-shank, lugje-i-pin]
-keywords: [settings, company, package, profile, password, warehouse, banknotes, discounts, locking, scale, theme, language]
+keywords: [settings, company, package, profile, password, warehouse, banknotes, discounts, shift, business day, midnight, locking, scale, theme, dark, language, sound]
 ---
 <!-- English translation of src/content/help/express/podesuvanja.md. Translate again when that file changes. -->
 
@@ -35,9 +35,10 @@ On a wide screen the menu is on the left, in groups. On a phone you first see al
 2. **Quick banknotes**: the buttons when charging, for example 100, 500, 1000, 2000.
 3. **Quick discounts (%)**: up to 6 percentages, for example 5, 10, 20, as buttons in the discount window.
 4. **Card terminal**: **The bank’s terminal** means you charge on the terminal as before. **Practice simulator** acts as a terminal and charges no real money, so it is only for practice. See [How do I take payment and print the fiscal receipt?](../naplata/)
-5. **Selling without a shift**: **Allowed** or **Only in a shift**. With “only in a shift” there is no receipt until a shift is opened.
-6. **Locking**: **Stays signed in** or **PIN after each receipt**, and after how many minutes without a touch the till locks by itself (never, 1, 2, 5 or 15 minutes).
-7. **Scale (weight barcode)**: the first two digits on the labels from the scale (for example 27, 28) and whether the label carries the **Weight** or the **Price**.
+5. **End of the business day**: for a place that stays open after midnight. With **Midnight**, each day is a calendar day. If you choose, for example, 03:00, sales from midnight to 03:00 count in the previous business day, in **Receipts** and in all reports. Only the company's administrator changes it, and the others only see it. See [How much did we sell, and how do I get the period into Excel?](../den-i-izveshtai/)
+6. **Selling without a shift**: **Allowed** or **Only in a shift**. With “only in a shift” there is no receipt until a shift is opened.
+7. **Locking**: **Stays signed in** or **PIN after each receipt**, and after how many minutes without a touch the till locks by itself (never, 1, 2, 5 or 15 minutes).
+8. **Scale (weight barcode)**: the first two digits on the labels from the scale (for example 27, 28) and whether the label carries the **Weight** or the **Price**.
 
 ## The till's look
 Size, shape, colour and colour strength of the buttons, picture and text. See [How do I change the look of the till's buttons?](../izgled-na-kopchinjata/)

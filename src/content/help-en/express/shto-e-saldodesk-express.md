@@ -29,6 +29,8 @@ Each employee has their own name and PIN, so for every receipt you know who issu
 
 > **Important**
 > Express is only a till. Invoices, warehouse documents, purchasing and books for the accountant are in the SaldoDesk office. The difference is explained in [What is the difference between Express, Complete and Pro?](../express-complete-pro/)
+>
+> A company that works in the SaldoDesk office turns Express on as a module, in **Modules**, and opens it from the **Express** tab at the top.
 
 ## Where to start
 1. Set up the till: [How do I set up the till for the first time?](../prvo-postavuvanje/)
