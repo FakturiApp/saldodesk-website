@@ -34,7 +34,7 @@ The fiscal printer does not accept an empty receipt. Check the prices and the di
 “A product is not for sale (archived or without a price).” The owner opens the product in **Products and prices** and enters a price or sets it to **For sale**.
 
 ## Not enough stock
-The till does not let you sell more than there is in stock (when the company also has the office, Complete or Pro). What is ordered on open tables is held until it is paid, so that is taken away too. If the goods are here, enter them with a Goods receipt in the office. If the product is not counted (coffee, tea, food), in **Products and prices** set **Is stock kept?** to **No**. See [How do I add a product and change prices?](../proizvodi-i-ceni/)
+The till does not let you sell more than there is in stock (when the company also has the office). What is ordered on open tables is held until it is paid, so that is taken away too. If the goods are here, enter them with a Goods receipt in the office. If the product is not counted (coffee, tea, food), in **Products and prices** set **Is stock kept?** to **No**. See [How do I add a product and change prices?](../proizvodi-i-ceni/)
 
 ## Unknown barcode
 Only the owner (the administrator) adds a new product. Call them, or sell without that product. In training, no new product is added.

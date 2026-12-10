@@ -8,7 +8,7 @@ keywords: [setup, set up, start, first time, getting started, steps, ready menu,
 <!-- English translation of src/content/help/express/prvo-postavuvanje.md. Translate again when that file changes. -->
 
 ## New company
-A new company signs up from the sign-in page. There it says **New company on SaldoDesk Express** and asks **What kind of place is it?**: **Shop** or **Café / restaurant**. Try it free.
+A new company signs up from the sign-in page. There it says **New company on SaldoDesk Express**. The company opens with the SaldoDesk office and with Express: the till, the tables, the kitchen and the bar. Express is one module and the tables are part of it, so you choose the kind of place later, in the set-up steps. After signing up, the till opens. Try it free.
 
 ## The setup steps
 When a manager or the owner opens the till for the first time, it opens the setup steps by itself. At the top you see how many steps there are and how far you have got.

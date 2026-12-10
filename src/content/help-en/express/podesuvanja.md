@@ -70,4 +70,4 @@ Everyone for themselves: **Language** (Macedonian, Albanian or English), **Chang
 The language is yours, not the device's: it follows you on every device and with every PIN switch. So two people working on the same tablet do not have to change it. Anyone who has not chosen their own gets the company's language. The fiscal receipt is printed the way the printer is set up.
 
 ## Help
-**Open the guide** opens this guide. If the company does not have the SaldoDesk office, the question **Need documents and bookkeeping?** is here too. See [What is the difference between Express, Complete and Pro?](../express-complete-pro/)
+**Open the guide** opens this guide. If the company does not have the SaldoDesk office, the question **Need documents and bookkeeping?** is here too. See [How do I get Express, and what is in the packages?](../express-complete-pro/)

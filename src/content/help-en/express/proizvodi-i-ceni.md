@@ -28,7 +28,7 @@ Empty means nothing in stock. If the company also has the office, the quantity s
 
 A café starts with **No**, a shop with **Yes**; you can always change the choice. When you choose the ready café-bar menu, the setup steps ask **Keep stock of the drinks sold by the bottle or can?** With **Yes**, the water, soft drinks, beer and wine sold by the bottle are counted, while coffee, draught drinks and what is made on the spot are not.
 
-If you only have Express, selling does not stop even when the stock is zero, and the till does not warn you; the stock just goes down. If the company also has the office (Complete or Pro), a product with **Yes** is sold only while it is in stock. When it runs out, on a tap the till says **Not enough stock**, how many are left and what to do: enter the goods with a Goods receipt in the office, or change the product to **No** if it is not counted.
+If you only have Express, selling does not stop even when the stock is zero, and the till does not warn you; the stock just goes down. If the company also has the office, a product with **Yes** is sold only while it is in stock. When it runs out, on a tap the till says **Not enough stock**, how many are left and what to do: enter the goods with a Goods receipt in the office, or change the product to **No** if it is not counted.
 
 What is ordered on an open table is held until the table is charged and the receipt is printed. That is why the till may say **Not enough stock** even though the goods are still on the shelf. If you take the item off the table or lower the quantity, it is free to sell again.
 
@@ -58,12 +58,12 @@ With **No for all**, if you have Express alone, the stock of those products is s
 
 Each product can still be changed on its own afterwards.
 
-## How much do I have in stock (Complete and Pro)
+## How much do I have in stock (with the office)
 When the company also has the office, each counted product in the list shows how much is in stock, for example “20 in stock”. Open the product and in the **In stock** field enter how much you have now. With **Save**, an Adjustment is made in Documents. The same number also shows in the office, in **Products**.
 
 Under **On the till** choose **For sale** or **Hidden**. A hidden product is not on the till, but it is not deleted.
 
-## Minimum stock (Complete and Pro)
+## Minimum stock (with the Purchasing module)
 When the company also has purchasing in the office, a counted product has a **Minimum stock** field. When the stock falls below that number, the product gets the **Below minimum** label in the list, the same as in the office. With the **Below minimum** filter you see all such products. An empty field means there is no minimum.
 
 ## Cost price and markup
@@ -79,7 +79,7 @@ Under it are the filters:
 
 1. Category: **All categories** or one category.
 2. **Which products**: **All**, **On the till**, **No price** or **Hidden**. A product without a price is not on the till: enter a price for it.
-3. **Stock** (Complete and Pro): **All**, **In stock**, **Out of stock** or **Below minimum**.
+3. **Stock** (with the office): **All**, **In stock**, **Out of stock** or **Below minimum**.
 
 In **Sort by**, choose **Name**, **Code**, **Price**, **In stock** or **Category**. The button next to it switches between **Ascending** and **Descending**.
 
@@ -89,7 +89,7 @@ Tap **Columns** and choose what each row shows next to the name and the price: c
 ## A long list and the totals
 The till shows 100 products at a time. Under the list it says how many are shown out of how many, and **Show more** shows the next ones.
 
-Above the list is **Totals of what is shown**: how many products are in the list, and in Complete and Pro also the **Value at selling price** of the stock. With the right to see cost prices, you also see **Value at cost price**. The totals cover all the products that match the filters, not only the 100 shown.
+Above the list is **Totals of what is shown**: how many products are in the list, and with the office also the **Value at selling price** of the stock. With the right to see cost prices, you also see **Value at cost price**. The totals cover all the products that match the filters, not only the 100 shown.
 
 ## Export to Excel and price list
 1. **Export to Excel**: puts the products from the list into Excel, with the same filters and in the same order, with the office's columns. The cost prices are in the file only with the right to see cost prices.
