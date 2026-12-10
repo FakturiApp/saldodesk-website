@@ -80,9 +80,9 @@ const rows = ROWS.map((k) => ({
   name: k === 'core' ? P.coreRow.name : (P.mods[k].short ?? P.mods[k].name),
   who: k === 'core' ? P.coreRow.who : P.mods[k].who,
 }))
-/** A package by business opens the firm on that package (its modules as the trial); Основен
- *  and Про open an ordinary firm, as the app's sign-up has no Про trial. */
-const ctaHref = (k: PackKey) => (k === 'osnoven' || k === 'pro' ? signupUrl(lang) : packSignupUrl(lang, k))
+/** A package opens the firm on that package, its modules as the trial (Про too, since 10.12);
+ *  Основен opens an ordinary firm. */
+const ctaHref = (k: PackKey) => (k === 'osnoven' ? signupUrl(lang) : packSignupUrl(lang, k))
 ---
 <Base lang={lang} page="ceni" title={SEO[lang].ceni.title} description={SEO[lang].ceni.description}>
   <PageHead title={P.title} text={P.text}>
