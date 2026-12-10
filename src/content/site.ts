@@ -232,7 +232,7 @@ const mk = {
     todo: 'цените и составот на пакетите се примерни',
     month: 'Месечно',
     year: 'Годишно',
-    yearBadge: '2 месеци бесплатно',
+    yearBadge: (free: number) => (free === 1 ? '1 месец бесплатно' : `${free} месеци бесплатно`),
     perMonth: 'месечно',
     perYear: 'годишно',
     yearAsMonth: (v: string) => `= ${v} ден. месечно`,
@@ -291,7 +291,7 @@ const mk = {
       title: 'Пресметајте ја цената',
       text: 'Изберете ги модулите што ви требаат. Основен е секогаш вклучен.',
       legend: 'Модули за Основен',
-      needs: 'Се додава со брзата фискална сметка',
+      needs: 'Работи само заедно со брзата фискална сметка',
       modules: 'модули',
       users: (n: number, extra: string) => `${n} корисници. Секој нов корисник: +${extra} ден. месечно.`,
       better: (name: string, users: number, price: string) => `${name} го има сето ова, со ${users} корисници, за ${price} ден. месечно.`,
@@ -302,9 +302,9 @@ const mk = {
      *  „Каса" (frontend app/nav.ts, module `kasa`) opens the till at /kasa. */
     asModule: {
       title: 'Express како модул во SaldoDesk',
-      text: 'Во SaldoDesk, Express има свое место во менито, „Каса“. Тоа го отвора екранот на допир, за таблет во продавница, кафич, бар или ресторан. Фирма што ја има канцеларијата го додава како секој друг модул и го пробува бесплатно.',
-      price: (quick: string, tables: string, sum: string, same: boolean) =>
-        `Брзата фискална сметка е ${quick} ден. месечно, а масите, кујната и шанкот уште ${tables} ден. Заедно, целиот Express е ${sum} ден. месечно${same ? ', колку и самиот Express' : ''}.`,
+      text: 'Во SaldoDesk, Express има свој таб во менито, „Express“. Тој го отвора екранот на допир, за таблет во продавница, кафич, бар или ресторан. Фирма што ја има канцеларијата го додава како секој друг модул и го пробува бесплатно.',
+      price: (quick: string, tables: string, sum: string, _same: boolean) =>
+        `Брзата фискална сметка е ${quick} ден. месечно, а масите, кујната и шанкот уште ${tables} ден. Заедно, целиот Express е ${sum} ден. месечно, над цената на Основен.`,
     },
     /** Example setups: SETUPS above. */
     setups: {
@@ -315,7 +315,7 @@ const mk = {
       better: (name: string, plus: string, price: string, saved: string) => `${name} го има сето ова, плус ${plus}, за ${price} ден. месечно. Заштедувате ${saved} ден.`,
       allExpress: 'целиот Express',
       otherMods: 'сите други модули',
-      expressAlone: (price: string) => `Кафич што не издава документи може да земе само Express, за ${price} ден. месечно.`,
+      expressAlone: (price: string) => `Кафич на кој не му требаат фактури и канцеларија може да земе само Express, за ${price} ден. месечно.`,
       see: (name: string) => `Погледнете го ${name}`,
       items: {
         cafe: { title: 'Кафич или бар', text: 'Маси и нарачки на таблет, фискална сметка и смена. Фактурите и залихата се во канцеларијата.' },
@@ -356,7 +356,7 @@ const mk = {
       fiscal: { name: 'Фискални уреди', who: 'Кога издавате фискални сметки', lines: ['Фискална сметка на фискален печатач', 'Сторна сметка, во канцеларијата', 'Дневен извештај'], example: 'продавница печати фискална сметка од документот, а навечер дневен извештај.' },
       kasa: { name: 'Express: брза фискална сметка', short: 'Брза фискална сметка', who: 'Каса на допир, за продажба преку пулт', lines: ['Продажба на допир: таблет, компјутер или телефон', 'Баркод, плочки и пребарување', 'Фискална сметка на фискален печатач', 'Смена, пресек X и дневен извештај Z', 'Секоја продажба е документ во канцеларијата', 'Продава и без интернет, со SaldoDesk за Windows'], example: 'пекара продава на таблет со баркод и плочки, печати фискална сметка, а навечер ја затвора смената со извештај Z.' },
       kasa_tables: { name: 'Express: маси, кујна и шанк', short: 'Маси, кујна и шанк', who: 'Express за кафич, бар и ресторан', lines: ['Салата нацртана како што е, со вашите маси', 'Нарачки до кујна и шанк, со белешки', 'Поделена сметка: по гостин или по ставка', 'Келнери и нивното раздолжување'], example: 'кафич ги гледа масите на таблет, келнерот праќа нарачка до шанкот, а сметката се дели по гостин.' },
-      compare: { name: 'Спореди', who: 'Кога избирате меѓу неколку', lines: ['Производи, партнери, документи или машини', 'Од 2 до 5, едни до други', 'Со разликите меѓу нив'], example: 'продавница става три модели печатач еден до друг и веднаш ги гледа разликите.' },
+      compare: { name: 'Спореди', who: 'Кога избирате меѓу неколку', lines: ['Производи, партнери, документи или машини', 'Од 2 до 5, едни до други', 'Со разликите меѓу нив'], example: 'продавница става три печатачи еден до друг и веднаш ги гледа разликите.' },
       analysis: { name: 'Анализи', who: 'Кога сакате да видите што се менува', lines: ['Два периоди еден до друг', 'Споредба со истиот период лани', 'Нови и изгубени купувачи', 'Бавни производи'], example: 'дистрибутер го споредува овој месец со истиот лани и гледа кои купувачи престанале да купуваат.' },
       recurring: { name: 'Фактури што се повторуваат', who: 'Кога фактурирате исто секој месец', lines: ['Фактурата се прави сама, по распоред', 'Секој месец или по друг циклус', 'Како нацрт или веднаш издадена'], example: 'сметководствено биро ја фактурира месечната услуга, а фактурите се прават сами секој месец.' },
       custom_fields: { name: 'Свои полиња и распоред', who: 'Кога формите треба да бидат по ваше', lines: ['Свои полиња на партнерите, производите и сервисот', 'Преименување и криење на полињата', 'Свој распоред на полињата'], example: 'продавница за делови за автомобили додава поле „Модел на возило“ на производите и ги крие полињата што не ги користи.' },
@@ -558,7 +558,7 @@ const en: typeof mk = {
     todo: 'example prices and package contents',
     month: 'Monthly',
     year: 'Yearly',
-    yearBadge: '2 months free',
+    yearBadge: (free: number) => (free === 1 ? '1 month free' : `${free} months free`),
     perMonth: 'per month',
     perYear: 'per year',
     yearAsMonth: (v: string) => `= ${v} MKD a month`,
@@ -614,7 +614,7 @@ const en: typeof mk = {
       title: 'Work out your price',
       text: 'Pick the modules you need. Basic is always included.',
       legend: 'Modules for Basic',
-      needs: 'Added with the quick fiscal receipt',
+      needs: 'Works only with the quick fiscal receipt',
       modules: 'modules',
       users: (n: number, extra: string) => `${n} users. Each extra user: +${extra} MKD a month.`,
       better: (name: string, users: number, price: string) => `${name} has all of this, with ${users} users, for ${price} MKD a month.`,
@@ -623,9 +623,9 @@ const en: typeof mk = {
     },
     asModule: {
       title: 'Express as a module in SaldoDesk',
-      text: 'Inside SaldoDesk, Express has its own place in the menu, “Till”. It opens the touch screen, for a tablet in a shop, café, bar or restaurant. A company with the office adds it like any other module and tries it free.',
-      price: (quick: string, tables: string, sum: string, same: boolean) =>
-        `The quick fiscal receipt is ${quick} MKD a month, and tables, kitchen and bar ${tables} MKD more. Together, all of Express is ${sum} MKD a month${same ? ', the same as Express on its own' : ''}.`,
+      text: 'Inside SaldoDesk, Express has its own tab in the menu, “Express”. It opens the touch screen, for a tablet in a shop, café, bar or restaurant. A company with the office adds it like any other module and tries it free.',
+      price: (quick: string, tables: string, sum: string, _same: boolean) =>
+        `The quick fiscal receipt is ${quick} MKD a month, and tables, kitchen and bar ${tables} MKD more. Together, all of Express is ${sum} MKD a month, on top of the Basic price.`,
     },
     setups: {
       title: 'Examples: what you would pay',
@@ -635,7 +635,7 @@ const en: typeof mk = {
       better: (name: string, plus: string, price: string, saved: string) => `${name} has all of this, plus ${plus}, for ${price} MKD a month. You save ${saved} MKD.`,
       allExpress: 'all of Express',
       otherMods: 'every other module',
-      expressAlone: (price: string) => `A café that needs no documents can take Express alone, for ${price} MKD a month.`,
+      expressAlone: (price: string) => `A café that needs no invoices and no office can take Express alone, for ${price} MKD a month.`,
       see: (name: string) => `See ${name}`,
       items: {
         cafe: { title: 'Café or bar', text: 'Tables and orders on a tablet, fiscal receipts and shifts. Invoices and stock live in the office.' },
@@ -675,7 +675,7 @@ const en: typeof mk = {
       fiscal: { name: 'Fiscal devices', who: 'When you issue fiscal receipts', lines: ['Fiscal receipts on a fiscal printer', 'Refund receipts, in the office', 'Daily report'], example: 'a shop prints a fiscal receipt from the document, and the daily report in the evening.' },
       kasa: { name: 'Express: quick fiscal receipt', short: 'Quick fiscal receipt', who: 'A touch till, for selling over a counter', lines: ['Sell by touch: tablet, computer or phone', 'Barcodes, tiles and search', 'Fiscal receipts on a fiscal printer', 'Shifts, X report and daily Z report', 'Every sale is a document in the office', 'Sells without the internet, with SaldoDesk for Windows'], example: 'a bakery sells on a tablet with barcodes and tiles, prints the fiscal receipt and closes the shift with a Z report at night.' },
       kasa_tables: { name: 'Express: tables, kitchen and bar', short: 'Tables, kitchen and bar', who: 'Express for a café, bar or restaurant', lines: ['The room drawn as it is, with your tables', 'Orders to the kitchen and the bar, with notes', 'A split bill: by guest or by item', 'Waiters and their end-of-shift settlement'], example: 'a café sees its tables on a tablet, the waiter sends the order to the bar, and the bill is split by guest.' },
-      compare: { name: 'Compare', who: 'When you choose between a few', lines: ['Products, partners, documents or machines', '2 to 5 of them, side by side', 'With the differences between them'], example: 'a shop puts three printer models side by side and sees the differences at once.' },
+      compare: { name: 'Compare', who: 'When you choose between a few', lines: ['Products, partners, documents or machines', '2 to 5 of them, side by side', 'With the differences between them'], example: 'a shop puts three printers side by side and sees the differences at once.' },
       analysis: { name: 'Analysis reports', who: 'When you want to see what is changing', lines: ['Two periods side by side', 'Comparison with the same period last year', 'New and lost customers', 'Slow-moving products'], example: 'a distributor compares this month with the same month last year and sees which customers stopped buying.' },
       recurring: { name: 'Recurring invoices', who: 'When you bill the same every month', lines: ['The invoice makes itself, on a schedule', 'Every month or another cycle', 'As a draft or issued straight away'], example: 'a bookkeeping office bills its monthly fee, and the invoices make themselves every month.' },
       custom_fields: { name: 'Own fields and form layout', who: 'When the forms should fit your business', lines: ['Your own fields on partners, products and service', 'Rename and hide fields', 'Your own layout of the fields'], example: 'a car parts shop adds a “Vehicle model” field to its products and hides the fields it does not use.' },
