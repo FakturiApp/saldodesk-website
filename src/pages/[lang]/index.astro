@@ -1,6 +1,6 @@
 ---
-// Почетна — a short overview (owner 2026-11-26): what it is, the three products (owner 07.12:
-// Express, Complete, Pro, so a visitor knows at once which one is theirs), what you can do
+// Почетна — a short overview (owner 2026-11-26): what it is, the three ways to buy it (owner
+// 10.12: Основен, the packages by business, Pro, so a visitor knows at once which is theirs), what you can do
 // (each card opens its task on „Како работи"), a look at the program, the price, the closing call.
 import Base from '../../layouts/Base.astro'
 import Rich from '../../components/Rich.astro'
@@ -8,7 +8,7 @@ import Arrow from '../../components/Arrow.astro'
 import Icon from '../../components/Icon.astro'
 import AppShot from '../../components/AppShot.astro'
 import CtaBand from '../../components/CtaBand.astro'
-import { PACKS, SITE } from '../../content/site'
+import { BUSINESS, PACKS, SITE, pack } from '../../content/site'
 import Todo from '../../components/Todo.astro'
 import { shotSrc } from '../../content/shots'
 import AppIcon from '../../components/AppIcon.astro'
@@ -24,6 +24,12 @@ const H = SITE[lang].home
 const PR = H.products
 const names = SITE[lang].prices
 const cards = AREAS
+/** The three cards: Основен, the packages by business (from the cheapest), Pro. */
+const products = [
+  { key: 'osnoven' as const, icon: pack('osnoven').icon, name: names.packs.osnoven.name, monthly: pack('osnoven').monthly, from: false, star: false, to: 'osnoven' },
+  { key: 'business' as const, icon: 'store' as const, name: PR.business, monthly: Math.min(...BUSINESS.map((p) => p.monthly)), from: true, star: false, to: 'paketi' },
+  { key: 'pro' as const, icon: pack('pro').icon, name: names.packs.pro.name, monthly: pack('pro').monthly, from: false, star: true, to: 'pro' },
+]
 const look = AREAS.find((a) => a.id === 'dokumenti')!.screen
 const link = 'inline-flex min-h-11 items-center gap-2 font-bold underline decoration-hi decoration-4 underline-offset-4'
 const site = Astro.site ?? new URL('https://saldodesk.mk')
@@ -62,14 +68,14 @@ const app = JSON.stringify({
     </div>
   </section>
 
-  {/* Основен and the two ready packages (owner 07.12, 10.12: Express is a module, not a
-      package): what each is, who it is for, why you would pick it. Pro is the recommended one,
-      as on Цени. Prices are Цени's examples (the Todo below). */}
+  {/* Основен, the packages by business and Pro (owner 10.12: Express is a module, not a
+      package; Complete left): what each is, who it is for, why you would pick it. Pro is the
+      recommended one, as on Цени. Prices are Цени's examples (the Todo below). */}
   <section class="wrap py-14 md:py-20" aria-labelledby="products-title">
     <h2 id="products-title" class="text-3xl md:text-[2.75rem]">{PR.title}</h2>
     <p class="mt-4 max-w-2xl text-lg text-mut">{PR.text}</p>
     <ul class="mt-10 grid gap-6 sm:gap-5 lg:grid-cols-3">
-      {PACKS.map((p) => {
+      {products.map((p) => {
         const c = PR.cards[p.key]
         return (
           <li class:list={['relative flex flex-col rounded-[2rem] p-6 sm:p-7', p.star ? 'plan-star' : 'card']}>
@@ -78,10 +84,10 @@ const app = JSON.stringify({
               <span class="mod-tile mod-tile-lg"><Icon name={p.icon} class="h-6 w-6" /></span>
               <div>
                 <p class="plan-mut text-xs font-bold tracking-wide text-mut uppercase">{PR.eyebrow}</p>
-                <h3 class="text-2xl font-extrabold">{names.packs[p.key].name}</h3>
+                <h3 class="text-2xl font-extrabold">{p.name}</h3>
               </div>
             </div>
-            <p class="mt-4 num"><span class="text-xl font-extrabold">{fmtNum(lang, p.monthly)}</span> <span class="plan-mut text-sm text-mut">{PR.perMonth}</span></p>
+            <p class="mt-4 num"><span class="text-xl font-extrabold">{p.from ? PR.from(fmtNum(lang, p.monthly)) : fmtNum(lang, p.monthly)}</span> <span class="plan-mut text-sm text-mut">{PR.perMonth}</span></p>
             <p class="mt-4 text-[0.9375rem]">{c.what}</p>
             <dl class="mt-5 space-y-3 border-t border-current/15 pt-4 text-[0.9375rem]">
               <div>
@@ -95,7 +101,7 @@ const app = JSON.stringify({
             </dl>
             <span class="flex-1" aria-hidden="true"></span>
             <div class="mt-6 flex flex-col gap-2.5">
-              <a href={`${pageHref(lang, 'ceni')}#${p.key}`} class:list={['pill justify-between', p.star ? 'pill-accent' : 'pill-solid']} data-event="products_click" data-section={`home-${p.key}`}>
+              <a href={`${pageHref(lang, 'ceni')}#${p.to}`} class:list={['pill justify-between', p.star ? 'pill-accent' : 'pill-solid']} data-event="products_click" data-section={`home-${p.key}`}>
                 <span>{PR.priceLink}</span><span class="pill-arrow"><Arrow /></span>
               </a>
               {p.key === 'osnoven' && <a href={pageHref(lang, 'kako-raboti') + '?p=express'} class="inline-flex min-h-11 items-center gap-2 self-start font-bold underline decoration-hi decoration-4 underline-offset-4">{PR.expressLink} <Arrow /></a>}
