@@ -15,7 +15,7 @@ At the very top is **This is how the till will look**: a few buttons from your p
 1. **Size**: **Small**, **Medium** or **Large** buttons. With smaller ones, more products fit in a row.
 2. **Button shape**: **Rounded**, **Square corners** or **Very rounded**.
 3. **Button colour**: **Filled** (the whole button in colour), **Outline** or **Stripe on the left**.
-4. **Colour strength**: **Soft**, **Strong** or **Solid**. The till starts with **Solid**: full colour with white text, easiest to see from far away. **Strong** and **Soft** are gentler. It also applies to the tables on the layout.
+4. **Colour strength**: **Soft**, **Strong** or **Solid**. The till starts with **Solid**: full colour with white text, easiest to see from far away. **Strong** and **Soft** are gentler.
 5. **Product picture**: **No picture**, **Faded, behind** (the picture behind the text) or **On top, whole**.
 6. **Text and price**: **Normal text** or **Larger text**, and **With price** or **No price** on the button.
 

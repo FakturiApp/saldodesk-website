@@ -12,9 +12,12 @@ keywords: [table, tables, order, waiter, round, send, kitchen, bar, note, extra,
 ## The Tables screen
 Open **Tables**. The rooms are at the top, and next to each one how many tables are taken out of the total. The room is drawn the way the owner set it up.
 
-1. Each table always has the colour the owner gave it, free or taken.
-2. A taken table has a label with the open amount on its bottom edge. A free table has no label. The table can also show how long it has been open and the waiter's initials, depending on the settings: up to one hour in minutes (45′), then in hours and minutes (2 h 15′), and a table open for longer than a day shows when it was opened (since 07.12 14:30).
-3. **Ready** on the table means that the kitchen or the bar has finished the order.
+1. A free table is green.
+2. A table turns red as soon as its order is sent with **Send**. It shows the open amount. It can also show how long it has been open and the waiter's initials, depending on the settings: up to one hour in minutes (45′), then in hours and minutes (2 h 15′), and a table open for longer than a day shows when it was opened (since 07.12 14:30).
+3. **Not sent** means that the table has items not yet sent to the kitchen or the bar. While nothing has been sent, the table stays green. Tap the table and tap **Send**.
+4. **Ready** on the table means that the kitchen or the bar has finished the order.
+
+Table colours are not chosen: in every venue a green table is free, and a red one has an order sent.
 
 With **All** and **Mine** you choose whether you see all tables or only yours. **Open** is the sum of all open tables. On a phone, the tables are shown as buttons in a grid.
 

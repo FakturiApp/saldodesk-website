@@ -5,7 +5,7 @@ order: 3
 top: true
 cafe: true
 related: [masi-i-narachki, podesuvanja, prvo-postavuvanje]
-keywords: [layout, floor plan, tables, room, hall, terrace, bar, wall, door, chairs, booth, armchairs, colour, drag, editor]
+keywords: [layout, floor plan, tables, room, hall, terrace, bar, wall, door, chairs, booth, armchairs, drag, editor]
 ---
 <!-- English translation of src/content/help/express/raspored-na-masi.md. Translate again when that file changes. -->
 
@@ -45,10 +45,9 @@ Tap a table. A card opens next to the plan:
 
 1. **Number or name** of the table.
 2. How many seats it has, with − and +.
-3. **Colour**: plain or one of 15 colours. Amber is not there, because it marks a taken table.
-4. **Shape**: pictures of **Square**, **Rectangle**, **Round**, **Oval** and **High bar table**, with your seats and colour.
-5. **Chairs**: pictures of **Chairs**, **Armchairs**, **Stools**, **Benches** and **None**.
-6. **Size**: **Width** and **Depth** with − and +, and **Turn** for 90 degrees.
+3. **Shape**: pictures of **Square**, **Rectangle**, **Round**, **Oval** and **High bar table**, with your seats.
+4. **Chairs**: pictures of **Chairs**, **Armchairs**, **Stools**, **Benches** and **None**.
+5. **Size**: **Width** and **Depth** with − and +, and **Turn** for 90 degrees.
 
 At the bottom of the card: **Duplicate** makes the same table next to it, **Remove** deletes it, and **Done** closes the card. A piece of the room has size and **Turn**, and the bar counter, booth sofa, kitchen, till, toilets and text label also have **Text** for your own text.
 
@@ -58,6 +57,6 @@ At the bottom of the card: **Duplicate** makes the same table next to it, **Remo
 > **Important**
 > A table that has an open bill cannot be deleted. If you take it away and tap **Save**, the till puts it back on the plan and says which table has an open bill. First charge the table or close the bill, then delete the table and save.
 
-The strength of the table colours (pale, strong or full) is changed in **The till's look**, with **Colour strength**.
+Tables have no colours of their own. On the **Tables** screen a free table is green, and a table with an order sent is red. See [How do I open a table and send an order?](../masi-i-narachki/)
 
-On a phone the waiters do not see the drawing: the tables are buttons in a grid, with their shape and colour.
+On a phone the waiters do not see the drawing: the tables are buttons in a grid, with their shape.
