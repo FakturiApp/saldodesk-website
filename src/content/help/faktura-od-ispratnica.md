@@ -23,7 +23,7 @@ related: [ispratnica, napravi-faktura, nema-zaliha, najdi-dokument]
 ## Од повеќе испратници за ист купувач
 1. Во **Документи** кликнете **Испратница**.
 2. Штиклирајте ги испратниците (квадратчето лево од бројот).
-3. Кликнете **Нов документ од избраните**, па **Фактура-испратница**.
+3. Кликнете **Нов документ од избраните**, па **Фактура - Испратница**.
 
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/ispratnici-izbrani.webp" alt="Менито Нов документ од избраните" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:26.93%;top:41.73%;width:13.20%;height:7.78%"></span><span class="shot-tag is-above is-right" style="bottom:58.27%;left:33.54%">Кликнете тука</span></span><figcaption>Менито Нов документ од избраните</figcaption></figure>
