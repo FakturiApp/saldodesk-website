@@ -18,6 +18,8 @@ import { shotSrc } from '../../content/shots'
 import TaskCard from '../../components/TaskCard.astro'
 import { helpArticles } from '../../content/helpCopy'
 import { LANGS, type Lang, kasaSignupUrl, pageHref, signupUrl } from '../../i18n/ui'
+import { existsSync } from 'node:fs'
+import path from 'node:path'
 
 export function getStaticPaths() {
   return LANGS.map((lang) => ({ params: { lang } }))
@@ -30,6 +32,14 @@ const help = new Map((await helpArticles(lang)).map((a) => [a.id, a.data.title])
 /** The till's guides on the wiki, as its tasks name them: 'express/<slug>' (expressTasks.ts). */
 const xhelp = new Map((await helpArticles(lang, 'express')).map((a) => [`express/${a.id}`, a.data.title]))
 const labels = { steps: K.steps, more: K.more, next: K.next, replay: K.replay, pause: K.pause, play: K.play }
+/** Express's film (owner 10.12: a demo film for every module). It is shown only when its file is in
+ *  public/video at build time, so the page never offers a film the owner has not approved yet. The
+ *  film is in Macedonian; the English page plays it with English subtitles. */
+const pub = (f: string) => existsSync(path.join(process.cwd(), 'public', 'video', f))
+const FILM = pub('express-mk.mp4')
+  ? { src: '/video/express-mk.mp4', poster: pub('express-mk.jpg') ? '/video/express-mk.jpg' : undefined,
+      track: pub(`express-${lang}.vtt`) ? `/video/express-${lang}.vtt` : undefined }
+  : null
 const PRODUCTS = [
   { key: 'office', icon: 'invoice', ...K.office },
   { key: 'express', icon: 'store', ...K.till },
@@ -152,13 +162,28 @@ const PRODUCTS = [
   <!-- ─────────────── SaldoDesk Express (the till) ─────────────── -->
   <div id="p-express" role="tabpanel" aria-labelledby="tab-express" data-panel="express">
     <div class="wrap pb-6">
-      <p class="max-w-3xl text-base text-mut md:text-lg">{G.text}</p>
+      <h2 class="flex flex-wrap items-center gap-3 text-3xl md:text-[2.5rem]">{E.eyebrow}
+        {moduleBadge('kasa', lang) && <a href={pageHref(lang, 'ceni')} class="tap-pad rounded-full bg-hi px-3 py-1 text-sm font-bold text-hi-ink">{moduleBadge('kasa', lang)}</a>}
+      </h2>
+      <p class="mt-2 max-w-3xl text-base text-mut md:text-lg">{G.text}</p>
       <div class="mt-5 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
         <a href={kasaSignupUrl(lang)} class="pill pill-accent justify-between sm:justify-start" data-event="cta_trial_click" data-section="kako-raboti-express">
           <span>{E.cta}</span><span class="pill-arrow"><Arrow /></span>
         </a>
         <a href={`${pageHref(lang, 'pomosh')}express/shto-e-saldodesk-express/`} class="pill pill-ghost justify-center">{G.about}</a>
       </div>
+      {FILM && (
+        <figure class="mt-8 max-w-5xl md:mt-10">
+          <div class="overflow-hidden rounded-2xl border border-line bg-surface-2 shadow-[var(--shadow)]">
+            <video controls playsinline preload="none" poster={FILM.poster} width="1280" height="720"
+                   class="block aspect-video h-auto w-full bg-surface-2" aria-label={E.film.label}>
+              <source src={FILM.src} type="video/mp4" />
+              {FILM.track && <track kind="subtitles" src={FILM.track} srclang={lang} label={E.film.track} default={lang === 'en'} />}
+            </video>
+          </div>
+          <figcaption class="mt-3 max-w-3xl text-[0.9375rem] leading-snug text-mut">{E.film.caption}{E.film.langNote && <> <span class="font-semibold text-tx">{E.film.langNote}</span></>}</figcaption>
+        </figure>
+      )}
     </div>
 
     <nav aria-label={K.tillIndex} class="chipbar sticky top-16 z-20 mb-2 border-y border-line bg-bg/90 backdrop-blur md:top-[4.75rem] lg:hidden" data-chipbar>

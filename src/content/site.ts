@@ -412,6 +412,14 @@ const mk = {
       link: 'Секој чекор на видео',
       about: 'Што е SaldoDesk Express',
     },
+    /** The module's film on „Како работи" (owner 10.12: a demo video for every module, Express first).
+     *  Shown only once its file is in public/video (the owner approves it first). */
+    film: {
+      label: 'Филм за SaldoDesk Express',
+      caption: 'Нарачка на маса до кујната и шанкот, наплата со фискална сметка, сметката во „Документи“ и прометот за денот. Вистинската каса, на измислено кафуле.',
+      langNote: '',
+      track: 'Македонски',
+    },
     steps: [
       { title: 'Подесете ја', text: 'Изберете продавница или угостителство. Express ви подготвува категории, а за угостителство и готово мени и маси. Производите и цените ги ставате по свое.' },
       { title: 'Продавајте на допир', text: 'Допрете производ, скенирајте баркод или пребарајте. Количина, попуст и паркирана сметка се на едно допирање.' },
@@ -691,6 +699,12 @@ const en: typeof mk = {
       text: 'The till, part by part. Every step has a short video from the till itself, in a made-up café.',
       link: 'Every step on video',
       about: 'What SaldoDesk Express is',
+    },
+    film: {
+      label: 'A film about SaldoDesk Express',
+      caption: 'A table order sent to the kitchen and the bar, payment with a fiscal receipt, the receipt in Documents and the day’s sales. The real till, in a made-up café.',
+      langNote: 'The film is in Macedonian, with English subtitles.',
+      track: 'English',
     },
     steps: [
       { title: 'Set it up', text: 'Choose a shop or hospitality. Express prepares the categories, and for hospitality a ready menu and tables too. You set your own products and prices.' },
