@@ -15,6 +15,7 @@ import { SEO, SITE, moduleBadge } from '../../content/site'
 import { AREAS, tasksOf } from '../../content/areas'
 import { EXPRESS_AREAS } from '../../content/expressTasks'
 import { shotSrc } from '../../content/shots'
+import { MODULE_FILMS, FILM_TEXT } from '../../content/moduleFilms'
 import TaskCard from '../../components/TaskCard.astro'
 import { helpArticles } from '../../content/helpCopy'
 import { LANGS, type Lang, kasaSignupUrl, pageHref, signupUrl } from '../../i18n/ui'
@@ -40,6 +41,14 @@ const FILM = pub('express-mk.mp4')
   ? { src: '/video/express-mk.mp4', poster: pub('express-mk.jpg') ? '/video/express-mk.jpg' : undefined,
       track: pub(`express-${lang}.vtt`) ? `/video/express-${lang}.vtt` : undefined }
   : null
+/** The module films (moduleFilms.ts), each in its part of the app; only those whose file is in
+ *  public/video at build time, like Express's. */
+const filmsOf = (area: string) => MODULE_FILMS.filter((m) => m.area === area && pub(`${m.file}-mk.mp4`)).map((m) => ({
+  ...m, name: SITE[lang].prices.mods[m.key].name, badge: moduleBadge(m.key, lang),
+  src: `/video/${m.file}-mk.mp4`, poster: pub(`${m.file}-mk.jpg`) ? `/video/${m.file}-mk.jpg` : undefined,
+  track: pub(`${m.file}-${lang}.vtt`) ? `/video/${m.file}-${lang}.vtt` : undefined,
+}))
+const FT = FILM_TEXT[lang]
 const PRODUCTS = [
   { key: 'office', icon: 'invoice', ...K.office },
   { key: 'express', icon: 'store', ...K.till },
@@ -155,6 +164,22 @@ const PRODUCTS = [
             </div>
           </div>
         )}
+
+        {filmsOf(a.id).map((m) => (
+          <figure id={`film-${m.file}`} class="mt-10 max-w-5xl scroll-mt-28 md:mt-14">
+            <h3 class="flex flex-wrap items-center gap-3 text-xl font-extrabold md:text-2xl">{FT.heading(m.name)}
+              {m.badge && m.key !== a.module && <a href={pageHref(lang, 'ceni')} class="tap-pad rounded-full bg-hi px-3 py-1 text-sm font-bold text-hi-ink">{m.badge}</a>}
+            </h3>
+            <div class="mt-4 overflow-hidden rounded-2xl border border-line bg-surface-2 shadow-[var(--shadow)]">
+              <video controls playsinline preload="none" poster={m.poster} width="1280" height="720"
+                     class="block aspect-video h-auto w-full bg-surface-2" aria-label={FT.heading(m.name)}>
+                <source src={m.src} type="video/mp4" />
+                {m.track && <track kind="subtitles" src={m.track} srclang={lang} label={FT.track} default={lang === 'en'} />}
+              </video>
+            </div>
+            <figcaption class="mt-3 max-w-3xl text-[0.9375rem] leading-snug text-mut">{m.caption[lang]}{FT.langNote && <> <span class="font-semibold text-tx">{FT.langNote}</span></>}</figcaption>
+          </figure>
+        ))}
       </section>
     ))}
   </div>
