@@ -70,6 +70,41 @@ export const MODULE_FILMS: ModuleFilm[] = [
       en: 'The overview of machines and rent, a meter reading for one month and the month billed in one click, one invoice for each client.',
     },
   },
+  {
+    key: 'import_export', file: 'import-export', area: 'uvoz-izvoz',
+    caption: {
+      mk: 'Девизна фактура од странски добавувач во евра, со курсот од фактурата, трошоците за превоз, шпедиција и царина што влегуваат во набавната цена, приемницата за увоз и извозна фактура без ДДВ.',
+      en: 'A foreign supplier’s invoice in euros with the rate from the invoice, the transport, forwarding and customs costs that go into the purchase price, the import goods receipt and an export invoice without VAT.',
+    },
+  },
+  {
+    key: 'compare', file: 'compare', area: 'proizvodi',
+    caption: {
+      mk: 'Три машини една до друга, од страницата на производот: разликите, најниската цена и маржата, зачувана споредба и два купувачи со прометот и долгот.',
+      en: 'Three machines side by side, started from the product’s page: the differences, the lowest price and the margin, a saved comparison, and two customers with their turnover and debt.',
+    },
+  },
+  {
+    key: 'custom_fields', file: 'custom-fields', area: 'podesuvanja',
+    caption: {
+      mk: 'Формата за производи по ваше: преименувано поле, скриено поле, поле преместено горе и ново поле „Формат на хартија“ со листа вредности.',
+      en: 'The product form your way: a renamed field, a hidden field, a field moved to the top and a new “Paper size” field with a list of values.',
+    },
+  },
+  {
+    key: 'waste', file: 'waste', area: 'otpad',
+    caption: {
+      mk: 'Месечниот извештај за амбалажата по материјал, од девизните фактури: предупредувања и предлог, нов вид пакување со кутија и кеса, видот поставен на производот и месец спремен за пријава.',
+      en: 'The monthly packaging report by material, from the foreign-currency invoices: warnings and a suggestion, a new packaging type with a box and a bag, the type set on the product and a month ready to report.',
+    },
+  },
+  {
+    key: 'webpage', file: 'webpage', area: 'veb-prodavnica',
+    caption: {
+      mk: 'Производ што се гледа на веб, и врската со веб-продавницата во Подесувања: адреса, клучеви, магацини за веб-залиха, што чека да се прати и последната проверка.',
+      en: 'A product shown on the web, and the link to the online store in Settings: address, keys, warehouses for web stock, what is waiting to be sent and the last check.',
+    },
+  },
 ]
 
 export const FILM_TEXT: Record<Lang, { heading: (name: string) => string; langNote: string; track: string }> = {
