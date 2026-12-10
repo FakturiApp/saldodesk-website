@@ -16,12 +16,15 @@ interface Props {
   subpath?: string
   /** The language whose copy search engines should index (the wiki is Macedonian text). */
   canonicalLang?: Lang
+  /** The languages this page's text exists in (default: all). A wiki article with no English
+   *  translation passes ['mk'], so no language link points at the Macedonian copy under /en/. */
+  langs?: readonly Lang[]
   /** A page no search engine should list (the 404): no canonical, no language links. */
   noindex?: boolean
   /** Where the phone's bottom bar sends „Пробајте“ (default: the office's sign-up). */
   ctaHref?: string
 }
-const { lang, page, title, description, subpath, canonicalLang, noindex = false, ctaHref } = Astro.props
+const { lang, page, title, description, subpath, canonicalLang, noindex = false, ctaHref, langs = LANGS } = Astro.props
 const t = useT(lang)
 const site = Astro.site ?? new URL('https://saldodesk.mk')
 /** A title that already names SaldoDesk (SaldoDesk Express) gets no second „SaldoDesk". */
@@ -29,9 +32,11 @@ const fullTitle = title ? (title.includes('SaldoDesk') ? title : `${title} | Sal
 const desc = description ?? t('site.description')
 const hrefFor = (l: Lang) => (subpath ? `/${l}/${subpath}` : pageHref(l, page))
 const canonical = new URL(hrefFor(canonicalLang ?? lang), site).href
+/** Language links only between real translations; a page in one language alone gets none. */
+const alternates = !noindex && !canonicalLang && langs.length > 1 ? langs : []
 ---
 <!doctype html>
-<html lang={lang}>
+<html lang={lang} data-theme="dark">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
@@ -39,20 +44,21 @@ const canonical = new URL(hrefFor(canonicalLang ?? lang), site).href
     <meta name="description" content={desc} />
     {noindex && <meta name="robots" content="noindex" />}
     {!noindex && <link rel="canonical" href={canonical} />}
-    {!noindex && !canonicalLang && LANGS.map((l) => <link rel="alternate" hreflang={l} href={new URL(hrefFor(l), site).href} />)}
-    {!noindex && !canonicalLang && <link rel="alternate" hreflang="x-default" href={new URL(hrefFor('mk'), site).href} />}
+    {alternates.map((l) => <link rel="alternate" hreflang={l} href={new URL(hrefFor(l), site).href} />)}
+    {alternates.length > 0 && <link rel="alternate" hreflang="x-default" href={new URL(hrefFor(alternates.includes('mk') ? 'mk' : alternates[0]), site).href} />}
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <meta name="theme-color" content="#0d1220" media="(prefers-color-scheme: dark)" />
-    <meta name="theme-color" content="#f5ebd3" media="(prefers-color-scheme: light)" />
-    <!-- The theme is decided BEFORE the first paint: the visitor's own choice, else the
-         system's. Storage may be blocked (private window); then the system decides. -->
+    <meta name="theme-color" content="#0d1220" />
+    {/* The theme is decided BEFORE the first paint: the visitor's own choice, else dark (the
+        owner's rule: dark is the default). The page is marked dark already, so a visitor with no
+        script or blocked storage (private window) gets dark too. */}
     <script is:inline>
       (function () {
         var t = null
         try { t = localStorage.getItem('sd-theme') } catch (e) {}
-        if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+        if (t !== 'light') t = 'dark'
         document.documentElement.dataset.theme = t
+        if (t === 'light') document.querySelector('meta[name="theme-color"]').setAttribute('content', '#f5ebd3')
       })()
     </script>
     <meta property="og:type" content="website" />
@@ -102,6 +108,7 @@ const canonical = new URL(hrefFor(canonicalLang ?? lang), site).href
       label()
       btns.forEach((btn) => btn.addEventListener('click', () => {
         root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark'
+        document.querySelector('meta[name="theme-color"]')?.setAttribute('content', root.dataset.theme === 'dark' ? '#0d1220' : '#f5ebd3')
         try { localStorage.setItem('sd-theme', root.dataset.theme) } catch {}
         label()
       }))

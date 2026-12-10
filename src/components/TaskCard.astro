@@ -36,7 +36,7 @@ const dur = clips ? rec![recLang!]!.steps : null
     <div class="lg:col-start-1 lg:row-start-1">
       <div class="flex items-center gap-3">
         <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-surface-2 text-accent-tx"><Icon name={f.icon} class="h-5 w-5" /></span>
-        <!-- An h3 drops the base h3 letter-spacing and balancing, so both levels look the same. -->
+        {/* An h3 drops the base h3 letter-spacing and balancing, so both levels look the same. */}
         <H class:list={['text-xl font-extrabold md:text-2xl', level === 3 && 'tracking-normal [text-wrap:wrap]']}>{f.title[lang]}</H>
       </div>
       {badge && <p class="mt-3"><a href={pageHref(lang, 'ceni')} class="tap-pad inline-flex rounded-full bg-hi px-3 py-1 text-sm font-bold text-hi-ink">{badge}</a></p>}

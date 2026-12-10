@@ -12,7 +12,6 @@
 import Base from '../../layouts/Base.astro'
 import Arrow from '../../components/Arrow.astro'
 import Icon from '../../components/Icon.astro'
-import Todo from '../../components/Todo.astro'
 import PageHead from '../../components/PageHead.astro'
 import CtaBand from '../../components/CtaBand.astro'
 import { ADDONS, BUSINESS, COMPLEX_PRICE, EXTRA_USER, MODULES, MODULE_PRICE, PACKS, SAY_ORDER, SEO, SETUPS, SITE, WITH_OFFICE, YEAR_MONTHS, joinPackNames, joinWords, pack, packSaving, proOnly, readyPackFor, withModules, type ModKey, type PackKey } from '../../content/site'
@@ -85,16 +84,14 @@ const rows = ROWS.map((k) => ({
 const ctaHref = (k: PackKey) => (k === 'osnoven' ? signupUrl(lang) : packSignupUrl(lang, k))
 ---
 <Base lang={lang} page="ceni" title={SEO[lang].ceni.title} description={SEO[lang].ceni.description}>
-  <PageHead title={P.title} text={P.text}>
-    <p class="mt-3"><Todo lang={lang}>{P.todo}</Todo></p>
-  </PageHead>
+  <PageHead title={P.title} text={P.text} />
 
   <div data-period="year" data-plans>
-    <!-- ── Основен + modules by choice, with the calculator (owner 09.12, 10.12) ── -->
+    {/* ── Основен + modules by choice, with the calculator (owner 09.12, 10.12) ── */}
     <section id="osnoven" class="wrap scroll-mt-24 pb-16" aria-labelledby="build-title">
       <h2 id="build-title" class="text-[1.75rem] font-extrabold md:text-[2.25rem]">{P.build.title}</h2>
       <p class="mt-3 max-w-3xl text-mut md:text-lg">{P.build.text(n(MODULE_PRICE), n(COMPLEX_PRICE))}</p>
-      <!-- On a phone „Годишно“ gets the wider half: its badge must fit inside it down to 320 px. -->
+      {/* On a phone „Годишно“ gets the wider half: its badge must fit inside it down to 320 px. */}
       <div class="mt-7 grid w-full grid-cols-[4fr_5fr] gap-1 rounded-[1.4rem] border border-line bg-surface p-1.5 sm:inline-flex sm:w-auto sm:rounded-full" role="group" aria-label={`${P.month} / ${P.year}`}>
         <button type="button" data-set-period="month" class="period-btn min-h-12 rounded-2xl px-5 py-2.5 text-[0.9375rem] font-bold sm:rounded-full">{P.month}</button>
         <button type="button" data-set-period="year" class="period-btn flex min-h-12 flex-col items-center justify-center gap-0.5 rounded-2xl px-2 py-1.5 text-[0.9375rem] font-bold sm:block sm:rounded-full sm:px-5 sm:py-2">
@@ -134,7 +131,7 @@ const ctaHref = (k: PackKey) => (k === 'osnoven' ? signupUrl(lang) : packSignupU
           </a>
         </div>
 
-        <!-- The calculator: Основен plus the ticked modules. Without JavaScript it shows Основен. -->
+        {/* The calculator: Основен plus the ticked modules. Without JavaScript it shows Основен. */}
         <div class="card calc p-5 sm:p-7" data-calc data-base={base.monthly} data-months={YEAR_MONTHS} data-locale={lang === 'mk' ? 'de-DE' : 'en-US'}>
           <h3 class="text-xl font-extrabold">{C.title}</h3>
           <p class="mt-1 text-[0.9375rem] text-mut">{C.text}</p>
@@ -177,8 +174,8 @@ const ctaHref = (k: PackKey) => (k === 'osnoven' ? signupUrl(lang) : packSignupU
         </div>
       </div>
 
-      <!-- Express as a module inside SaldoDesk: its own place in the menu, the touch screen. -->
-      <div class="card mt-5 grid gap-6 p-6 sm:p-8 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] lg:items-center">
+      {/* Express as a module inside SaldoDesk: its own place in the menu, the touch screen. */}
+      <div id="express" class="card mt-5 grid scroll-mt-24 gap-6 p-6 sm:p-8 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] lg:items-center">
         <div>
           <div class="flex items-center gap-4">
             <span class="mod-tile mod-tile-lg"><Icon name="pin" class="h-6 w-6" /></span>
@@ -199,7 +196,7 @@ const ctaHref = (k: PackKey) => (k === 'osnoven' ? signupUrl(lang) : packSignupU
       </div>
     </section>
 
-    <!-- ── Example setups: every total computed from the data (owner 09.12) ──── -->
+    {/* ── Example setups: every total computed from the data (owner 09.12) ──── */}
     <section id="primeri" class="wrap scroll-mt-24 pb-16" aria-labelledby="setups-title">
       <h2 id="setups-title" class="text-[1.75rem] font-extrabold md:text-[2.25rem]">{S.title}</h2>
       <p class="mt-3 max-w-3xl text-mut md:text-lg">{S.text}</p>
@@ -239,7 +236,7 @@ const ctaHref = (k: PackKey) => (k === 'osnoven' ? signupUrl(lang) : packSignupU
       </ul>
     </section>
 
-    <!-- ── The packages by business, then Про (owner 10.12: „plans by business") ── -->
+    {/* ── The packages by business, then Про (owner 10.12: „plans by business") ── */}
     <section id="paketi" class="wrap scroll-mt-24 pb-16" aria-labelledby="ladder-title">
       <h2 id="ladder-title" class="text-[1.75rem] font-extrabold md:text-[2.25rem]">{L.title}</h2>
       <p class="mt-3 max-w-3xl text-mut md:text-lg">{L.text}</p>
@@ -255,7 +252,7 @@ const ctaHref = (k: PackKey) => (k === 'osnoven' ? signupUrl(lang) : packSignupU
                   <h3 class="text-xl leading-tight font-extrabold">{P.packs[p.key].name}</h3>
                 </div>
               </div>
-              <!-- Up to four lines, so the prices of cards side by side stand on one line. -->
+              {/* Up to four lines, so the prices of cards side by side stand on one line. */}
               <p class="mt-3 text-[0.9375rem] text-mut sm:min-h-[5.625rem]">{P.packs[p.key].who}</p>
               <p class="num mt-5">
                 <span class="price-month text-[2.25rem] font-extrabold leading-none">{n(p.monthly)}</span>
@@ -284,7 +281,7 @@ const ctaHref = (k: PackKey) => (k === 'osnoven' ? signupUrl(lang) : packSignupU
         })}
       </ul>
 
-      <!-- Про: every module, the recommended one. -->
+      {/* Про: every module, the recommended one. */}
       <div id="pro" class="plan-star relative mt-6 grid scroll-mt-24 gap-6 rounded-[2rem] p-6 sm:p-8 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] lg:gap-10">
         <p class="plan-star-badge">{P.star}</p>
         <div class="flex flex-col">
@@ -327,7 +324,7 @@ const ctaHref = (k: PackKey) => (k === 'osnoven' ? signupUrl(lang) : packSignupU
       </div>
     </section>
 
-    <!-- ── SaldoDesk for Windows: one installer, two icons, offline (owner 04.12) ── -->
+    {/* ── SaldoDesk for Windows: one installer, two icons, offline (owner 04.12) ── */}
     <section id="windows" class="wrap scroll-mt-24 pb-16" aria-labelledby="windows-title">
       <div class="card grid gap-8 rounded-[2rem] p-6 sm:p-8 lg:grid-cols-2">
         <div>
@@ -353,7 +350,7 @@ const ctaHref = (k: PackKey) => (k === 'osnoven' ? signupUrl(lang) : packSignupU
       </div>
     </section>
 
-    <!-- ── The comparison: every package side by side ────────────────────────── -->
+    {/* ── The comparison: every package side by side ────────────────────────── */}
     <section class="wrap pb-16" aria-labelledby="compare-title">
       <h2 id="compare-title" class="text-[1.75rem] font-extrabold md:text-[2.25rem]">{P.compareTitle}</h2>
       <p class="mt-3 max-w-3xl text-mut md:text-lg">{P.compareText}</p>
@@ -426,7 +423,7 @@ const ctaHref = (k: PackKey) => (k === 'osnoven' ? signupUrl(lang) : packSignupU
     </section>
   </div>
 
-  <!-- ── The modules up close, each with an example ─────────────────────────── -->
+  {/* ── The modules up close, each with an example ─────────────────────────── */}
   <section id="moduli" class="wrap scroll-mt-24 pb-16" aria-labelledby="modules-title">
     <h2 id="modules-title" class="text-[1.75rem] font-extrabold md:text-[2.25rem]">{P.modulesTitle}</h2>
     <p class="mt-3 max-w-3xl text-mut md:text-lg">{P.modulesText}</p>

@@ -77,7 +77,11 @@ export function articleDescription(body: string | undefined): string | null {
     .map((p) => p.trim())
     .find((p) => p && !/^(#|!|\||>|-|\*\s|\d+\.\s|<|```|:::)/.test(p))
   if (!para) return null
-  const text = para
+  // A list straight under the paragraph (no blank line) belongs to the list, not the description:
+  // cut at its first item, so „…без поправка:“ ends the text and the ':' rule below applies.
+  const lines = para.split('\n')
+  const listAt = lines.findIndex((l) => /^\s*([-*]|\d+\.)\s/.test(l))
+  const text = (listAt > 0 ? lines.slice(0, listAt).join('\n') : para)
     .replace(/!\[[^\]]*\]\([^)]*\)/g, '')
     .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
     .replace(/[*_`]/g, '')

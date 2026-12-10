@@ -27,6 +27,8 @@ const topic = EXPRESS_HELP_TOPICS.find((x) => x.key === a.data.topic)
 const home = pageHref(lang, 'pomosh')
 const xhome = `${home}express/`
 const textLang = a.translated ? lang : 'mk'
+/** The languages this article is written in: Macedonian always, others where translated. */
+const langs = (await Promise.all(LANGS.map(async (l) => ((await helpArticles(l, 'express')).find((x) => x.id === slug)?.translated ? l : null)))).filter((l): l is Lang => l !== null)
 const description = articleDescription(a.entry.body) ?? X.describe(a.data.title)
 const site = Astro.site ?? new URL('https://saldodesk.mk')
 /** Помош › SaldoDesk Express › topic › article, for search results (schema.org BreadcrumbList). */
@@ -41,7 +43,7 @@ const crumbs = JSON.stringify({
   ],
 })
 ---
-<Base lang={lang} page="pomosh" subpath={`pomosh/express/${a.id}/`} canonicalLang={a.translated ? undefined : 'mk'}
+<Base lang={lang} page="pomosh" subpath={`pomosh/express/${a.id}/`} canonicalLang={a.translated ? undefined : 'mk'} langs={langs}
       title={`${a.data.title} | ${program}`} description={description} ctaHref={kasaSignupUrl(lang)}>
   <script is:inline type="application/ld+json" slot="head" set:html={crumbs} />
   <article class="wrap grid gap-10 pt-12 pb-16 md:pt-16 lg:grid-cols-[1fr_20rem]">

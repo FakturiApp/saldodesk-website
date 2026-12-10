@@ -6,9 +6,9 @@
  *   dark  — night with mint patches, exactly as first built („brilliant");
  *   light — the same style, but a GOLDEN, creamy paper instead of plain white.
  * Components use only the semantic tokens below; the theme swaps their values.
+ * Dark is the default (owner): plain :root is the night, light only when chosen.
  * The theme is set on <html data-theme> before first paint (Base.astro). */
 
-:root,
 :root[data-theme='light'] {
   color-scheme: light;
   --bg: #f5ebd3;           /* golden cream page */
@@ -32,6 +32,7 @@
   --invert-tx: #eef1f7;
 }
 
+:root,
 :root[data-theme='dark'] {
   color-scheme: dark;
   --bg: #0d1220;           /* the logo's night */
@@ -260,7 +261,7 @@
 /* On paper (a help article printed for the counter, 07.12): black on white whatever the theme,
    only the page's own content: no header, footer, menus, glows or calls to try it. */
 @media print {
-  :root, :root[data-theme='dark'] {
+  :root, :root[data-theme='dark'], :root[data-theme='light'] {
     color-scheme: light;
     --bg: #fff; --surface: #fff; --surface-2: #f1f1f1; --line: #c8c8c8; --tx: #000; --mut: #333;
     --accent-tx: #0a6a4f; --info-tx: #24578f; --info-bg: #eef1f6; --warn-tx: #a3332b;

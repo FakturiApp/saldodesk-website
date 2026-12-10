@@ -41,7 +41,7 @@ const moon = '<path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z"/>'
         <svg class="theme-moon h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={moon} />
       </button>
       <a href={loginUrl(lang)} class="hidden min-h-11 items-center whitespace-nowrap rounded-full px-3 py-2 text-[0.9375rem] font-semibold text-tx hover:bg-surface-2 lg:inline-flex xl:px-3.5">{t('cta.login')}</a>
-      <!-- On a phone the call to try it lives in the bar at the bottom (MobileCta). -->
+      {/* On a phone the call to try it lives in the bar at the bottom (MobileCta). */}
       <a href={trialHref} class="pill pill-accent pill-sm hidden sm:inline-flex" data-event="cta_trial_click" data-section="header">
         <span>{t('cta.trial')}</span><span class="pill-arrow"><Arrow /></span>
       </a>
@@ -53,7 +53,7 @@ const moon = '<path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z"/>'
   </div>
 </header>
 
-<!-- Phone and tablet menu: the whole screen, big targets, everything one thumb away. -->
+{/* Phone and tablet menu: the whole screen, big targets, everything one thumb away. */}
 <div id="site-menu" data-menu hidden role="dialog" aria-modal="true" aria-label={t('menu')} class="site-menu fixed inset-0 z-50 flex flex-col bg-bg lg:hidden">
   <div class="flex h-16 shrink-0 items-center justify-between px-4 pt-2">
     <a href={pageHref(lang)} aria-label="SaldoDesk"><Logo /></a>

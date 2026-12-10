@@ -5,8 +5,8 @@ interface Props { lang: Lang; page?: Page; subpath?: string }
 const { lang, page, subpath } = Astro.props
 const t = useT(lang)
 ---
-<!-- Each language is the SAME page in another language. The choice is remembered for
-     the root page's one-time pick (src/pages/index.astro). -->
+{/* Each language is the SAME page in another language. The choice is remembered for
+     the root page's one-time pick (src/pages/index.astro). */}
 <ul class="flex items-center gap-0.5 text-[0.8125rem] font-bold tracking-wide" aria-label={t('lang.label')}>
   {LANGS.map((l) => (
     <li>

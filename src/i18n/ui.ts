@@ -26,10 +26,10 @@ export const signupUrl = (lang: Lang) => `${APP_URL}?signup=1&lang=${lang}`
 export const loginUrl = (lang: Lang) => `${APP_URL}?lang=${lang}`
 /** Express's door (the app's `/kasa`): a new company, Основен with the Express module on its free trial (owner 10.12: no till-only package). */
 export const kasaSignupUrl = (lang: Lang) => `${APP_URL}kasa?signup=1&lang=${lang}`
-/** A package by business (owner 10.12: Продавница, Работилница, Угостителство, Велепродажба): the
- *  office's sign-up, opening the firm on that package with its modules as a 30-day trial. The
+/** A package by business (owner 10.12: Продавница, Работилница, Угостителство, Велепродажба) or Про:
+ *  the office's sign-up, opening the firm on that package with its modules on its free trial. The
  *  app takes the same codes (editions.py SIGNUP_PLANS). */
-export const packSignupUrl = (lang: Lang, pack: 'prodavnica' | 'rabotilnica' | 'ugostitelstvo' | 'veleprodazba') =>
+export const packSignupUrl = (lang: Lang, pack: 'prodavnica' | 'rabotilnica' | 'ugostitelstvo' | 'veleprodazba' | 'pro') =>
   `${APP_URL}?signup=1&lang=${lang}&package=${pack}`
 
 /** The pages besides the home page. One slug in every language, so switching
@@ -103,7 +103,7 @@ const en: typeof mk = {
   'lang.label': 'Language',
   'nav.main': 'Main menu',
   'cta.trial': 'Try it free',
-  'cta.trialShort': 'Try free',
+  'cta.trialShort': 'Try it free',
   'cta.login': 'Log in',
   'theme.toLight': 'Light theme',
   'theme.toDark': 'Dark theme',

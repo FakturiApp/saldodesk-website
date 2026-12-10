@@ -23,6 +23,8 @@ const topic = HELP_TOPICS.find((x) => x.key === a.data.topic)
 const badge = planBadge(lang, a.id, a.data.module)
 const home = pageHref(lang, 'pomosh')
 const textLang = a.translated ? lang : 'mk'
+/** The languages this article is written in: Macedonian always, others where translated. */
+const langs = (await Promise.all(LANGS.map(async (l) => ((await helpArticles(l)).find((x) => x.id === slug)?.translated ? l : null)))).filter((l): l is Lang => l !== null)
 const description = articleDescription(a.entry.body) ?? C.describe(a.data.title)
 const site = Astro.site ?? new URL('https://saldodesk.mk')
 /** Помош › topic › article, for search results (schema.org BreadcrumbList). */
@@ -36,7 +38,7 @@ const crumbs = JSON.stringify({
   ],
 })
 ---
-<Base lang={lang} page="pomosh" subpath={`pomosh/${a.id}/`} canonicalLang={a.translated ? undefined : 'mk'} title={a.data.title} description={description}>
+<Base lang={lang} page="pomosh" subpath={`pomosh/${a.id}/`} canonicalLang={a.translated ? undefined : 'mk'} langs={langs} title={a.data.title} description={description}>
   <script is:inline type="application/ld+json" slot="head" set:html={crumbs} />
   <article class="wrap grid gap-10 pt-12 pb-16 md:pt-16 lg:grid-cols-[1fr_20rem]">
     <div class="min-w-0">

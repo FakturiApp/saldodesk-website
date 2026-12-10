@@ -42,7 +42,7 @@ const PROGRAMS = [
     <div class="glow-fade" aria-hidden="true"><div class="glow -right-32 -top-24 h-[28rem] w-[28rem]" style="background:var(--glow-a)"></div></div>
     <div class="wrap relative pt-14 pb-8 md:pt-20">
       <h1 class="text-[2.4rem] md:text-[3.5rem]">{C.title}</h1>
-      <!-- The switch: which program's guides. -->
+      {/* The switch: which program's guides. */}
       <nav aria-label={K.pick} class="mt-7 grid max-w-3xl gap-3 sm:grid-cols-2">
         {PROGRAMS.map((p) => (
           <a href={p.href} aria-current={p.key === program ? 'page' : undefined}

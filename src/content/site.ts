@@ -1,7 +1,7 @@
 // The site's own words, in Macedonian and English (owner 2026-11-26: short, plain,
 // natural language; a tab per page). The tasks live in src/content/tasks/, the areas in areas.ts.
 // Every claim must be true of the app today (brief 01 §9). `**…**` = highlighted words.
-// PRICES AND WHAT EACH PACKAGE HOLDS ARE EXAMPLES until the owner sets them; the pages say so in a <Todo>.
+// Prices and what each package holds are final (owner 10.12).
 
 import type { Lang } from '../i18n/ui'
 
@@ -232,7 +232,6 @@ const mk = {
   prices: {
     title: 'Цени',
     text: 'Пробајте бесплатно. Потоа плаќате по фактура.',
-    todo: 'цените и составот на пакетите се примерни',
     month: 'Месечно',
     year: 'Годишно',
     yearBadge: (free: number) => (free === 1 ? '1 месец бесплатно' : `${free} месеци бесплатно`),
@@ -536,7 +535,6 @@ const en: typeof mk = {
   prices: {
     title: 'Pricing',
     text: 'Try it free. After that, you pay by invoice.',
-    todo: 'example prices and package contents',
     month: 'Monthly',
     year: 'Yearly',
     yearBadge: (free: number) => (free === 1 ? '1 month free' : `${free} months free`),

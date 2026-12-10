@@ -55,7 +55,7 @@ const PRODUCTS = [
 ] as const
 ---
 <Base lang={lang} page="kako-raboti" title={SEO[lang]['kako-raboti'].title} description={SEO[lang]['kako-raboti'].description}>
-  <!-- Before the first paint: a link meant for the till opens on the till (no flash of the office). -->
+  {/* Before the first paint: a link meant for the till opens on the till (no flash of the office). */}
   <script is:inline>
     (function () {
       // A part of the till (#x-…) opens the till; `?p=express` too, unless a part of the office is named.
@@ -66,7 +66,7 @@ const PRODUCTS = [
   <noscript><style>[data-panel] { display: block !important; } [data-products] { display: none !important; }</style></noscript>
 
   <PageHead title={K.title} text={K.text}>
-    <!-- The switch: which program to walk through. -->
+    {/* The switch: which program to walk through. */}
     <div role="tablist" aria-label={K.pick} class="mt-7 grid max-w-3xl gap-3 sm:grid-cols-2" data-products
          data-signup-office={signupUrl(lang)} data-signup-express={kasaSignupUrl(lang)}>
       {PRODUCTS.map((p, i) => (
@@ -86,10 +86,10 @@ const PRODUCTS = [
     </div>
   </PageHead>
 
-  <!-- ─────────────── SaldoDesk (the office) ─────────────── -->
+  {/* ─────────────── SaldoDesk (the office) ─────────────── */}
   <div id="p-office" role="tabpanel" aria-labelledby="tab-office" data-panel="office">
-    <!-- On a phone: every part in one sticky row of chips with their full names, scrolled
-         sideways; the part being read is lit and kept in view. -->
+    {/* On a phone: every part in one sticky row of chips with their full names, scrolled
+         sideways; the part being read is lit and kept in view. */}
     <nav aria-label={K.officeIndex} class="chipbar sticky top-16 z-20 -mt-4 mb-2 border-y border-line bg-bg/90 backdrop-blur md:top-[4.75rem] lg:hidden" data-chipbar>
       <ul class="relative flex gap-2 overflow-x-auto px-4 py-2.5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
         {AREAS.map((a) => (
@@ -119,8 +119,8 @@ const PRODUCTS = [
       </ul>
     </nav>
 
-    <!-- The rail: the same parts as symbols, out of the way on the left. It opens on hover (on a
-         phone, on a tap of its button). The part being read is lit; the arrow goes to the top. -->
+    {/* The rail: the same parts as symbols, out of the way on the left. It opens on hover (on a
+         phone, on a tap of its button). The part being read is lit; the arrow goes to the top. */}
     <aside class="rail fixed left-4 top-1/2 z-30 -translate-y-1/2 max-lg:hidden" data-rail aria-label={K.railLabel}>
       <div class="rail-panel rounded-[1.6rem] border border-line bg-surface/90 p-1.5 shadow-[var(--shadow)] backdrop-blur">
         <button type="button" data-rail-top class="rail-item" aria-label={K.top}>
@@ -184,7 +184,7 @@ const PRODUCTS = [
     ))}
   </div>
 
-  <!-- ─────────────── SaldoDesk Express (the till) ─────────────── -->
+  {/* ─────────────── SaldoDesk Express (the till) ─────────────── */}
   <div id="p-express" role="tabpanel" aria-labelledby="tab-express" data-panel="express">
     <div class="wrap pb-6">
       <h2 class="flex flex-wrap items-center gap-3 text-3xl md:text-[2.5rem]">{E.eyebrow}
