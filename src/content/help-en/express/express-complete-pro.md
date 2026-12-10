@@ -3,7 +3,7 @@ title: How do I get Express, and what is in the packages?
 topic: faq
 order: 1
 related: [shto-e-saldodesk-express, podesuvanja, navigacija]
-keywords: [package, packages, express, complete, pro, basic, office, invoices, warehouse, purchasing, bookkeeping, difference, plan, module, modules, trial]
+keywords: [package, packages, express, pro, shop, workshop, hospitality, wholesale, basic, office, invoices, warehouse, purchasing, bookkeeping, difference, plan, module, modules, trial]
 ---
 <!-- English translation of src/content/help/express/express-complete-pro.md. Translate again when that file changes. -->
 
@@ -14,7 +14,7 @@ Express is one module, with the quick sale and with the tables, the kitchen and 
 
 ## How to add it
 1. In the office, at the top right, click your name, then **Modules**.
-2. At **Express: quick fiscal receipt**, click **Start free trial**. For a café or a restaurant, click the same button at **Express: tables, kitchen and bar**: it includes the quick fiscal receipt too.
+2. At **Express**, click **Start free trial**. Express has both the quick sale and the tables, the kitchen and the bar.
 3. **Express** appears at the top, among the tabs. Click it and the till opens.
 
 In the office, in the menu for a new document, **Quick fiscal receipt (Express)** opens the selling screen at once. To go back to the office, use the **Office** button at the top right of the till.
@@ -22,11 +22,16 @@ In the office, in the menu for a new document, **Quick fiscal receipt (Express)*
 ## When the trial ends
 Express disappears from the menu, and the products, receipts and takings stay. If you need it again, **Modules** shows **Contact us to activate this module**: we turn it on and it is paid like any other module.
 
-## Ready packages
-1. **Complete**: Basic with Express, Warehouse management, Purchasing and Finance.
-2. **Pro**: all modules of SaldoDesk. It is the recommended full package.
+## Packages by business
+Instead of module by module, a company can take a package for its line of business. Each package is Basic with the modules that business uses:
 
-If the company is on Complete or Pro, Express is already included, with no trial.
+1. **Shop**: Express and Purchasing.
+2. **Workshop**: Service, Purchasing and Recurring invoices.
+3. **Hospitality**: Express, Warehouse management and Purchasing.
+4. **Wholesale**: Warehouse management, Purchasing, Finance and Analysis reports.
+5. **Pro**: all modules of SaldoDesk. It is the recommended full package.
+
+If the company is on Shop, Hospitality or Pro, Express is already included, with no trial.
 
 ## A company that has only the till
 Before, a company could open only a till, without the office. Such a company adds the office like this:

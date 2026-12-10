@@ -13,7 +13,7 @@ A new company signs up from the sign-in page. There it says **New company on Sal
 ## The setup steps
 When a manager or the owner opens the till for the first time, it opens the setup steps by itself. At the top you see how many steps there are and how far you have got.
 
-1. **What kind of place is it?** Choose **Shop** or **Café / restaurant**. If the company's package has no tables, Café / restaurant is grey.
+1. **What kind of place is it?** Choose **Shop** or **Café / restaurant**.
 2. Tap **Next**.
 3. **What do we start from?** Choose **My own products** if you already have the products or will bring them in from Excel. Or choose a ready menu: **Café-bar (Macedonian menu)** for a café or restaurant, or **Small shop**. Under the name it says how many categories and products it has. You change the prices later. With **Café-bar (Macedonian menu)**, the question **Keep stock of the drinks sold by the bottle or can?** appears under the menus. With **Yes**, the water, soft drinks, beer and wine sold by the bottle are counted: each sale takes one. With **No** (the starting choice), everything is sold without counting. You can change it later for each product or for a whole category, in **Products and prices**.
 4. Tap **Next**.
