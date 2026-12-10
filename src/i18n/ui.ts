@@ -24,7 +24,7 @@ export const APP_URL = (import.meta.env.PUBLIC_APP_URL || 'https://app.saldodesk
  *                in there — straight into the program. */
 export const signupUrl = (lang: Lang) => `${APP_URL}?signup=1&lang=${lang}`
 export const loginUrl = (lang: Lang) => `${APP_URL}?lang=${lang}`
-/** SaldoDesk Express's own door (the app's `/kasa`): the till's sign-up, with its packages. */
+/** Express's door (the app's `/kasa`): a new company, Основен with the Express module on its free trial (owner 10.12: no till-only package). */
 export const kasaSignupUrl = (lang: Lang) => `${APP_URL}kasa?signup=1&lang=${lang}`
 /** SaldoDesk Complete: the office's sign-up, opening the firm on Complete (Основен + the whole Express + Магацинско, Набавки, Финансии), a 30-day trial. */
 export const completeSignupUrl = (lang: Lang) => `${APP_URL}?signup=1&lang=${lang}&package=complete`

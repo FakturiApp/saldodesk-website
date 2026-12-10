@@ -87,6 +87,7 @@ export const TASKS: Task[] = [
       { mk: 'Долу се купувачите и производите што најмногу пораснале и паднале.', en: 'Below are the customers and products that grew and fell the most.' },
       { mk: 'Кликнете „Извези во Excel“ за истата споредба.', en: 'Click “Export to Excel” for the same comparison.' },
     ],
+    module: 'analysis',
     help: ['sporedba-na-periodi', 'izveshtaj-po-period'],
   },
 ]

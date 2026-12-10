@@ -8,7 +8,7 @@ import Arrow from '../../components/Arrow.astro'
 import Icon from '../../components/Icon.astro'
 import AppShot from '../../components/AppShot.astro'
 import CtaBand from '../../components/CtaBand.astro'
-import { LADDER, PACKS, SITE } from '../../content/site'
+import { PACKS, SITE } from '../../content/site'
 import Todo from '../../components/Todo.astro'
 import { shotSrc } from '../../content/shots'
 import AppIcon from '../../components/AppIcon.astro'
@@ -62,14 +62,15 @@ const app = JSON.stringify({
     </div>
   </section>
 
-  {/* The three products (owner 07.12): what each is, who it is for, why you would pick it.
-      Pro is the recommended one, as on Цени. Prices are Цени's examples (the Todo below). */}
+  {/* Основен and the two ready packages (owner 07.12, 10.12: Express is a module, not a
+      package): what each is, who it is for, why you would pick it. Pro is the recommended one,
+      as on Цени. Prices are Цени's examples (the Todo below). */}
   <section class="wrap py-14 md:py-20" aria-labelledby="products-title">
     <h2 id="products-title" class="text-3xl md:text-[2.75rem]">{PR.title}</h2>
     <p class="mt-4 max-w-2xl text-lg text-mut">{PR.text}</p>
     <ul class="mt-10 grid gap-6 sm:gap-5 lg:grid-cols-3">
-      {LADDER.map((p) => {
-        const c = PR.cards[p.key as 'express' | 'complete' | 'pro']
+      {PACKS.map((p) => {
+        const c = PR.cards[p.key]
         return (
           <li class:list={['relative flex flex-col rounded-[2rem] p-6 sm:p-7', p.star ? 'plan-star' : 'card']}>
             {p.star && <p class="plan-star-badge">{names.star}</p>}
@@ -97,7 +98,7 @@ const app = JSON.stringify({
               <a href={`${pageHref(lang, 'ceni')}#${p.key}`} class:list={['pill justify-between', p.star ? 'pill-accent' : 'pill-solid']} data-event="products_click" data-section={`home-${p.key}`}>
                 <span>{PR.priceLink}</span><span class="pill-arrow"><Arrow /></span>
               </a>
-              {p.key === 'express' && <a href={pageHref(lang, 'kako-raboti') + '?p=express'} class="inline-flex min-h-11 items-center gap-2 self-start font-bold underline decoration-hi decoration-4 underline-offset-4">{PR.expressLink} <Arrow /></a>}
+              {p.key === 'osnoven' && <a href={pageHref(lang, 'kako-raboti') + '?p=express'} class="inline-flex min-h-11 items-center gap-2 self-start font-bold underline decoration-hi decoration-4 underline-offset-4">{PR.expressLink} <Arrow /></a>}
             </div>
           </li>
         )

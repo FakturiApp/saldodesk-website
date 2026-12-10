@@ -69,6 +69,7 @@ export const TASKS: Task[] = [
       { mk: 'Под „Ставки“ изберете производ.', en: 'Under “Lines”, choose a product.' },
       { mk: 'Кликнете „Зачувај“.', en: 'Click “Save”.' },
     ],
+    module: 'recurring',
     help: ['povtoruvachki-fakturi', 'nacrt-ili-izdadena'],
   },
 ]
