@@ -1,6 +1,6 @@
 ---
 // SaldoDesk Express has no page of its own (owner 08.12): it lives under „Како работи“,
-// the Express part (?p=express). This old address only sends visitors there, and stays
+// the Express part (#express, among the modules since 12.12). This old address only sends visitors there, and stays
 // out of search results and the sitemap.
 import { LANGS, type Lang, pageHref, useT } from '../../i18n/ui'
 
@@ -8,7 +8,7 @@ export function getStaticPaths() {
   return LANGS.map((lang) => ({ params: { lang } }))
 }
 const lang = Astro.params.lang as Lang
-const to = `${pageHref(lang, 'kako-raboti')}?p=express`
+const to = `${pageHref(lang, 'kako-raboti')}#express`
 /** The canonical, absolute on the site's own address (astro.config.mjs `site`). */
 const canonical = new URL(to, Astro.site ?? 'https://saldodesk.mk').href
 const description = useT(lang)('desc.express')
@@ -22,7 +22,7 @@ const description = useT(lang)('desc.express')
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     <title>SaldoDesk Express</title>
-    <script is:inline define:vars={{ to }}>location.replace(to + location.hash)</script>
+    <script is:inline define:vars={{ to }}>location.replace(location.hash.length > 1 ? to.replace(/#.*$/, location.hash) : to)</script>
   </head>
   <body><a href={to}>SaldoDesk Express</a></body>
 </html>

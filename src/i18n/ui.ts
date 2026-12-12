@@ -38,7 +38,7 @@ export const PAGES = ['kako-raboti', 'ceni', 'pomosh', 'kontakt', 'uslovi', 'pri
 export type Page = (typeof PAGES)[number]
 
 /** The tabs in the top bar (owner 2026-11-26: Функции and Преглед became one, „Како работи";
- *  08.12: no tab of its own for SaldoDesk Express; it lives under „Како работи“, ?p=express). */
+ *  08.12: no tab of its own for SaldoDesk Express; it lives under „Како работи“, #express, among the modules). */
 export const NAV: Page[] = ['kako-raboti', 'ceni', 'pomosh', 'kontakt']
 
 const mk = {

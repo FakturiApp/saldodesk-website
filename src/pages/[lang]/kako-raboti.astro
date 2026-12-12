@@ -2,9 +2,10 @@
 // Како работи (owner 2026-11-26): Функции and Преглед made one. The program, area by area in
 // the order of its own menu; in each area a real screen to explore, then the tasks done there
 // with their steps, pictures and the full guides.
-// 07.12 (owner): ONE page for both programs — a switch at the top chooses SaldoDesk (the office)
-// or SaldoDesk Express (the till, every step a short video from scripts/record-express.mjs).
-// `?p=express` (or a link to one of the till's parts, `#x-…`) opens it on Express.
+// 12.12 (owner): Express is a module like the others, so it is one of the parts here, before
+// the other modules: its film, then the till part by part, every step a short video from
+// scripts/record-express.mjs. No switch between two programs any more; the old addresses
+// (`?p=express`, a till part `#x-…`) land on it.
 import Base from '../../layouts/Base.astro'
 import Arrow from '../../components/Arrow.astro'
 import PageHead from '../../components/PageHead.astro'
@@ -18,7 +19,7 @@ import { shotSrc } from '../../content/shots'
 import { MODULE_FILMS, FILM_TEXT } from '../../content/moduleFilms'
 import TaskCard from '../../components/TaskCard.astro'
 import { helpArticles } from '../../content/helpCopy'
-import { LANGS, type Lang, kasaSignupUrl, pageHref, signupUrl } from '../../i18n/ui'
+import { LANGS, type Lang, kasaSignupUrl, pageHref } from '../../i18n/ui'
 import { existsSync } from 'node:fs'
 import path from 'node:path'
 
@@ -49,54 +50,41 @@ const filmsOf = (area: string) => MODULE_FILMS.filter((m) => m.area === area && 
   track: pub(`${m.file}-${lang}.vtt`) ? `/video/${m.file}-${lang}.vtt` : undefined,
 }))
 const FT = FILM_TEXT[lang]
-const PRODUCTS = [
-  { key: 'office', icon: 'invoice', ...K.office },
-  { key: 'express', icon: 'store', ...K.till },
-] as const
+/** Express's name, as Цени and every module film name it. */
+const XNAME = SITE[lang].prices.mods.kasa.name
+/** Every part of the page in order: the app's own parts, then Express first among the modules
+ *  (the office's Express tab), then the other modules and Подесувања. */
+const firstModule = AREAS.findIndex((a) => a.module)
+const PARTS = [
+  ...AREAS.slice(0, firstModule).map((a) => ({ id: a.id, icon: a.icon, title: a.title[lang], area: a })),
+  { id: 'express', icon: 'store' as const, title: XNAME, area: null },
+  ...AREAS.slice(firstModule).map((a) => ({ id: a.id, icon: a.icon, title: a.title[lang], area: a })),
+]
 ---
 <Base lang={lang} page="kako-raboti" title={SEO[lang]['kako-raboti'].title} description={SEO[lang]['kako-raboti'].description}>
-  {/* Before the first paint: a link meant for the till opens on the till (no flash of the office). */}
+  {/* The old address of the till's part (`?p=express`, 07.12 to 12.12) is Express's part now:
+       changed before the page is laid out, so the browser's own jump lands on it. */}
   <script is:inline>
     (function () {
-      // A part of the till (#x-…) opens the till; `?p=express` too, unless a part of the office is named.
-      var p = new URLSearchParams(location.search).get('p'), h = location.hash
-      if (/^#x-/.test(h) || (p === 'express' && h.length < 2)) document.documentElement.dataset.product = 'express'
+      var u = new URL(location.href)
+      if (u.searchParams.get('p') !== 'express') return
+      u.searchParams.delete('p')
+      if (u.hash.length < 2) u.hash = 'express'
+      history.replaceState(null, '', u)
     })()
   </script>
-  <noscript><style>[data-panel] { display: block !important; } [data-products] { display: none !important; }</style></noscript>
+  <PageHead title={K.title} text={K.text} />
 
-  <PageHead title={K.title} text={K.text}>
-    {/* The switch: which program to walk through. */}
-    <div role="tablist" aria-label={K.pick} class="mt-7 grid max-w-3xl gap-3 sm:grid-cols-2" data-products
-         data-signup-office={signupUrl(lang)} data-signup-express={kasaSignupUrl(lang)}>
-      {PRODUCTS.map((p, i) => (
-        <button type="button" role="tab" id={`tab-${p.key}`} aria-controls={`p-${p.key}`} data-prod-tab={p.key}
-                aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1}
-                class="prod card flex min-h-[4.75rem] items-center gap-3.5 p-3.5 text-left transition sm:p-4">
-          <span class="prod-ic grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-surface-2 text-accent-tx"><AppIcon name={p.icon} class="h-5 w-5" /></span>
-          <span class="min-w-0">
-            <span class="block text-lg font-extrabold leading-tight">{p.name}</span>
-            <span class="mt-0.5 block text-[0.9375rem] leading-snug text-mut">{p.sub}</span>
-          </span>
-          <span class="prod-tick ml-auto grid h-7 w-7 shrink-0 place-items-center rounded-full" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5" /></svg>
-          </span>
-        </button>
-      ))}
-    </div>
-  </PageHead>
-
-  {/* ─────────────── SaldoDesk (the office) ─────────────── */}
-  <div id="p-office" role="tabpanel" aria-labelledby="tab-office" data-panel="office">
+  <div>
     {/* On a phone: every part in one sticky row of chips with their full names, scrolled
          sideways; the part being read is lit and kept in view. */}
     <nav aria-label={K.officeIndex} class="chipbar sticky top-16 z-20 -mt-4 mb-2 border-y border-line bg-bg/90 backdrop-blur md:top-[4.75rem] lg:hidden" data-chipbar>
       <ul class="relative flex gap-2 overflow-x-auto px-4 py-2.5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
-        {AREAS.map((a) => (
+        {PARTS.map((a) => (
           <li class="shrink-0">
             <a href={`#${a.id}`} data-chip={a.id} class="chip flex h-11 items-center gap-2 rounded-full border border-line bg-surface pr-4 pl-1.5 text-[0.9375rem] font-semibold whitespace-nowrap">
               <span class="grid h-7 w-7 place-items-center rounded-full bg-surface-2 text-accent-tx"><AppIcon name={a.icon} class="h-4 w-4" /></span>
-              {a.title[lang]}
+              {a.title}
             </a>
           </li>
         ))}
@@ -105,13 +93,13 @@ const PRODUCTS = [
 
     <nav aria-label={K.officeIndex} class="wrap pb-6 max-lg:hidden" data-index>
       <ul class="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6">
-        {AREAS.map((a, i) => (
+        {PARTS.map((a, i) => (
           <li>
             <a href={`#${a.id}`} class="card group flex h-full items-center gap-3 p-3.5 transition hover:-translate-y-0.5 hover:border-accent">
               <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-surface-2 text-accent-tx transition group-hover:bg-accent group-hover:text-accent-ink"><AppIcon name={a.icon} class="h-5 w-5" /></span>
               <span class="min-w-0">
                 <span class="num block text-[0.6875rem] font-bold text-mut">{String(i + 1).padStart(2, '0')}</span>
-                <span class="block text-[0.9375rem] font-bold leading-tight">{a.title[lang]}</span>
+                <span class="block text-[0.9375rem] font-bold leading-tight">{a.title}</span>
               </span>
             </a>
           </li>
@@ -128,16 +116,63 @@ const PRODUCTS = [
           <span class="rail-label">{K.top}</span>
         </button>
         <span class="mx-2 my-1 block h-px bg-line" aria-hidden="true"></span>
-        {AREAS.map((a) => (
+        {PARTS.map((a) => (
           <a href={`#${a.id}`} data-area-link={a.id} class="rail-item">
             <span class="rail-ic"><AppIcon name={a.icon} class="h-[1.15rem] w-[1.15rem]" /></span>
-            <span class="rail-label">{a.title[lang]}</span>
+            <span class="rail-label">{a.title}</span>
           </a>
         ))}
       </div>
     </aside>
 
-    {AREAS.map((a, i) => (
+    {PARTS.map(({ area: a }, i) => a === null ? (
+      /* ── Express, the till: a module like the others (owner 12.12) ── */
+      <section id="express" data-area data-flash class="flash wrap relative scroll-mt-28 py-10 md:py-20">
+        <header class="flex flex-wrap items-center gap-3 md:gap-4">
+          <span class="num text-3xl font-extrabold text-accent-tx md:text-5xl">{String(i + 1).padStart(2, '0')}</span>
+          <span class="grid h-12 w-12 place-items-center rounded-2xl bg-accent text-accent-ink"><AppIcon name="store" /></span>
+          <div>
+            <h2 class="flex flex-wrap items-center gap-3 text-3xl md:text-[2.5rem]">{XNAME}
+              {moduleBadge('kasa', lang) && <a href={pageHref(lang, 'ceni')} class="tap-pad rounded-full bg-hi px-3 py-1 text-sm font-bold text-hi-ink">{moduleBadge('kasa', lang)}</a>}
+            </h2>
+            <p class="mt-1 max-w-3xl text-base text-mut md:text-lg">{E.text}</p>
+          </div>
+        </header>
+        <div class="mt-5 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
+          <a href={kasaSignupUrl(lang)} class="pill pill-accent justify-between sm:justify-start" data-event="cta_trial_click" data-section="kako-raboti-express">
+            <span>{E.cta}</span><span class="pill-arrow"><Arrow /></span>
+          </a>
+          <a href={`${pageHref(lang, 'pomosh')}express/shto-e-saldodesk-express/`} class="pill pill-ghost justify-center">{G.about}</a>
+        </div>
+        {FILM && (
+          <figure id="film-express" class="mt-8 max-w-5xl scroll-mt-28 md:mt-10">
+            <h3 class="text-xl font-extrabold md:text-2xl">{FT.heading(XNAME)}</h3>
+            <div class="mt-4 overflow-hidden rounded-2xl border border-line bg-surface-2 shadow-[var(--shadow)]">
+              <video controls playsinline preload="none" poster={FILM.poster} width="1280" height="720"
+                     class="block aspect-video h-auto w-full bg-surface-2" aria-label={E.film.label}>
+                <source src={FILM.src} type="video/mp4" />
+                {FILM.track && <track kind="subtitles" src={FILM.track} srclang={lang} label={E.film.track} default={lang === 'en'} />}
+              </video>
+            </div>
+            <figcaption class="mt-3 max-w-3xl text-[0.9375rem] leading-snug text-mut">{E.film.caption}{E.film.langNote && <> <span class="font-semibold text-tx">{E.film.langNote}</span></>}</figcaption>
+          </figure>
+        )}
+        <p class="mt-10 max-w-3xl text-base text-mut md:mt-14 md:text-lg">{G.text}</p>
+        {/* The till part by part: each part keeps its own address (#x-…), as the guides link it. */}
+        {EXPRESS_AREAS.map((x) => (
+          <div id={x.id} data-flash class="flash relative mt-8 scroll-mt-28 md:mt-12">
+            <h3 class="flex items-center gap-3 text-2xl font-extrabold md:text-[1.75rem]">
+              <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-surface-2 text-accent-tx"><AppIcon name={x.icon} class="h-5 w-5" /></span>
+              {x.title[lang]}
+            </h3>
+            <p class="mt-1 max-w-3xl text-base text-mut">{x.intro[lang]}</p>
+            <div class="mt-4 space-y-4 md:mt-5 md:space-y-6">
+              {x.tasks.map((f) => <TaskCard task={f} lang={lang} help={xhelp} areaModule="kasa" labels={labels} />)}
+            </div>
+          </div>
+        ))}
+      </section>
+    ) : (
       <section id={a.id} data-area data-flash class="flash wrap relative scroll-mt-28 py-10 md:py-20">
         <header class="flex flex-wrap items-center gap-3 md:gap-4">
           <span class="num text-3xl font-extrabold text-accent-tx md:text-5xl">{String(i + 1).padStart(2, '0')}</span>
@@ -184,96 +219,10 @@ const PRODUCTS = [
     ))}
   </div>
 
-  {/* ─────────────── SaldoDesk Express (the till) ─────────────── */}
-  <div id="p-express" role="tabpanel" aria-labelledby="tab-express" data-panel="express">
-    <div class="wrap pb-6">
-      <h2 class="flex flex-wrap items-center gap-3 text-3xl md:text-[2.5rem]">{E.eyebrow}
-        {moduleBadge('kasa', lang) && <a href={pageHref(lang, 'ceni')} class="tap-pad rounded-full bg-hi px-3 py-1 text-sm font-bold text-hi-ink">{moduleBadge('kasa', lang)}</a>}
-      </h2>
-      <p class="mt-2 max-w-3xl text-base text-mut md:text-lg">{G.text}</p>
-      <div class="mt-5 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
-        <a href={kasaSignupUrl(lang)} class="pill pill-accent justify-between sm:justify-start" data-event="cta_trial_click" data-section="kako-raboti-express">
-          <span>{E.cta}</span><span class="pill-arrow"><Arrow /></span>
-        </a>
-        <a href={`${pageHref(lang, 'pomosh')}express/shto-e-saldodesk-express/`} class="pill pill-ghost justify-center">{G.about}</a>
-      </div>
-      {FILM && (
-        <figure class="mt-8 max-w-5xl md:mt-10">
-          <div class="overflow-hidden rounded-2xl border border-line bg-surface-2 shadow-[var(--shadow)]">
-            <video controls playsinline preload="none" poster={FILM.poster} width="1280" height="720"
-                   class="block aspect-video h-auto w-full bg-surface-2" aria-label={E.film.label}>
-              <source src={FILM.src} type="video/mp4" />
-              {FILM.track && <track kind="subtitles" src={FILM.track} srclang={lang} label={E.film.track} default={lang === 'en'} />}
-            </video>
-          </div>
-          <figcaption class="mt-3 max-w-3xl text-[0.9375rem] leading-snug text-mut">{E.film.caption}{E.film.langNote && <> <span class="font-semibold text-tx">{E.film.langNote}</span></>}</figcaption>
-        </figure>
-      )}
-    </div>
-
-    <nav aria-label={K.tillIndex} class="chipbar sticky top-16 z-20 mb-2 border-y border-line bg-bg/90 backdrop-blur md:top-[4.75rem] lg:hidden" data-chipbar>
-      <ul class="relative flex gap-2 overflow-x-auto px-4 py-2.5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
-        {EXPRESS_AREAS.map((a) => (
-          <li class="shrink-0">
-            <a href={`#${a.id}`} data-chip={a.id} class="chip flex h-11 items-center gap-2 rounded-full border border-line bg-surface pr-4 pl-1.5 text-[0.9375rem] font-semibold whitespace-nowrap">
-              <span class="grid h-7 w-7 place-items-center rounded-full bg-surface-2 text-accent-tx"><AppIcon name={a.icon} class="h-4 w-4" /></span>
-              {a.title[lang]}
-            </a>
-          </li>
-        ))}
-      </ul>
-    </nav>
-
-    <nav aria-label={K.tillIndex} class="wrap pb-6 max-lg:hidden">
-      <ul class="grid grid-cols-5 gap-3">
-        {EXPRESS_AREAS.map((a, i) => (
-          <li>
-            <a href={`#${a.id}`} class="card group flex h-full items-center gap-3 p-3.5 transition hover:-translate-y-0.5 hover:border-accent">
-              <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-surface-2 text-accent-tx transition group-hover:bg-accent group-hover:text-accent-ink"><AppIcon name={a.icon} class="h-5 w-5" /></span>
-              <span class="min-w-0">
-                <span class="num block text-[0.6875rem] font-bold text-mut">{String(i + 1).padStart(2, '0')}</span>
-                <span class="block text-[0.9375rem] font-bold leading-tight">{a.title[lang]}</span>
-              </span>
-            </a>
-          </li>
-        ))}
-      </ul>
-    </nav>
-
-    {EXPRESS_AREAS.map((a, i) => (
-      <section id={a.id} data-area data-flash class="flash wrap relative scroll-mt-28 py-10 md:py-16">
-        <header class="flex flex-wrap items-center gap-3 md:gap-4">
-          <span class="num text-3xl font-extrabold text-accent-tx md:text-5xl">{String(i + 1).padStart(2, '0')}</span>
-          <span class="grid h-12 w-12 place-items-center rounded-2xl bg-accent text-accent-ink"><AppIcon name={a.icon} /></span>
-          <div>
-            <h2 class="text-3xl md:text-[2.5rem]">{a.title[lang]}</h2>
-            <p class="mt-1 max-w-3xl text-base text-mut md:text-lg">{a.intro[lang]}</p>
-          </div>
-        </header>
-        <div class="mt-6 space-y-4 md:mt-8 md:space-y-6">
-          {a.tasks.map((f) => <TaskCard task={f} lang={lang} help={xhelp} labels={labels} level={3} />)}
-        </div>
-      </section>
-    ))}
-  </div>
-
   <CtaBand lang={lang} section="kako-raboti" />
 </Base>
 
 <style>
-  /* The switch: the chosen program is outlined in mint, with a tick. */
-  .prod { cursor: pointer; }
-  @media (hover: hover) { .prod:hover { border-color: color-mix(in srgb, var(--accent) 55%, var(--line)); } }
-  .prod[aria-selected='true'] { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
-  .prod[aria-selected='true'] .prod-ic { background: var(--accent); color: var(--accent-ink); }
-  .prod-tick { border: 1.5px solid var(--line); color: transparent; }
-  .prod[aria-selected='true'] .prod-tick { border-color: var(--accent); background: var(--accent); color: var(--accent-ink); }
-  .prod:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
-  /* Which program shows: the office unless the page is set to the till. */
-  [data-panel='express'] { display: none; }
-  :global(:root[data-product='express']) [data-panel='express'] { display: block; }
-  :global(:root[data-product='express']) [data-panel='office'] { display: none; }
-
   /* After a jump, the area or task lights up in the app's mint for 2 seconds. */
   :global(.flash)::before {
     content: ''; position: absolute; inset: 0; border-radius: 2rem; pointer-events: none; opacity: 0; z-index: 0;
@@ -291,8 +240,8 @@ const PRODUCTS = [
   @media (max-width: 767px) { :global([data-flash]) { scroll-margin-top: 8.75rem; } }
   @media (min-width: 768px) and (max-width: 1023px) { :global([data-flash]) { scroll-margin-top: 9.5rem; } }
   /* Where the page is narrow enough for the rail to reach over the text (lg up to ~1360px), the
-     office's parts step aside for it. */
-  @media (min-width: 1024px) and (max-width: 1359px) { [data-panel='office'] section[data-area] { padding-left: 5.5rem; } }
+     parts step aside for it. */
+  @media (min-width: 1024px) and (max-width: 1359px) { section[data-area] { padding-left: 5.5rem; } }
   .rail { opacity: 0; pointer-events: none; transition: opacity 0.25s; }
   .rail.is-shown { opacity: 1; pointer-events: auto; }
   .rail-panel { display: flex; flex-direction: column; gap: 0.125rem; width: 3.35rem; overflow-x: hidden; transition: width 0.25s ease; }
@@ -315,67 +264,7 @@ const PRODUCTS = [
   const root = document.documentElement
   const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches
 
-  // The switch between the two programs: tabs (click, ← →, Home/End); the choice is kept in the
-  // address (`?p=express`) so a link or a reload opens the same program.
-  const tabs = Array.from(document.querySelectorAll<HTMLButtonElement>('button[data-prod-tab]'))
-  // The bottom band and the phone's bar follow the switch: the till's sign-up on Express.
-  const doors = document.querySelector<HTMLElement>('[data-products]')?.dataset
-  const trials = document.querySelectorAll<HTMLAnchorElement>('[data-cta-band] a[data-event="cta_trial_click"], [data-mobile-cta] a[data-event="cta_trial_click"], a[data-event="cta_trial_click"][data-section="header"], a[data-event="cta_trial_click"][data-section="menu"]')
-  const show = (key: string, focus = false) => {
-    root.dataset.product = key
-    const door = key === 'express' ? doors?.signupExpress : doors?.signupOffice
-    if (door) trials.forEach((a) => (a.href = door))
-    tabs.forEach((t) => {
-      const on = t.dataset.prodTab === key
-      t.setAttribute('aria-selected', String(on))
-      t.tabIndex = on ? 0 : -1
-      if (on && focus) t.focus()
-    })
-  }
-  tabs.forEach((t, i) => {
-    t.addEventListener('click', () => {
-      const key = t.dataset.prodTab!
-      if (root.dataset.product === key) return
-      show(key)
-      // A step in the history: the browser's Back returns to the other program.
-      history.pushState(null, '', urlFor(key, ''))
-    })
-    t.addEventListener('keydown', (e) => {
-      const to = e.key === 'ArrowRight' ? i + 1 : e.key === 'ArrowLeft' ? i - 1 : e.key === 'Home' ? 0 : e.key === 'End' ? tabs.length - 1 : null
-      if (to === null) return
-      e.preventDefault()
-      const next = tabs[(to + tabs.length) % tabs.length]
-      next.click()
-      next.focus()
-    })
-  })
-  // The address says which program: `?p=express` for the till, none for the office; a link to
-  // one part of a program (`#…`) opens that program, whatever the `?p` says.
-  const panelOf = (id: string) => (id && document.getElementById(id)?.closest<HTMLElement>('[data-panel]')?.dataset.panel) || ''
-  const urlFor = (key: string, hash: string) => {
-    const u = new URL(location.href)
-    if (key === 'express') u.searchParams.set('p', 'express'); else u.searchParams.delete('p')
-    u.hash = hash
-    return u
-  }
-  const fromUrl = () => panelOf(decodeURIComponent(location.hash.slice(1))) || (new URLSearchParams(location.search).get('p') === 'express' ? 'express' : 'office')
   const rail = document.querySelector<HTMLElement>('[data-rail]')
-  const first = fromUrl()
-  show(first)
-  if (urlFor(first, location.hash).href !== location.href) history.replaceState(null, '', urlFor(first, location.hash))
-  // Back / forward between the programs, and a link (`#x-…`) to a part of the one not shown:
-  // show that program, then go to the part.
-  const follow = () => {
-    // Within one program the browser scrolls (and restores) by itself.
-    const key = fromUrl()
-    if (key === root.dataset.product) return
-    show(key)
-    const id = decodeURIComponent(location.hash.slice(1))
-    const el = id ? document.getElementById(id) : null
-    if (el) { el.scrollIntoView({ block: 'start' }); afterScroll(() => flash(id)) }
-  }
-  window.addEventListener('popstate', follow)
-  window.addEventListener('hashchange', follow)
 
   // Light up what a link jumped to, once the scroll has arrived.
   const flash = (id: string) => {
@@ -397,7 +286,7 @@ const PRODUCTS = [
   if (location.hash) setTimeout(() => flash(location.hash.slice(1)), 400)
 
   // The rail follows the reader: it shows once the index is scrolled past, and the area in the
-  // middle of the screen is lit. (The office only; on the till it is hidden with its program.)
+  // middle of the screen is lit.
   const index = document.querySelector<HTMLElement>('[data-index]')
   if (rail && index) {
     new IntersectionObserver(([e]) => {
@@ -414,9 +303,9 @@ const PRODUCTS = [
     for (const e of entries) {
       if (!e.isIntersecting) continue
       links.forEach((a, id) => a.setAttribute('aria-current', String(id === e.target.id)))
-      // Each program has its own row of chips; light the one being read and keep it in view by
-      // scrolling that row only, never the page.
-      const row = e.target.closest('[data-panel]')?.querySelector<HTMLElement>('[data-chipbar] ul')
+      // Light the chip of the part being read and keep it in view by scrolling the row of
+      // chips only, never the page.
+      const row = document.querySelector<HTMLElement>('[data-chipbar] ul')
       chips.forEach((c) => {
         if (!row?.contains(c)) return
         const on = c.dataset.chip === e.target.id

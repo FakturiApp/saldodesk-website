@@ -211,7 +211,7 @@ const mk = {
   },
   kako: {
     title: 'Како работи',
-    text: 'Изберете SaldoDesk или модулот Express, па одете дел по дел, онака како е подредено во менито. Сликите и видеата се од програмата, на измислена фирма.',
+    text: 'Одете дел по дел, онака како е подредено во менито, па модулите, меѓу нив и касата Express. Сликите и видеата се од програмата, на измислена фирма.',
     explore: 'Разгледајте го екранот',
     exploreHint: 'Кликнете на број.',
     tasks: 'Што правите тука',
@@ -224,7 +224,6 @@ const mk = {
     play: 'Пушти го видеото',
     pick: 'Изберете',
     officeIndex: 'Деловите на SaldoDesk',
-    tillIndex: 'Деловите на модулот Express',
     railLabel: 'Брзо до дел',
     office: { name: 'SaldoDesk', sub: 'Фактури, залиха, плаќања и извештаи' },
     till: { name: 'Модул Express', sub: 'Каса на допир за ресторан, продавница или кафич' },
@@ -514,7 +513,7 @@ const en: typeof mk = {
   },
   kako: {
     title: 'How it works',
-    text: 'Choose SaldoDesk or the Express module, then go part by part, in the order of the menu. The pictures and videos are from the program, with a made-up company.',
+    text: 'Go part by part, in the order of the menu, then the modules, the Express till among them. The pictures and videos are from the program, with a made-up company.',
     explore: 'Explore the screen',
     exploreHint: 'Click a number.',
     tasks: 'What you do here',
@@ -527,7 +526,6 @@ const en: typeof mk = {
     play: 'Play the video',
     pick: 'Choose',
     officeIndex: 'Parts of SaldoDesk',
-    tillIndex: 'Parts of the Express module',
     railLabel: 'Jump to a part',
     office: { name: 'SaldoDesk', sub: 'Invoices, stock, payments and reports' },
     till: { name: 'Express module', sub: 'A touch till for a restaurant, shop or café' },
