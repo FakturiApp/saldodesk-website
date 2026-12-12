@@ -7,7 +7,7 @@ export const HELP_COPY = {
     title: 'Помош',
     text: (n: number) => `${n} упатства за секој дел од програмата, чекор по чекор.`,
     search: 'Пребарај',
-    placeholder: 'На пр. аванс, сторно',
+    placeholder: 'На пр. аванс, сторно, смена',
     none: 'Нема резултат.',
     ask: 'Прашајте нè',
     topics: 'Теми',
@@ -26,7 +26,7 @@ export const HELP_COPY = {
     title: 'Help',
     text: (n: number) => `${n} step-by-step guides for every part of the program.`,
     search: 'Search',
-    placeholder: 'E.g. advance, storno',
+    placeholder: 'E.g. advance, storno, shift',
     none: 'No results.',
     ask: 'Ask us',
     topics: 'Topics',
@@ -43,26 +43,15 @@ export const HELP_COPY = {
   },
 } satisfies Record<Lang, unknown>
 
-/** The wiki of SaldoDesk Express (/pomosh/express/): the words that differ from the office's. */
+/** An Express article (/pomosh/express/<slug>/, the Express group on Помош): the words that differ from the office's. */
 export const EXPRESS_HELP_COPY = {
   mk: {
-    text: (n: number) => `${n} упатства за касата SaldoDesk Express, чекор по чекор.`,
-    placeholder: 'На пр. попуст, смена',
     describe: (title: string) => `${title} Упатство за SaldoDesk Express.`,
     tryTitle: 'Ова го прави SaldoDesk Express.',
-    seoTitle: 'Упатства за SaldoDesk Express: продажба, маси, смена',
-    seoDescription: 'Упатства за касата SaldoDesk Express чекор по чекор: брза продажба, наплата, маси и кујна, смена, производи и цени, луѓе и ПИН, подесувања.',
-    /** The link from the Express page and „Како работи" to this wiki. */
-    link: 'Сите упатства за SaldoDesk Express',
   },
   en: {
-    text: (n: number) => `${n} step-by-step guides for the SaldoDesk Express till.`,
-    placeholder: 'E.g. discount, void',
     describe: (title: string) => `${title} A SaldoDesk Express guide.`,
     tryTitle: 'This is what SaldoDesk Express does.',
-    seoTitle: 'SaldoDesk Express guides: selling, tables, shifts',
-    seoDescription: 'Step-by-step guides for the SaldoDesk Express till: quick sale, payment, tables and kitchen, shifts, products and prices, people and PINs, settings.',
-    link: 'All SaldoDesk Express guides',
   },
 } satisfies Record<Lang, unknown>
 

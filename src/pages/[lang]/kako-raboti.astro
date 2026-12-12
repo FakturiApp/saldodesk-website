@@ -7,7 +7,6 @@
 // scripts/record-express.mjs. No switch between two programs any more; the old addresses
 // (`?p=express`, a till part `#x-…`) land on it.
 import Base from '../../layouts/Base.astro'
-import Arrow from '../../components/Arrow.astro'
 import PageHead from '../../components/PageHead.astro'
 import CtaBand from '../../components/CtaBand.astro'
 import AppIcon from '../../components/AppIcon.astro'
@@ -19,7 +18,7 @@ import { shotSrc } from '../../content/shots'
 import { MODULE_FILMS, FILM_TEXT } from '../../content/moduleFilms'
 import TaskCard from '../../components/TaskCard.astro'
 import { helpArticles } from '../../content/helpCopy'
-import { LANGS, type Lang, kasaSignupUrl, pageHref } from '../../i18n/ui'
+import { LANGS, type Lang, pageHref } from '../../i18n/ui'
 import { existsSync } from 'node:fs'
 import path from 'node:path'
 
@@ -29,7 +28,6 @@ export function getStaticPaths() {
 const lang = Astro.params.lang as Lang
 const K = SITE[lang].kako
 const E = SITE[lang].express
-const G = E.guide
 const help = new Map((await helpArticles(lang)).map((a) => [a.id, a.data.title]))
 /** The till's guides on the wiki, as its tasks name them: 'express/<slug>' (expressTasks.ts). */
 const xhelp = new Map((await helpArticles(lang, 'express')).map((a) => [`express/${a.id}`, a.data.title]))
@@ -138,39 +136,31 @@ const PARTS = [
             <p class="mt-1 max-w-3xl text-base text-mut md:text-lg">{E.text}</p>
           </div>
         </header>
-        <div class="mt-5 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
-          <a href={kasaSignupUrl(lang)} class="pill pill-accent justify-between sm:justify-start" data-event="cta_trial_click" data-section="kako-raboti-express">
-            <span>{E.cta}</span><span class="pill-arrow"><Arrow /></span>
-          </a>
-          <a href={`${pageHref(lang, 'pomosh')}express/shto-e-saldodesk-express/`} class="pill pill-ghost justify-center">{G.about}</a>
+        {/* Like every module: its tasks, each step with its own video, then its film. Each of the
+             till's parts keeps its address (#x-…), as older links name them. */}
+        <div class="mt-10 md:mt-14">
+          <h3 class="text-sm font-bold uppercase tracking-wide text-mut">{K.tasks}</h3>
+          <div class="mt-4 space-y-4 md:mt-5 md:space-y-6">
+            {EXPRESS_AREAS.map((x) => (
+              <div id={x.id} class="scroll-mt-28 space-y-4 md:space-y-6">
+                {x.tasks.map((f) => <TaskCard task={f} lang={lang} help={xhelp} areaModule="kasa" labels={labels} />)}
+              </div>
+            ))}
+          </div>
         </div>
         {FILM && (
-          <figure id="film-express" class="mt-8 max-w-5xl scroll-mt-28 md:mt-10">
+          <figure id="film-express" class="mt-10 max-w-5xl scroll-mt-28 md:mt-14">
             <h3 class="text-xl font-extrabold md:text-2xl">{FT.heading(XNAME)}</h3>
             <div class="mt-4 overflow-hidden rounded-2xl border border-line bg-surface-2 shadow-[var(--shadow)]">
               <video controls playsinline preload="none" poster={FILM.poster} width="1280" height="720"
-                     class="block aspect-video h-auto w-full bg-surface-2" aria-label={E.film.label}>
+                     class="block aspect-video h-auto w-full bg-surface-2" aria-label={FT.heading(XNAME)}>
                 <source src={FILM.src} type="video/mp4" />
-                {FILM.track && <track kind="subtitles" src={FILM.track} srclang={lang} label={E.film.track} default={lang === 'en'} />}
+                {FILM.track && <track kind="subtitles" src={FILM.track} srclang={lang} label={FT.track} default={lang === 'en'} />}
               </video>
             </div>
-            <figcaption class="mt-3 max-w-3xl text-[0.9375rem] leading-snug text-mut">{E.film.caption}{E.film.langNote && <> <span class="font-semibold text-tx">{E.film.langNote}</span></>}</figcaption>
+            <figcaption class="mt-3 max-w-3xl text-[0.9375rem] leading-snug text-mut">{E.film.caption}{FT.langNote && <> <span class="font-semibold text-tx">{FT.langNote}</span></>}</figcaption>
           </figure>
         )}
-        <p class="mt-10 max-w-3xl text-base text-mut md:mt-14 md:text-lg">{G.text}</p>
-        {/* The till part by part: each part keeps its own address (#x-…), as the guides link it. */}
-        {EXPRESS_AREAS.map((x) => (
-          <div id={x.id} data-flash class="flash relative mt-8 scroll-mt-28 md:mt-12">
-            <h3 class="flex items-center gap-3 text-2xl font-extrabold md:text-[1.75rem]">
-              <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-surface-2 text-accent-tx"><AppIcon name={x.icon} class="h-5 w-5" /></span>
-              {x.title[lang]}
-            </h3>
-            <p class="mt-1 max-w-3xl text-base text-mut">{x.intro[lang]}</p>
-            <div class="mt-4 space-y-4 md:mt-5 md:space-y-6">
-              {x.tasks.map((f) => <TaskCard task={f} lang={lang} help={xhelp} areaModule="kasa" labels={labels} />)}
-            </div>
-          </div>
-        ))}
       </section>
     ) : (
       <section id={a.id} data-area data-flash class="flash wrap relative scroll-mt-28 py-10 md:py-20">

@@ -222,11 +222,8 @@ const mk = {
     replay: 'Пушти повторно',
     pause: 'Паузирај го видеото',
     play: 'Пушти го видеото',
-    pick: 'Изберете',
     officeIndex: 'Деловите на SaldoDesk',
     railLabel: 'Брзо до дел',
-    office: { name: 'SaldoDesk', sub: 'Фактури, залиха, плаќања и извештаи' },
-    till: { name: 'Модул Express', sub: 'Каса на допир за ресторан, продавница или кафич' },
   },
   prices: {
     title: 'Цени',
@@ -277,16 +274,6 @@ const mk = {
       saved: (v: string) => `Тоа е ${v} ден. помалку.`,
       see: (name: string) => `Погледнете го ${name}`,
     },
-    /** Express as a module inside SaldoDesk (owner 09.12). The app: the office's menu item
-     *  „Каса" (frontend app/nav.ts, module `kasa`) opens the till at /kasa. */
-    asModule: {
-      title: 'Express: касата е модул',
-      text: 'Express е модул на SaldoDesk: екран на допир за продавница, кафич, бар или ресторан. Во менито има свој таб, „Express“. Го додавате кога ќе ви треба и го пробувате бесплатно, како секој друг модул. Ако повеќе не ви треба, го исклучувате.',
-      price: (price: string, base: string, total: string) => `Express чини ${price} ден. месечно, над Основен од ${base} ден.: вкупно ${total} ден. месечно. Масите, кујната и шанкот се вклучени.`,
-      parts: ['Брза фискална сметка, преку пулт', 'Маси, кујна и шанк, за угостителство'],
-      inPacks: (names: string) => `Вклучен е и во пакетите ${names}.`,
-      seePacks: 'Погледнете ги пакетите',
-    },
     /** Example setups: SETUPS above. */
     setups: {
       title: 'Примери: колку би платиле',
@@ -321,14 +308,15 @@ const mk = {
     legendIncluded: 'вклучено во пакетот',
     legendAddon: 'се додава, месечно',
     legendNot: 'не е вклучено',
-    modulesTitle: 'Модулите одблиску',
-    modulesText: 'Што прави секој модул, со пример од вистинска работа.',
+    modulesTitle: 'Модулите и нивните цени',
+    modulesText: 'Секој модул е посебен и има своја цена, над Основен. Додавате колку модули сакате, кога ќе ви затребаат, и ги исклучувате кога повеќе не ви требаат.',
+    withBase: (total: string, per: string) => `Со Основен: ${total} ден. ${per}`,
+    howLink: 'Како работи',
     example: 'Пример:',
     inPacks: (names: string) => `Во пакетите ${names}`,
     and: ' и ',
     or: ' или ',
     badge: (price: string) => `Модул: Основен + ${price} ден. месечно`,
-    addonAny: 'На Основен или на друг пакет',
     mods: {
       core: { name: 'Основен пакет', who: 'Сè што ѝ треба на секоја фирма', lines: ['Партнери и производи', 'Фактура, понуда, испратница, приемница и другите документи', 'е-Фактура', 'Фискална сметка на фискален печатач и дневен извештај', 'Залиха: пренос, попис, нивелација, требување', 'Плаќања, аванси и долгови', 'ДДВ книги и ДДВ-04', 'Промет и добивка', 'Премин од друга програма'], example: 'мала трговска фирма издава фактури, прима стока со приемница и на крајот на месецот ги вади ДДВ книгите.' },
       kasa: { name: 'Express', who: 'Каса на допир за продавница, кафич, бар или ресторан', lines: ['Продажба на допир: таблет, компјутер или телефон', 'Баркод, плочки и пребарување', 'Фискална сметка на фискален печатач', 'Смена, пресек X и дневен извештај Z', 'Маси, нарачки до кујна и шанк, поделена сметка', 'Келнери и нивното раздолжување', 'Секоја продажба е документ во SaldoDesk', 'Продава и без интернет, со SaldoDesk за Windows'], example: 'кафич ги гледа масите на таблет, келнерот праќа нарачка до шанкот, а навечер смената се затвора со извештај Z.' },
@@ -391,78 +379,12 @@ const mk = {
     todoHours: 'денови и часови',
   },
   cta: { title: 'Пробајте го на вашата фирма.', note: 'Бесплатно · без картичка' },
-  /** SaldoDesk Express's own page (owner 07.12): what it is, how it works, the two ways of
-   *  selling, what you can make your own and who it is for. Only `cta` and `guide` are read
-   *  today (the page itself became Како работи's Express part on 08.12). The pictures are the
-   *  till's real screens on a made-up café. */
+  /** Express on „Како работи" (owner 12.12: a module like every other): its intro and its film. */
   express: {
-    eyebrow: 'SaldoDesk Express',
-    title: 'Каса на допир, **брза и едноставна.**',
     text: 'Express е касата на SaldoDesk. Продавате на допир, печатите фискална сметка и ја затворате смената со дневен извештај. За киоск, пекара, продавница, кафуле или бар.',
-    cta: 'Пробајте Express',
-    priceLink: 'Цена и состав на Express',
-    note: 'Бесплатно · без картичка · таблет, компјутер или телефон',
-    alt: 'Брза продажба во SaldoDesk Express: сметка лево, производите по категории десно',
-    stepsTitle: 'Како работи',
-    guide: {
-      title: 'SaldoDesk Express, чекор по чекор',
-      text: 'Касата, дел по дел. Секој чекор има кратко видео од самата каса, на измислено кафуле.',
-      link: 'Секој чекор на видео',
-      about: 'Што е SaldoDesk Express',
-    },
-    /** The module's film on „Како работи" (owner 10.12: a demo video for every module, Express first).
-     *  Shown only once its file is in public/video (the owner approves it first). */
     film: {
-      label: 'Филм за SaldoDesk Express',
       caption: 'Нарачка на маса до кујната и шанкот, наплата со фискална сметка, сметката во „Документи“ и прометот за денот. Вистинската каса, на измислено кафуле.',
-      langNote: '',
-      track: 'Македонски',
     },
-    steps: [
-      { title: 'Подесете ја', text: 'Изберете продавница или угостителство. Express ви подготвува категории, а за угостителство и готово мени и маси. Производите и цените ги ставате по свое.' },
-      { title: 'Продавајте на допир', text: 'Допрете производ, скенирајте баркод или пребарајте. Количина, попуст и паркирана сметка се на едно допирање.' },
-      { title: 'Наплатете', text: 'Готовина, картичка или двете. Касата го пресметува кусурот и ја печати фискалната сметка.' },
-      { title: 'Затворете ја смената', text: 'Пресек X во текот на денот. На крајот ја броите готовината и печатите дневен извештај Z.' },
-    ],
-    modesTitle: 'Еден Express, два начина на продажба',
-    modes: {
-      shop: {
-        title: 'Продавница, пекара, киоск',
-        points: ['Баркод скенер и етикети од вага', 'Брзи банкноти за кусур', 'Паркирана сметка додека купувачот се враќа по нешто', 'Попуст со право или со ПИН на одговорниот'],
-      },
-      cafe: {
-        title: 'Кафуле, бар, ресторан',
-        points: ['Салата нацртана како што е, со вашите маси', 'Нарачки до кујна и шанк, со белешки', 'Поделена сметка: по гостин или по ставка', 'Преместување, спојување и предавање маса'],
-      },
-    },
-    screensTitle: 'Екраните, онакви какви што се',
-    screensText: 'Сликите се од самата каса, на измислено кафуле.',
-    screens: [
-      { img: 'express-masi', title: 'Маси', text: 'Салата ја гледате како што е. Зафатената маса е обоена, со износот, минутите и келнерот. Допрете ја и сте во сметката.' },
-      { img: 'express-smetka', title: 'Сметка на маса', text: 'Додавате во тури и ја праќате нарачката. Наплаќате сè, по гостин или избрани ставки, со брз попуст на едно допирање.' },
-      { img: 'express-kujna', title: 'Кујна и шанк', text: 'Секоја нарачка е картичка. По 10 минути добива жолт раб, по 15 црвен, а нова нарачка ѕвони. Минутите ги одредувате вие.' },
-    ],
-    makeTitle: 'Прилагодете ја по свое',
-    makeText: 'Сè се подесува од Подесувања (⚙), без повик до нас. Секоја промена на изгледот ја гледате однапред.',
-    make: [
-      { img: 'express-raspored', title: 'Распоред на просториите', text: 'Нацртајте ја салата и терасата. Маси квадратни, правоаголни, тркалезни, овални или шанкерски, со столици, фотељи, столчиња или клупи. Додајте шанк, врати, прозорци, цвеќе и натписи.' },
-      { img: 'express-podesuvanja', title: 'Изглед на касата', text: 'Големина, облик и боја на копчињата, слика на производот и поголем текст. Секој уред може да има светла или темна тема и свој јазик.' },
-    ],
-    makePoints: ['Боја и слика за секој производ', 'Брзи попусти и брзи банкноти', 'Македонски, албански или англиски', 'Звук за нова нарачка во кујната'],
-    featuresTitle: 'Што уште има во Express',
-    features: [
-      { icon: 'receipt', title: 'Фискална сметка', text: 'На фискален печатач, со сите стапки на ДДВ.' },
-      { icon: 'users', title: 'Секој со свој ПИН', text: 'Лицето што продава се менува со ПИН. Цените и попустите ги менува само кој смее.' },
-      { icon: 'monitor', title: 'Продава и без интернет', text: 'На компјутер со SaldoDesk за Windows касата продава и кога интернетот ќе падне.' },
-      { icon: 'history', title: 'Смена и промет', text: 'Пресек X, дневен извештај Z, промет по ден и месецот во Excel.' },
-      { icon: 'doc', title: 'Цени од Excel', text: 'Производите и цените ги внесувате од табела, а многу цени менувате одеднаш.' },
-      { icon: 'shield', title: 'Режим за обука', text: 'Нов вработен вежба на вистинската каса, без да печати и без да се запише продажба.' },
-      { icon: 'lock', title: 'Заклучен уред', text: 'Излезот од касата бара ПИН на менаџер, па уредот во локалот останува во касата.' },
-      { icon: 'pin', title: 'Упатство во касата', text: 'Пребарливо упатство за секој екран, достапно од Подесувања.' },
-    ],
-    whoTitle: 'За кого е Express',
-    who: ['Киоск и трафика', 'Пекара и слаткарница', 'Мала продавница', 'Кафуле и бар', 'Брза храна', 'Ресторан'],
-    star: 'Препорачано',
   },
 }
 
@@ -524,11 +446,8 @@ const en: typeof mk = {
     replay: 'Play again',
     pause: 'Pause the video',
     play: 'Play the video',
-    pick: 'Choose',
     officeIndex: 'Parts of SaldoDesk',
     railLabel: 'Jump to a part',
-    office: { name: 'SaldoDesk', sub: 'Invoices, stock, payments and reports' },
-    till: { name: 'Express module', sub: 'A touch till for a restaurant, shop or café' },
   },
   prices: {
     title: 'Pricing',
@@ -576,14 +495,6 @@ const en: typeof mk = {
       saved: (v: string) => `That is ${v} MKD less.`,
       see: (name: string) => `See ${name}`,
     },
-    asModule: {
-      title: 'Express: the till is a module',
-      text: 'Express is a module of SaldoDesk: a touch screen for a shop, café, bar or restaurant. It has its own tab in the menu, “Express”. You add it when you need it and try it free, like any other module. When you no longer need it, you switch it off.',
-      price: (price: string, base: string, total: string) => `Express costs ${price} MKD a month on top of Basic at ${base} MKD: ${total} MKD a month in all. The tables, kitchen and bar are included.`,
-      parts: ['Quick fiscal receipt, over the counter', 'Tables, kitchen and bar, for hospitality'],
-      inPacks: (names: string) => `It is also included in the ${names} packages.`,
-      seePacks: 'See the packages',
-    },
     setups: {
       title: 'Examples: what you would pay',
       text: 'A few businesses and the modules they would take. The price is Basic plus the modules.',
@@ -616,14 +527,15 @@ const en: typeof mk = {
     legendIncluded: 'included in the package',
     legendAddon: 'added on, per month',
     legendNot: 'not included',
-    modulesTitle: 'The modules up close',
-    modulesText: 'What each module does, with an example from real work.',
+    modulesTitle: 'The modules and their prices',
+    modulesText: 'Every module stands on its own, with its own price on top of Basic. Add as many as you like, when you need them, and switch them off when you no longer do.',
+    withBase: (total: string, per: string) => `With Basic: ${total} MKD ${per}`,
+    howLink: 'How it works',
     example: 'Example:',
     inPacks: (names: string) => `In the ${names} packages`,
     and: ' and ',
     or: ' or ',
     badge: (price: string) => `Module: Basic + ${price} MKD a month`,
-    addonAny: 'On Basic or any other package',
     mods: {
       core: { name: 'Core', who: 'What every business needs', lines: ['Partners and products', 'Invoices, quotes, delivery notes, goods receipts and the other documents', 'e-Invoice', 'Fiscal receipts on a fiscal printer, and the daily report', 'Stock: transfers, stock-takes, revaluations, requisitions', 'Payments, advances and debts', 'VAT books and VAT-04', 'Sales and profit', 'Import from another program'], example: 'a small trading company issues invoices, books goods in with a goods receipt and gets the VAT books at the end of the month.' },
       kasa: { name: 'Express', who: 'A touch till for a shop, café, bar or restaurant', lines: ['Sell by touch: tablet, computer or phone', 'Barcodes, tiles and search', 'Fiscal receipts on a fiscal printer', 'Shifts, X report and daily Z report', 'Tables, orders to the kitchen and the bar, a split bill', 'Waiters and their end-of-shift settlement', 'Every sale is a document in SaldoDesk', 'Sells without the internet, with SaldoDesk for Windows'], example: 'a café sees its tables on a tablet, the waiter sends the order to the bar, and at night the shift closes with a Z report.' },
@@ -682,71 +594,10 @@ const en: typeof mk = {
   },
   cta: { title: 'Try it on your own business.', note: 'Free · no card needed' },
   express: {
-    eyebrow: 'SaldoDesk Express',
-    title: 'A touch till, **quick and simple.**',
     text: 'Express is the SaldoDesk till. You sell by touch, print the fiscal receipt and close the shift with the daily report. For a kiosk, bakery, shop, café or bar.',
-    cta: 'Try Express',
-    priceLink: 'Express price and contents',
-    note: 'Free · no card needed · tablet, computer or phone',
-    alt: 'Quick sale in SaldoDesk Express: the receipt on the left, the products by category on the right',
-    stepsTitle: 'How it works',
-    guide: {
-      title: 'SaldoDesk Express, step by step',
-      text: 'The till, part by part. Every step has a short video from the till itself, in a made-up café.',
-      link: 'Every step on video',
-      about: 'What SaldoDesk Express is',
-    },
     film: {
-      label: 'A film about SaldoDesk Express',
       caption: 'A table order sent to the kitchen and the bar, payment with a fiscal receipt, the receipt in Documents and the day’s sales. The real till, in a made-up café.',
-      langNote: 'The film is in Macedonian, with English subtitles.',
-      track: 'English',
     },
-    steps: [
-      { title: 'Set it up', text: 'Choose a shop or hospitality. Express prepares the categories, and for hospitality a ready menu and tables too. You set your own products and prices.' },
-      { title: 'Sell by touch', text: 'Tap a product, scan a barcode or search. Quantity, discount and a parked receipt are one tap away.' },
-      { title: 'Take payment', text: 'Cash, card or both. The till works out the change and prints the fiscal receipt.' },
-      { title: 'Close the shift', text: 'An X report during the day. At the end you count the cash and print the daily Z report.' },
-    ],
-    modesTitle: 'One Express, two ways of selling',
-    modes: {
-      shop: {
-        title: 'Shop, bakery, kiosk',
-        points: ['Barcode scanner and scale labels', 'Quick banknotes for the change', 'A parked receipt while the customer goes back for something', 'Discounts with the right, or with a manager\'s PIN'],
-      },
-      cafe: {
-        title: 'Café, bar, restaurant',
-        points: ['The room drawn as it is, with your tables', 'Orders to the kitchen and the bar, with notes', 'A split bill: by guest or by item', 'Moving, merging and handing over a table'],
-      },
-    },
-    screensTitle: 'The screens, as they are',
-    screensText: 'The pictures come from the till itself, in a made-up café.',
-    screens: [
-      { img: 'express-masi', title: 'Tables', text: 'You see the room as it is. A busy table is coloured, with its amount, minutes and waiter. Tap it and you are in the bill.' },
-      { img: 'express-smetka', title: 'A table\'s bill', text: 'Add in rounds and send the order. Charge it all, by guest or chosen items, with a quick discount in one tap.' },
-      { img: 'express-kujna', title: 'Kitchen and bar', text: 'Every order is a card. After 10 minutes it gets an amber edge, after 15 a red one, and a new order chimes. You choose the minutes.' },
-    ],
-    makeTitle: 'Make it your own',
-    makeText: 'Everything is set in Settings (⚙), without calling us. You see every change to the look before you save it.',
-    make: [
-      { img: 'express-raspored', title: 'Room layout', text: 'Draw the room and the terrace. Square, long, round, oval or bar tables, with chairs, armchairs, stools or benches. Add the bar, doors, windows, plants and labels.' },
-      { img: 'express-podesuvanja', title: 'The till\'s look', text: 'Button size, shape and colour, the product picture and larger text. Each device can have a light or dark theme and its own language.' },
-    ],
-    makePoints: ['A colour and a picture for every product', 'Quick discounts and quick banknotes', 'Macedonian, Albanian or English', 'A chime for a new order in the kitchen'],
-    featuresTitle: 'What else is in Express',
-    features: [
-      { icon: 'receipt', title: 'Fiscal receipt', text: 'On a fiscal printer, with every VAT rate.' },
-      { icon: 'users', title: 'Everyone with their own PIN', text: 'The person selling changes with a PIN. Only those allowed change prices and discounts.' },
-      { icon: 'monitor', title: 'Sells without the internet', text: 'On a computer with SaldoDesk for Windows, the till keeps selling when the internet goes down.' },
-      { icon: 'history', title: 'Shift and turnover', text: 'X report, daily Z report, turnover by day and the month in Excel.' },
-      { icon: 'doc', title: 'Prices from Excel', text: 'Enter products and prices from a spreadsheet, and change many prices at once.' },
-      { icon: 'shield', title: 'Training mode', text: 'A new employee practises on the real till, without printing and without a sale being recorded.' },
-      { icon: 'lock', title: 'Locked device', text: 'Leaving the till needs a manager\'s PIN, so the device in the venue stays on the till.' },
-      { icon: 'pin', title: 'A guide in the till', text: 'A searchable guide to every screen, opened from Settings.' },
-    ],
-    whoTitle: 'Who Express is for',
-    who: ['Kiosk', 'Bakery and pastry shop', 'Small shop', 'Café and bar', 'Fast food', 'Restaurant'],
-    star: 'Recommended',
   },
 }
 

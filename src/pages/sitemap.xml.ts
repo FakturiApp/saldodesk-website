@@ -27,14 +27,7 @@ export const GET: APIRoute = async ({ site }) => {
     for (const l of LANGS) urls.push(entry(abs(pageHref(l, page)), twins))
   }
 
-  // The wiki of SaldoDesk Express (07.12): its front page, /pomosh/express/, then its articles.
-  {
-    const twins = [
-      ...LANGS.map((l) => ({ lang: l, href: abs(`${pageHref(l, 'pomosh')}express/`) })),
-      { lang: 'x-default' as const, href: abs(`${pageHref('mk', 'pomosh')}express/`) },
-    ]
-    for (const l of LANGS) urls.push(entry(abs(`${pageHref(l, 'pomosh')}express/`), twins))
-  }
+  // The help articles; Express's live at /pomosh/express/<slug>/ (its group on Помош, 12.12).
   for (const [mk, en, dir] of [['help', 'helpEn', ''], ['helpExpress', 'helpExpressEn', 'express/']] as const) {
     const translated = new Set((await getCollection(en)).map((e) => e.id))
     for (const a of await getCollection(mk)) {

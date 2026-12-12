@@ -1,7 +1,6 @@
 ---
-// Помош — the wiki of SaldoDesk (the office): every help article of the app, grouped by topic,
-// with a search. The page itself is components/HelpIndex.astro, shared with SaldoDesk Express's
-// guides (express/index.astro).
+// Помош: every help article of the app, grouped by topic, Express's guides one group among the
+// modules, with a search. The page itself is components/HelpIndex.astro.
 import HelpIndex from '../../../components/HelpIndex.astro'
 import { LANGS, type Lang } from '../../../i18n/ui'
 
@@ -10,4 +9,4 @@ export function getStaticPaths() {
 }
 const lang = Astro.params.lang as Lang
 ---
-<HelpIndex lang={lang} program="office" />
+<HelpIndex lang={lang} />
