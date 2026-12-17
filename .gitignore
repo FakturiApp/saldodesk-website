@@ -6,3 +6,8 @@ dist/
 .app-copy/
 record-*-failed.png
 scripts/.clean-demo-data.tmp.py
+
+# Film making (reels, voices, stock video; about 14 GB) and raw recordings: kept on the PC that
+# makes them. Only a finished film goes in, as public/video/<file>.
+/marketing/
+/*.mp4

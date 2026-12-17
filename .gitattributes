@@ -1,0 +1,7 @@
+# One line ending everywhere, so Windows and the build server see the same files.
+* text=auto eol=lf
+*.vtt text eol=lf
+*.webm binary
+*.mp4 binary
+*.webp binary
+*.xlsx binary

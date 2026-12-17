@@ -1,7 +1,7 @@
 // SaldoDesk Express, step by step (owner 07.12: „instructional videos like we have for main
 // SaldoDesk but for SaldoDesk Express … each step by step … its own section"). The same shape
 // as „Како работи": every step is ONE visible action with its own short video, recorded in the
-// till by scripts/record-express.mjs from scripts/flows-express/express.mjs (one flow step per
+// till by scripts/record-express.mjs from scripts/flows-express/shop.mjs and cafe.mjs (one flow step per
 // task step) into public/rec/<lang>/<id>/<n>.webm. The ids start with „x-", so they never meet
 // the office's tasks. Two lists since 17.12: EXPRESS_AREAS, played in a shop, and PLUS_AREAS,
 // played in a café: only what Express Plus has over Express (tills.ts puts each in its part).
@@ -129,7 +129,7 @@ export const EXPRESS_AREAS: ExpressArea[] = [
           { mk: 'Допрете „+ Нов производ“.', en: 'Tap “+ New product”.' },
           { mk: 'Внесете име и цена со ДДВ.', en: 'Enter the name and the price with VAT.' },
           { mk: 'Изберете категорија. Од неа ја зема бојата.', en: 'Choose a category. The button takes its colour.' },
-          { mk: '„Се води залиха?“: Да за сè што се брои на полица. Внесете колку има сега.', en: '“Is stock kept?”: Yes for everything you count on a shelf. Enter how many there are now.' },
+          { mk: '„Се води залиха?“: Да за сè што се брои на полица. Внесете колку има сега.', en: '“Is stock kept?”: Yes for what you count on a shelf. Enter how many there are.' },
           { mk: 'Допрете „Зачувај“.', en: 'Tap “Save”.' },
         ],
         help: ['express/proizvodi-i-ceni', 'express/meni-i-kategorii'],
