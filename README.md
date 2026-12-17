@@ -3,8 +3,8 @@
 A static site (Astro 7 + Tailwind 4) in Macedonian and English (Albanian comes later). It shares nothing
 at runtime with the app (`app.saldodesk.mk`); it only links into it.
 
-The plan it is built to is in [`docs/brief/`](docs/brief/), copied from the app repo's
-`docs/website/`. Read `06-blueprint.md` first.
+This repository holds only the website: its code, texts, pictures and videos, and the tools that
+make them. Internal notes do not belong here.
 
 ## Run it
 
@@ -48,7 +48,7 @@ Their output is committed, so nobody who only builds the site needs the app.
 | `scripts/crop-shots.mjs` → `public/shots/` | The home page's hero picture, cropped from a wiki picture |
 | `scripts/clean-demo-data.mjs` | Makes the made-up company fit for pictures: Brother → Kyocera/Epson/Dymo, Brother + fiscal modules off (data only) |
 | `scripts/record-app.mjs` → `public/rec/<lang>/<task>/<n>.webm` | One video per step (cursor + click ripple), `src/data/rec.json`; `--dry` tests the steps without recording |
-| `scripts/app-copy.mjs` → `.app-copy/` | A throwaway copy of the app's screens that works on Windows (see docs/HANDOFF.md, the file-name bug) |
+| `scripts/app-copy.mjs` → `.app-copy/` | A throwaway copy of the app's screens that works on Windows (the app has `serialImport.ts` and `SerialImport.tsx`, which Windows cannot tell apart; the copy renames one) |
 | `src/layouts/Base.astro` | `<head>` (title, hreflang, canonical), header, footer |
 | `src/pages/[lang]/` | Почетна, Функции, Преглед, Цени, Помош, Контакт, legal shells — per language |
 
@@ -76,6 +76,6 @@ Their output is committed, so nobody who only builds the site needs the app.
   overview), **Како работи** (the app's 12 areas: a real screen with numbered spots, then 45 tasks
   whose every step has its own short video), Цени, Помош (132 guides, also in English), Контакт.
   Real pictures from the app on the made-up company. Albanian is off until a native speaker
-  writes it. Details and the Windows app bug: `docs/HANDOFF.md`.
+  writes it.
 - **Open:** prices, contact and company details, legal texts (`<Todo>`s); SEO/analytics/
-  accessibility pass and a staging deploy; the app work in brief 06 §6.
+  accessibility pass and a staging deploy.

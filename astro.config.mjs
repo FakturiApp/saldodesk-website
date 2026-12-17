@@ -2,7 +2,7 @@
 import { defineConfig } from 'astro/config'
 import tailwindcss from '@tailwindcss/vite'
 
-// Static output only: the site never talks to the app at runtime (brief 06-blueprint §2).
+// Static output only: the site never talks to the app at runtime.
 export default defineConfig({
   site: 'https://saldodesk.mk',
   trailingSlash: 'always',

@@ -1,6 +1,6 @@
 // The site's own words, in Macedonian and English (owner 2026-11-26: short, plain,
 // natural language; a tab per page). The tasks live in src/content/tasks/, the areas in areas.ts.
-// Every claim must be true of the app today (brief 01 §9). `**…**` = highlighted words.
+// Every claim must be true of the app today. `**…**` = highlighted words.
 // Prices and what each package holds are final (owner 10.12).
 
 import type { Lang } from '../i18n/ui'

@@ -1,4 +1,4 @@
-// Copies the app's help articles (Помош) into the website (brief 06 §3, owner 2026-11-16:
+// Copies the app's help articles (Помош) into the website (owner 2026-11-16:
 // „wiki must be included in the website"). The articles are WRITTEN in the app repo, where
 // its gate holds them to the screens; this script only copies and adapts them — never edit
 // src/content/help/ by hand, run this again.

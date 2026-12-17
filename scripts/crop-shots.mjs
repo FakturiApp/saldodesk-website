@@ -17,7 +17,6 @@ const SHOTS = [
   // and the last price paid under its line — the program's point in one picture. The home
   // screen shot it replaced showed mostly the half-done „Почетни чекори 3 од 5".
   { out: 'faktura.webp', src: 'faktura-izdaj.webp', top: 380, height: 1440 },
-  { out: 'ddv.webp', src: 'vat-ddv04.webp', top: 480, height: 1300 },
   { out: 'vchitaj.webp', src: 'settings-vchitaj.webp', top: 580, height: 430 },
 ]
 
