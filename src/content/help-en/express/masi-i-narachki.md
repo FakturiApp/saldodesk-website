@@ -23,7 +23,7 @@ With **All** and **Mine** you choose whether you see all tables or only yours. *
 
 ## Opening a table
 1. Tap a free table. Its order opens, and you are its waiter.
-2. Tap products from the menu on the right. On a narrower screen, tap **Menu**, choose products and tap **OK**.
+2. Tap products from the menu on the right. On a narrower screen, tap **Menu**, choose products and tap **OK**. You can also scan a barcode, just as on quick sale.
 3. The new items show in colour, under the label saying they are not sent yet. If you tap the same product again, the quantity goes up.
 
 Tap a taken table and its order opens. With the arrow at the top left you go back to **Tables**.

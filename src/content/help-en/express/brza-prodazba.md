@@ -8,11 +8,11 @@ keywords: [till, sale, scanner, barcode, scan, basket, quantity, park, parked, s
 ---
 <!-- English translation of src/content/help/express/brza-prodazba.md. Translate again when that file changes. -->
 
-Open **Sale**. In a café or restaurant the same screen is called **Quick sale**: it is a sale without a table, for example a drink to take away.
+Open **Sale**. In Express Plus the same screen is called **Quick sale**: it is a sale without a table, for example a drink to take away.
 
 On a wide screen the receipt is on the left and the products on the right. On a narrower screen the products take the whole screen, and the receipt is a bar at the bottom with **Items** and the total. Tap the bar to open the receipt.
 
-If there is no open shift on this device, the till first asks you to **Open the shift**. If the manager allowed selling without a shift, the window can be closed and you can sell right away. See [How do I open and close a shift (X and Z)?](../smena/)
+If the till works in shifts and there is no open shift on this device, it first asks you to **Open the shift**. If the manager allowed selling without a shift, the window can be closed and you can sell right away. See [How do I open and close a shift (X and Z)?](../smena/)
 
 ## How to add a product
 With a scanner: just scan. You do not need to tap a field first. If the same product is scanned again, the quantity goes up by 1.

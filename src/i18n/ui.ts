@@ -24,13 +24,10 @@ export const APP_URL = (import.meta.env.PUBLIC_APP_URL || 'https://app.saldodesk
  *                in there — straight into the program. */
 export const signupUrl = (lang: Lang) => `${APP_URL}?signup=1&lang=${lang}`
 export const loginUrl = (lang: Lang) => `${APP_URL}?lang=${lang}`
-/** Express's door (the app's `/kasa`): a new company, Основен with the Express module on its free trial (owner 10.12: no till-only package). */
-export const kasaSignupUrl = (lang: Lang) => `${APP_URL}kasa?signup=1&lang=${lang}`
-/** A package by business (owner 10.12: Продавница, Работилница, Угостителство, Велепродажба) or Про:
- *  the office's sign-up, opening the firm on that package with its modules on its free trial. The
- *  app takes the same codes (editions.py SIGNUP_PLANS). */
-export const packSignupUrl = (lang: Lang, pack: 'prodavnica' | 'rabotilnica' | 'ugostitelstvo' | 'veleprodazba' | 'pro') =>
-  `${APP_URL}?signup=1&lang=${lang}&package=${pack}`
+/** The till's two doors (the app's `/kasa`; owner 16.12): a new company with Express, the shop's
+ *  quick till, or with Express Plus, the till with tables, kitchen and shifts. Every other new
+ *  company starts at `signupUrl`: the trial is the same for every plan, chosen at its end. */
+export const kasaSignupUrl = (lang: Lang, plus = false) => `${APP_URL}kasa?signup=${plus ? 'plus' : '1'}&lang=${lang}`
 
 /** The pages besides the home page. One slug in every language, so switching
  *  language keeps the visitor on the same page. */
@@ -81,7 +78,7 @@ const mk = {
   '404.description': 'Оваа страница не постои на SaldoDesk. Од почетната стигнувате до сè друго.',
   'desc.uslovi': 'Условите за користење на SaldoDesk, програмата за фактури, залиха и каса.',
   'desc.privatnost': 'Како SaldoDesk ги чува и користи податоците на вашата фирма.',
-  'desc.express': 'SaldoDesk Express, каса на допир за ресторан, продавница или кафич. Погледнете како работи.',
+  'desc.express': 'SaldoDesk Express, брза каса за продавница, и Express Plus, каса за кафич, бар или ресторан. Погледнете како работат.',
 }
 
 const en: typeof mk = {
@@ -124,7 +121,7 @@ const en: typeof mk = {
   '404.description': 'This page does not exist on SaldoDesk. The home page takes you everywhere else.',
   'desc.uslovi': 'The terms of use of SaldoDesk, the program for invoices, stock and the till.',
   'desc.privatnost': 'How SaldoDesk keeps and uses your company’s data.',
-  'desc.express': 'SaldoDesk Express, a touch till for a restaurant, shop or café. See how it works.',
+  'desc.express': 'SaldoDesk Express, a quick till for a shop, and Express Plus, a till for a café, bar or restaurant. See how they work.',
 }
 
 export type Key = keyof typeof mk

@@ -2,10 +2,12 @@
 title: Како да отворам и затворам смена (X и Z)?
 topic: shift
 order: 1
-related: [den-i-izveshtai, naplata, ured-i-pechatach, lugje-i-pin, obuka, bez-internet]
+related: [dneven-izveshtaj, den-i-izveshtai, naplata, ured-i-pechatach, lugje-i-pin, obuka, bez-internet]
 keywords: [смена, отвори, затвори, пресек, x, z, дневен извештај, готовина, влог, подигање, службени пари, раздолжување, smena, presek]
 ---
 <!-- Copied by scripts/sync-help.mjs from the app repo. Do not edit here. -->
+
+Во Express Plus касата работи во смени од почеток. Во Express смените се вклучуваат со едно копче: **Вклучи смени** во **Дневен извештај**. За да ги исклучите, затворете ја смената, отворете **Смена**, затворете го прозорецот за нова смена и допрете **Работи без смени**. Без смени, денот се затвора во [Дневен извештај](../dneven-izveshtaj/).
 
 Смената е готовината на еден фискален печатач: колку имало во фиоката на почеток, колку е продадено и колку треба да има на крај. Секој уред ја гледа смената на печатачот на кој печати.
 

@@ -38,4 +38,4 @@ If the PIN does not belong to someone who may give discounts, the till says “T
 The manager sets the quick buttons (for example 5, 10, 20): ⚙ **Settings**, the **Selling** section, the **Quick discounts (%)** field. Up to 6 values are possible. They only make entering faster; who may give a discount stays the same.
 
 ## Discount on a table
-In hospitality, the discount on a table is given when charging. See [How do I charge a table, all at once or by seat?](../naplata-na-masa/)
+In Express Plus, the discount on a table is given when charging. See [How do I charge a table, all at once or by seat?](../naplata-na-masa/)

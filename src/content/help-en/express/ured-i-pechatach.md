@@ -15,7 +15,7 @@ Tap ⚙ **Settings** at the top right, the **This device** section, and tap the 
 If you are not a manager, the till says that a manager sets up the device and offers **Switch person**. The manager signs in with their PIN.
 
 ## What is on the This device screen
-1. **What this device is** (hospitality only): **Till**, **Waiter**, **Kitchen** or **Bar**. A device set up as kitchen or bar opens straight on the orders screen. In a shop every device is a till, so this question is not there.
+1. **What this device is** (Express Plus only): **Till**, **Waiter**, **Kitchen** or **Bar**. A device set up as kitchen or bar opens straight on the orders screen. In Express every device is a till, so this question is not there.
 2. **Prints on**: the fiscal printer this device prints on. Next to a printer on another computer, a dot shows whether that computer is on. The simulator is marked as a simulator.
 3. **Lock to the till**: the employees cannot leave the till for the office from this device.
 4. **Training**: practice without real receipts. See [How do I train a new employee without real receipts?](../obuka/)
@@ -61,7 +61,7 @@ Every button that makes the printer work asks first and says what will happen. *
 2. **Set the time**: sets the printer's clock to the time of the computer it is plugged into. No time is typed by hand, and the question says the time that will be written. If that time is wrong, correct the computer's clock first. The owner sets the time. A printer plugged into another computer takes the time only over an https link.
 3. **Periodic report**: a report from the fiscal memory for the accountant. Choose **Short** or **Detailed**, then **By date** or **By daily report number**, and enter from when to when. A short report covers at most 366 days or daily reports, a detailed one at most 31. Tap **Print the report** and confirm. Printing may take a few minutes. Meanwhile the other buttons of that printer wait. The day is not closed.
 
-The control report (X) and the daily report (Z) are not on this screen. They are made in **Shift**, and the Z when the shift is closed.
+The control report (X) and the daily report (Z) are not on this screen. They are made in **Shift**, and the Z when the shift is closed. When the till works without shifts, both are in **Daily report**.
 
 Under the printer is the **Operations** list: everything done on the printers except receipts, newest first. Tap an operation to see everything about it and who did it. For a daily report the printer's amount and the app's stand side by side. A difference means receipts printed outside SaldoDesk. The owner sees the list.
 

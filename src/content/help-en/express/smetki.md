@@ -18,13 +18,13 @@ If no fiscal printer is chosen on the device, there is no shift on this device, 
 If **End of the business day** is set in **Settings**, for example to 03:00, the receipts from midnight to 03:00 are in the previous business day, the same as in the reports. See [How much did we sell, and how do I get the period into Excel?](../den-i-izveshtai/)
 
 ## Search and filters
-In the **Receipt number or amount** field, type the receipt number or the amount, for example 350 or 72,00.
+In the **Number, amount, product, cashier or table** field, type what you know about the receipt: its number, the amount (for example 350 or 72,00), something that was sold, who charged it, the table or the date (12.11.2026). It can be more than one word.
 
 Tap **Filters** to narrow down the receipts. They apply at once:
 
 1. **Cashier or waiter**: the receipts that person charged, and the receipts from tables that were theirs. A cashier sees only their own receipts, so they do not see this choice.
 2. **Payment**: **Cash**, **Card** or **Cash and card**.
-3. **Table or room** (hospitality only): first choose a room, and then, if you want, one table.
+3. **Table or room** (Express Plus only): first choose a room, and then, if you want, one table.
 4. **Discount**: **With a discount** shows the receipts with a discount or with a price approved with a PIN.
 
 The button says how many filters are on. **Clear** removes them all.

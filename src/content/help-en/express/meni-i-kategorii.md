@@ -23,7 +23,7 @@ Favourites also show as buttons above the field. Tap the button with × to take 
 Each category is one row. A subcategory has an arrow before its name.
 
 1. The colour: tap one of the colours. The category button and the buttons of its products on the till get that colour. How strong the colours on the till are is chosen in ⚙ **Settings**, in the section **The till's look**, under **Colour strength**.
-2. Only in hospitality: **Bar** or **Kitchen**. Orders from that category go there. A subcategory goes where its main category goes, unless you choose something else for it.
+2. Only in Express Plus: **Bar** or **Kitchen**. Orders from that category go there. A subcategory goes where its main category goes, unless you choose something else for it.
 3. **Quick notes**: a button with the number of notes the category has.
 
 ### New category
@@ -37,7 +37,7 @@ The categories come with the ready-made menu at setup. You can also add your own
 To rename it, tap the pencil ✎ next to the name. To delete it, tap 🗑 next to the name. If it has products, the till first asks where they go: to another category or to no category. A category with subcategories cannot be deleted until they are deleted. A new category has no products. In **Products and prices**, each product is put in one category.
 
 ## Quick notes
-Quick notes are used at the tables, in hospitality. They are tapped instead of typed, for example “no sugar” or “with whipped cream”. They show when the waiter taps an item from that category at a table.
+Quick notes are used at the tables, in Express Plus. They are tapped instead of typed, for example “no sugar” or “with whipped cream”. They show when the waiter taps an item from that category at a table.
 
 1. Tap **Quick notes** next to the category.
 2. Type the note.

@@ -15,11 +15,13 @@ import { type Lang, pageHref, useT } from '../i18n/ui'
 
 interface Props { task: Task; lang: Lang; help: Map<string, string>; areaModule?: ModKey; labels: { steps: string; more: string; next: string; replay: string; pause: string; play: string }
   /** The title's heading level: 4 under an area's h3 „Задачи", 3 right under an area's h2 (Express). */
-  level?: 3 | 4 }
-const { task: f, lang, help, areaModule, labels, level = 4 } = Astro.props
+  level?: 3 | 4
+  /** A badge of the page's own, in place of the module's (a till task only Express Plus has). */
+  note?: string }
+const { task: f, lang, help, areaModule, labels, level = 4, note } = Astro.props
 const H = level === 3 ? 'h3' : 'h4'
 /** Said only when the area above does not already say it (site.ts `moduleBadge`, Цени's words). */
-const badge = f.module && !areaModule ? moduleBadge(f.module, lang) : null
+const badge = note ?? (f.module && !areaModule ? moduleBadge(f.module, lang) : null)
 const t = useT(lang)
 const rec = (REC as Record<string, Partial<Record<Lang, { steps: number[] }>>>)[f.id]
 const recLang = rec?.[lang] ? lang : rec?.mk ? 'mk' : null

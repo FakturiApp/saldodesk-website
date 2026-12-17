@@ -9,13 +9,17 @@
 //
 // Out: public/rec/<lang>/<x-task>/<n>.webm + <n>.webp, and the task's entry in src/data/rec.json.
 //
-// Safety: only a localhost till; the signed-in company must be the café TEST company of the app
-// repo's data/kasa-demo.credentials.txt („Complete card" block), whose login is read from there
-// and never printed. Flows sell in that test company (its fiscal printer is the simulator).
+// Two tills since 17.12: --till shop plays SaldoDesk Express in the demo market (flows-express/
+// shop.mjs), --till cafe plays Express Plus in the demo café (flows-express/cafe.mjs).
 //
-// Usage (the till running: kasa-backend + kasa-frontend in .claude/launch.json):
-//   node scripts/record-express.mjs [--lang mk|en] [--only a,b] [--dry]
-import { mkdirSync, readFileSync, writeFileSync, existsSync, rmSync, readdirSync } from 'node:fs'
+// Safety: only a localhost till; the signed-in company must be the demo company named in TILLS,
+// whose login is read from the app repo's data/express-demo.credentials.txt and never printed.
+// Flows sell in that company (its fiscal printer is the simulator), in data/express-demo.db.
+// { scan: code } is a barcode scanner: the code's keys at a scanner's speed, with a drawn scanner.
+//
+// Usage (the app running on data/express-demo.db with FISCAL_ALLOW_STUB=true):
+//   EXPRESS_URL=http://localhost:<port> node scripts/record-express.mjs --till shop|cafe [--lang mk|en] [--only a,b] [--dry]
+import { mkdirSync, readFileSync, writeFileSync, existsSync, rmSync } from 'node:fs'
 import { spawn } from 'node:child_process'
 import { createRequire } from 'node:module'
 import { pathToFileURL } from 'node:url'
@@ -24,13 +28,15 @@ import sharp from 'sharp'
 import { setAppLang, setAppTheme } from './app-lang.mjs'
 
 const root = path.resolve(import.meta.dirname, '..')
-const APP = path.resolve(root, process.env.SHOTS_APP ?? '../Business_M-kasa')
+const APP = path.resolve(root, process.env.SHOTS_APP ?? '../Business_M-main')
 const BASE = process.env.EXPRESS_URL ?? 'http://localhost:5190'
 const CHROME = process.env.SHOTS_CHROME ?? 'C:/Program Files/Google/Chrome/Application/chrome.exe'
 const arg = (k, d) => (process.argv.includes(k) ? process.argv[process.argv.indexOf(k) + 1] : d)
 const DRY = process.argv.includes('--dry')
 const LANG = DRY ? 'mk' : arg('--lang', 'mk')
 const ONLY = arg('--only', null)?.split(',')
+const TILLS = { shop: 'Маркет Демо', cafe: 'Кафе Модул Демо' }
+const TILL = arg('--till', null)
 const SIZE = { width: 1280, height: 800 }
 const FPS = 25
 const FFMPEG = process.env.RECORD_FFMPEG ?? path.join(process.env.LOCALAPPDATA ?? '', 'ms-playwright', 'ffmpeg-1011', 'ffmpeg-win64.exe')
@@ -39,24 +45,21 @@ const DATA = path.join(root, 'src', 'data', 'rec.json')
 const fail = (m) => { console.error(`record-express — ${m}`); process.exit(1) }
 
 if (!['mk', 'en'].includes(LANG)) fail('--lang mk | en')
+if (!Object.hasOwn(TILLS, TILL ?? '')) fail('--till shop | cafe')
 if (!DRY && !existsSync(FFMPEG)) fail(`no video encoder at ${FFMPEG} — set RECORD_FFMPEG`)
 if (!['localhost', '127.0.0.1'].includes(new URL(BASE).hostname)) fail(`only localhost, not ${BASE}`)
-// The café test company's block in the login file (the „Complete card" sign-up of 04.12).
-const loginFile = path.join(APP, 'data', 'kasa-demo.credentials.txt')
-if (!existsSync(loginFile)) fail('no data/kasa-demo.credentials.txt in the app repo')
-const block = readFileSync(loginFile, 'utf8').split(/\n(?=#)/).find((x) => /Complete card/.test(x))
-if (!block) fail('no „Complete card" block in the login file')
+// The demo company's block in the login file.
+const loginFile = path.join(APP, 'data', 'express-demo.credentials.txt')
+if (!existsSync(loginFile)) fail('no data/express-demo.credentials.txt in the app repo')
+const COMPANY = TILLS[TILL]
+const block = readFileSync(loginFile, 'utf8').split(/\n(?=company:)/).find((x) => x.includes(`company: ${COMPANY}`))
+if (!block) fail('no block for the demo company in the login file')
 const field = (k) => block.split('\n').find((l) => l.startsWith(`${k}:`))?.slice(k.length + 1).trim()
 const login = { username: field('username'), password: field('password') }
-const COMPANY = field('company')?.replace(/\s*\(.*$/, '')
-if (!login.username || !login.password || !COMPANY) fail('the block has no company/username/password')
+if (!login.username || !login.password) fail('the block has no username/password')
 
-// The flows, every area file.
-const FLOWS = {}
-const flowDir = path.join(root, 'scripts', 'flows-express')
-for (const f of readdirSync(flowDir).filter((x) => x.endsWith('.mjs')).sort()) {
-  Object.assign(FLOWS, (await import(pathToFileURL(path.join(flowDir, f)).href)).FLOWS)
-}
+// The till's flows.
+const { FLOWS } = await import(pathToFileURL(path.join(root, 'scripts', 'flows-express', `${TILL}.mjs`)).href)
 
 // The app's own UI words, Macedonian → English (read only), for the English recording.
 const LINE = /^\s*"([^"]+)":\s*("(?:[^"\\]|\\.)*"),?\s*$/
@@ -96,6 +99,29 @@ const CURSOR = () => {
   if (document.readyState === 'loading') addEventListener('DOMContentLoaded', make)
   else make()
 }
+
+/** A drawn hand scanner's beep over the page: the code under a red line (recording browser only). */
+const SCANNER = (code) => {
+  document.getElementById('rec-scan')?.remove()
+  const d = document.createElement('div')
+  d.id = 'rec-scan'
+  d.style.cssText = 'position:fixed;left:50%;bottom:26px;transform:translateX(-50%);z-index:2147483646;pointer-events:none;background:#fff;color:#0d1220;border-radius:16px;padding:12px 18px 8px;box-shadow:0 18px 50px rgba(0,0,0,.5);font:600 15px/1.2 ui-monospace,Consolas,monospace;letter-spacing:.14em;text-align:center;transition:opacity .3s'
+  const bars = [...code].map((c, i) => { const n = Number(c) || 1; return `<i style="display:inline-block;height:46px;width:${1 + (n % 4)}px;margin-right:${1 + ((n + i) % 3)}px;background:#0d1220"></i><i style="display:inline-block;height:46px;width:${1 + ((n + 2) % 3)}px;margin-right:${2 + (n % 2)}px;background:#0d1220"></i>` }).join('')
+  d.innerHTML = `<div style="position:relative;white-space:nowrap">${bars}<b id="rec-laser" style="position:absolute;left:-10px;right:-10px;top:6px;height:3px;background:#ff3b3b;box-shadow:0 0 12px #ff3b3b;transition:top .5s ease-in-out"></b></div><div style="margin-top:5px">${code}</div>`
+  document.documentElement.appendChild(d)
+  requestAnimationFrame(() => requestAnimationFrame(() => { const l = document.getElementById('rec-laser'); if (l) l.style.top = '36px' }))
+  setTimeout(() => { d.style.opacity = '0' }, 1150); setTimeout(() => d.remove(), 1500)
+}
+
+/** Off camera: the market's shift is closed and the shifts are turned off again, as Express starts. */
+const shiftsOff = (page) => page.evaluate(async () => {
+  const j = (m, u, b) => fetch(u, { method: m, credentials: 'include', headers: { 'Content-Type': 'application/json' }, body: b && JSON.stringify(b) })
+  const dev = (await (await j('GET', '/api/fiscal/devices')).json()).find((d) => d.is_active)
+  const cur = await j('GET', `/api/kasa/shifts/current?device_id=${dev.id}`)
+  if (cur.ok) await j('POST', `/api/kasa/shifts/${(await cur.json()).id}/close`, { counted_cash: '0' })
+  const off = await j('PUT', '/api/kasa/settings/shifts', { on: false })
+  if (!off.ok) throw new Error(`shifts stayed on (HTTP ${off.status})`)
+})
 
 /** Encodes frames [from, to) into one WebM at a steady 25 frames a second. */
 async function encode(frames, from, to, out) {
@@ -143,18 +169,20 @@ try {
   await p.keyboard.press('Enter')
   await p.waitForURL((u) => !u.pathname.startsWith('/login'), { timeout: 30000 })
   const me = await p.evaluate(async () => (await fetch('/api/me', { credentials: 'include' })).json())
-  if (me?.tenant_name !== COMPANY) fail('the signed-in company is not the café test company — recordings are made on it only')
+  if (me?.tenant_name !== COMPANY) fail('the signed-in company is not the demo company — recordings are made on it only')
   if (!DRY) { langBefore = await setAppLang(p, LANG); langSet = true }
   // The dark theme, as the app opens by default (owner 07.12) — the account's own setting,
   // which the app applies after sign-in over anything the browser holds.
   if (!DRY) { themeBefore = await setAppTheme(p, 'dark'); themeSet = true }
   // Off camera: this recording browser is a till on the test company's fiscal printer
-  // („Подесувања → Овој уред", kept on the device), and a shift is open on it, so no
-  // „open a shift" sheet or „selling without a shift" notice covers the videos.
-  const till = await p.evaluate(async () => {
+  // („Подесувања → Овој уред", kept on the device). In the café a shift is open on it, so no
+  // „open a shift" sheet or „selling without a shift" notice covers the videos; the market
+  // works without shifts, as Express starts.
+  const till = await p.evaluate(async (shifts) => {
     const devices = await (await fetch('/api/fiscal/devices', { credentials: 'include' })).json()
     const dev = (Array.isArray(devices) ? devices : []).find((d) => d.is_active && !d.is_reserve) ?? null
     if (!dev) return { device: null, opened: false }
+    if (!shifts) return { device: dev.id, opened: false }
     const cur = await fetch(`/api/kasa/shifts/current?device_id=${dev.id}`, { credentials: 'include' })
     if (cur.ok) return { device: dev.id, opened: false }
     const r = await fetch('/api/kasa/shifts', {
@@ -162,11 +190,11 @@ try {
       body: JSON.stringify({ device_id: dev.id, float_cash: '2000.00', float_on_box: true }),
     })
     return { device: dev.id, opened: r.ok, status: r.status }
-  })
+  }, TILL === 'cafe')
   // Off camera: the kitchen and bar show only orders of tables still sitting (a test run's
   // tables are paid; their tickets would pile up on the kitchen video). Marked done, as a
   // kitchen would.
-  const tidied = await p.evaluate(async () => {
+  const tidied = TILL !== 'cafe' ? 0 : await p.evaluate(async () => {
     const get = async (u) => (await fetch(u, { credentials: 'include' })).json()
     const state = await get('/api/kasa/floor/state')
     const open = new Set((state?.tables ?? []).map((t) => t.bill_id))
@@ -273,6 +301,13 @@ try {
         last = { x: bx - 10, y: by - 10, width: 20, height: 20 }
         if (s.aside !== false) await stepAside()
       }
+      else if (s.scan) {
+        await page.evaluate(SCANNER, s.scan)
+        await page.waitForTimeout(DRY ? 20 : 650)
+        for (const key of s.scan) await page.keyboard.press(key)
+        await page.keyboard.press('Enter')
+        await settle(); await page.waitForTimeout(DRY ? 20 : 700)
+      }
       else if (s.scroll) { await page.mouse.wheel(0, s.scroll); await page.waitForTimeout(450) }
       else if (s.pause) await page.waitForTimeout(DRY ? Math.min(s.pause, 100) : s.pause)
       else if (s.wait) await page.locator(tr(s.wait)).first().waitFor({ state: 'visible' })
@@ -312,6 +347,7 @@ try {
       // Off camera again: what a flow tidies up after itself (a table it opened is paid),
       // so the next recording finds the room as this one did.
       if (cdp) await cdp.send('Page.stopScreencast').catch(() => {})
+      if (flow.api === 'shifts-off') await shiftsOff(page)
       for (const s of flow.after ?? []) { where = `after: ${JSON.stringify(s)}`; await act(s) }
     } catch (err) {
       failures++

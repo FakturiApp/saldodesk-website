@@ -1,21 +1,16 @@
 ---
-// Цени — the packages, Основен with the modules you choose, examples, what each module holds,
-// how paying works. EXAMPLE prices and package contents (owner 2026-11-30: „just a visual
-// representation so we can review the pricing and the elements included in each one").
-// Everything comes from PACKS / MODULES / SETUPS in content/site.ts: to move a module between
-// packages, edit its `in` list. The order (owner 10.12: „SaldoDesk is base … all other modules
-// are extra"): Основен (500) with the modules by choice and the calculator; Express as a
-// module, 700 on top of Основен; example setups, every total computed; then the packages by
-// business (Продавница, Работилница, Угостителство, Велепродажба) and Про, the recommended one.
-// Complete left on 10.12. Express is a module, never a package of its own.
+// Цени: the three plans, the modules bought on top, the calculator, what the higher plans add,
+// example setups, the comparison, how paying works. Everything comes from PACKS / MODULES /
+// SETUPS in content/site.ts (the owner's plans of 12–13.12; Express and Express Plus, 16.12): to
+// move a module or change a price, edit it there.
 // No dash separators in the page's words (owner 07.12): a „not included" cell is a mark.
 import Base from '../../layouts/Base.astro'
 import Arrow from '../../components/Arrow.astro'
 import Icon from '../../components/Icon.astro'
 import PageHead from '../../components/PageHead.astro'
 import CtaBand from '../../components/CtaBand.astro'
-import { ADDONS, BUSINESS, COMPLEX_PRICE, EXTRA_USER, MODULES, MODULE_PRICE, PACKS, SAY_ORDER, SEO, SETUPS, SITE, WITH_OFFICE, YEAR_MONTHS, joinPackNames, joinWords, pack, packSaving, proOnly, readyPackFor, withModules, type ModKey, type PackKey } from '../../content/site'
-import { CURRENCY, LANGS, type Lang, fmtNum, loginUrl, packSignupUrl, pageHref, signupUrl, useT } from '../../i18n/ui'
+import { ADDONS, MODULES, PACKS, PLAN_PARTS, REPLACES, SAY_ORDER, SEO, SETUPS, SITE, YEAR_MONTHS, joinPackNames, pack, planAdds, setupTotal, type ModKey, type PackKey } from '../../content/site'
+import { CURRENCY, LANGS, type Lang, fmtNum, kasaSignupUrl, loginUrl, pageHref, signupUrl, useT } from '../../i18n/ui'
 import { MODULE_FILMS } from '../../content/moduleFilms'
 
 export function getStaticPaths() {
@@ -24,75 +19,53 @@ export function getStaticPaths() {
 const lang = Astro.params.lang as Lang
 const t = useT(lang)
 const P = SITE[lang].prices
-const L = P.ladder
+const L = P.plans
 const C = P.calc
 const S = P.setups
 const cur = CURRENCY[lang]
 const n = (v: number) => fmtNum(lang, v)
-
-const joinNames = (keys: PackKey[], joiner: 'and' | 'or' = 'and') => joinPackNames(keys, lang, joiner)
+const names = (keys: PackKey[]) => joinPackNames(keys, lang)
 const base = pack('osnoven')
-const pro = pack('pro')
-const proSaving = packSaving('pro')
-/** What Про holds that no package by business does, and the users beyond the biggest of them. */
-const proExtra = proOnly()
-const businessUsers = Math.max(...BUSINESS.map((p) => p.users))
 const mod = (key: ModKey) => MODULES.find((m) => m.key === key)!
-/** The module cards: every module but the core, which is the Основен card itself. */
-const cards = MODULES.filter((m) => m.key !== 'core')
-/** The packages that already hold a module. */
-const standing = (m: (typeof MODULES)[number]) => ({
-  inText: m.in.length ? P.inPacks(joinNames(m.in.filter((k) => k !== 'osnoven'))) : null,
-})
 
-/** Where each module is shown at work on „Како работи": its part there (Express's own, the others'
- *  from moduleFilms.ts). */
+/** A plan's card: what it adds to the one before it (Основен: the core's own lines). */
+const before = (key: PackKey) => PACKS[PACKS.findIndex((p) => p.key === key) - 1]
+/** Which plans a module can be added to, and its price with the smallest of them. */
+const onText = (on: PackKey[]) => (on.length === PACKS.length ? P.onAll : P.onPacks(names(on)))
+const withText = (on: PackKey[], addon: number, months: number, per: string) => {
+  const p = pack(on[0])
+  const total = n((p.monthly + addon) * months)
+  return p.key === 'osnoven' ? P.withBase(total, per) : P.withPlan(P.packs[p.key].name, total, per)
+}
+/** Where each module is shown at work on „Како работи": its part there. */
 const howHref = (k: ModKey) => {
-  const area = k === 'kasa' ? 'express' : MODULE_FILMS.find((f) => f.key === k)?.area
+  const area = k === 'kasa' ? 'express' : k === 'kasa_plus' ? 'express-plus' : MODULE_FILMS.find((f) => f.key === k)?.area
   return area ? `${pageHref(lang, 'kako-raboti')}#${area}` : null
 }
+/** The address of a module's card. `#express` is older than Express Plus and stays Express's. */
+const cardId = (k: ModKey) => (k === 'kasa' ? 'express' : k === 'kasa_plus' ? 'express-plus' : `modul-${k}`)
+/** The two tills have their own sign-up, each opening the company with its module. */
+const tryHref = (k: ModKey) => (k === 'kasa' ? kasaSignupUrl(lang) : k === 'kasa_plus' ? kasaSignupUrl(lang, true) : null)
 
-/** The calculator's ready packages: those with the office that hold modules, cheapest first. */
-const readyCandidates = PACKS.filter((p) => p.key !== 'osnoven' && WITH_OFFICE.includes(p.key)).sort((a, b) => a.monthly - b.monthly)
-const [savedPre, savedPost] = C.saved('§').split('§')
-
-/** An example setup: Основен and its modules, the total, and a ready package that does it for less. */
-const setup = (mods: ModKey[]) => {
-  const { mods: all, total } = withModules(mods)
-  const ready = readyPackFor(mods)
-  let plus = ''
-  if (ready) {
-    const extra = ready.extra.map((k) => P.mods[k].short ?? P.mods[k].name)
-    const words = extra.length > 3 ? [S.otherMods] : extra
-    plus = joinWords([...words, P.ladder.pro.moreUsers(ready.users, pack('osnoven').users)], lang)
-  }
-  return { mods: all, total, ready, plus }
-}
-
-/** The comparison: every package side by side, in the order they are said. */
+/** The comparison: every plan side by side, smallest first. */
 const TABLE = SAY_ORDER.map(pack)
 type Cell = 'in' | number | null
 const cellOf = (k: ModKey, p: PackKey): Cell =>
-  mod(k).in.includes(p) ? 'in' : mod(k).addon != null && WITH_OFFICE.includes(p) ? mod(k).addon! : null
-const ROWS: ModKey[] = ['core', 'kasa', 'warehouse', 'purchasing', 'finance',
-  'compare', 'analysis', 'recurring', 'custom_fields', 'waste', 'webpage', 'import_export', 'service', 'rentals']
-const rows = ROWS.map((k) => ({
-  key: k, icon: mod(k).icon,
-  name: k === 'core' ? P.coreRow.name : (P.mods[k].short ?? P.mods[k].name),
-  who: k === 'core' ? P.coreRow.who : P.mods[k].who,
+  mod(k).in.includes(p) ? 'in' : mod(k).on?.includes(p) ? mod(k).addon! : null
+const rows = MODULES.map((m) => ({
+  key: m.key, icon: m.icon,
+  name: m.key === 'core' ? P.coreRow.name : (P.mods[m.key].short ?? P.mods[m.key].name),
+  who: m.key === 'core' ? P.coreRow.who : P.mods[m.key].who,
 }))
-/** A package opens the firm on that package, its modules as the trial (Про too, since 10.12);
- *  Основен opens an ordinary firm. */
-const ctaHref = (k: PackKey) => (k === 'osnoven' ? signupUrl(lang) : packSignupUrl(lang, k))
 ---
 <Base lang={lang} page="ceni" title={SEO[lang].ceni.title} description={SEO[lang].ceni.description}>
   <PageHead title={P.title} text={P.text} />
 
   <div data-period="year" data-plans>
-    {/* ── Основен + modules by choice, with the calculator (owner 09.12, 10.12) ── */}
-    <section id="osnoven" class="wrap scroll-mt-24 pb-16" aria-labelledby="build-title">
-      <h2 id="build-title" class="text-[1.75rem] font-extrabold md:text-[2.25rem]">{P.build.title}</h2>
-      <p class="mt-3 max-w-3xl text-mut md:text-lg">{P.build.text(n(MODULE_PRICE), n(COMPLEX_PRICE))}</p>
+    {/* ── The three plans (owner 12–13.12) ── */}
+    <section id="paketi" class="wrap scroll-mt-24 pb-16" aria-labelledby="plans-title">
+      <h2 id="plans-title" class="text-[1.75rem] font-extrabold md:text-[2.25rem]">{L.title}</h2>
+      <p class="mt-3 max-w-3xl text-mut md:text-lg">{L.text}</p>
       {/* On a phone „Годишно“ gets the wider half: its badge must fit inside it down to 320 px. */}
       <div class="mt-7 grid w-full grid-cols-[4fr_5fr] gap-1 rounded-[1.4rem] border border-line bg-surface p-1.5 sm:inline-flex sm:w-auto sm:rounded-full" role="group" aria-label={`${P.month} / ${P.year}`}>
         <button type="button" data-set-period="month" class="period-btn min-h-12 rounded-2xl px-5 py-2.5 text-[0.9375rem] font-bold sm:rounded-full">{P.month}</button>
@@ -101,94 +74,60 @@ const ctaHref = (k: PackKey) => (k === 'osnoven' ? signupUrl(lang) : packSignupU
         </button>
       </div>
 
-
-      <div class="mt-8 grid items-start gap-5 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
-        <div class="card flex flex-col p-6 sm:p-7">
-          <div class="flex items-center gap-4">
-            <span class="mod-tile mod-tile-lg"><Icon name={base.icon} class="h-6 w-6" /></span>
-            <div>
-              <p class="text-xs font-bold tracking-wide text-mut uppercase">{P.eyebrow}</p>
-              <p class="text-2xl leading-tight font-extrabold">{P.packs.osnoven.name}</p>
-            </div>
-          </div>
-          <p class="mt-3 text-[0.9375rem] text-mut">{P.packs.osnoven.who}</p>
-          <p class="num mt-6">
-            <span class="price-month text-[2.5rem] font-extrabold leading-none">{n(base.monthly)}</span>
-            <span class="price-year text-[2.5rem] font-extrabold leading-none">{n(base.monthly * YEAR_MONTHS)}</span>
-            <span class="ml-1 text-sm font-semibold">{cur}</span>
-            <span class="price-month ml-1 text-sm text-mut">{P.perMonth}</span>
-            <span class="price-year ml-1 text-sm text-mut">{P.perYear}</span>
-          </p>
-          <p class="price-year mt-2 text-sm text-mut num">{P.yearAsMonth(n(Math.round((base.monthly * YEAR_MONTHS) / 12)))}</p>
-          <p class="mt-2 flex items-center gap-2 text-sm text-mut"><Icon name="users" class="h-4 w-4" />{P.users(base.users)}</p>
-          <p class="mt-6 border-t border-line pt-5 text-xs font-bold tracking-wide text-mut uppercase">{P.build.included}</p>
-          <ul class="mt-3 space-y-2 text-[0.9375rem]">
-            {P.mods.core.lines.map((l) => (
-              <li class="flex gap-2.5"><Icon name="check" class="mt-0.5 h-[1.1rem] w-[1.1rem] shrink-0 text-accent-tx" />{l}</li>
-            ))}
-          </ul>
-          <p class="example mt-5 text-sm"><span class="font-bold">{P.example}</span> {P.mods.core.example}</p>
-          <a href={signupUrl(lang)} class="pill pill-solid mt-6 justify-between" data-event="cta_trial_click" data-section="plan-osnoven">
-            <span>{t('cta.trial')}</span><span class="pill-arrow"><Arrow /></span>
-          </a>
-        </div>
-
-        {/* The calculator: Основен plus the ticked modules. Without JavaScript it shows Основен. */}
-        <div class="card calc p-5 sm:p-7" data-calc data-base={base.monthly} data-months={YEAR_MONTHS} data-locale={lang === 'mk' ? 'de-DE' : 'en-US'}>
-          <h3 class="text-xl font-extrabold">{C.title}</h3>
-          <p class="mt-1 text-[0.9375rem] text-mut">{C.text}</p>
-          <fieldset class="mt-5">
-            <legend class="sr-only">{C.legend}</legend>
-            <ul class="grid gap-2 sm:grid-cols-2">
-              {ADDONS.map((m) => (
-                <li>
-                  <label class="calc-row">
-                    <input type="checkbox" value={m.key} data-price={m.addon} data-packs={m.in.join(' ')} />
-                    <span class="min-w-0 flex-1 leading-snug">
-                      <span class="block text-[0.9375rem] font-semibold">{P.mods[m.key].name}</span>
-                    </span>
-                    <span class="num shrink-0 text-[0.9375rem] font-bold">+{n(m.addon!)}</span>
-                  </label>
-                </li>
-              ))}
-            </ul>
-          </fieldset>
-          <p class="num mt-3 text-[0.8125rem] text-mut">{C.users(base.users, n(EXTRA_USER))}</p>
-          <div class="calc-total" aria-live="polite">
-            <div class="flex flex-wrap items-end justify-between gap-x-5 gap-y-2">
-              <div>
-                <p class="text-sm font-semibold text-mut">{P.month}</p>
-                <p class="num leading-none"><span class="text-[1.75rem] font-extrabold sm:text-[2rem]" data-calc-month>{n(base.monthly)}</span> <span class="text-sm font-semibold">{cur}</span></p>
+      <ul class="mt-10 grid gap-6 lg:grid-cols-3 lg:gap-5">
+        {PACKS.map((p) => {
+          const prev = before(p.key)
+          return (
+            <li id={p.key} class:list={['relative flex scroll-mt-24 flex-col rounded-[2rem] p-6 sm:p-7', p.star ? 'plan-star' : 'card']}>
+              {p.star && <p class="plan-star-badge">{P.star}</p>}
+              <div class="flex items-center gap-4">
+                <span class="mod-tile mod-tile-lg"><Icon name={p.icon} class="h-6 w-6" /></span>
+                <div>
+                  <h3 class="text-2xl leading-tight font-extrabold">{P.packs[p.key].name}</h3>
+                  <p class="plan-mut text-[0.9375rem] text-mut">{P.packs[p.key].who}</p>
+                </div>
               </div>
-              <div class="text-right max-[359px]:text-left">
-                <p class="text-sm font-semibold text-mut">{P.year} <span class="font-normal max-sm:hidden">({P.yearBadge(12 - YEAR_MONTHS)})</span></p>
-                <p class="num text-lg leading-tight font-extrabold"><span data-calc-year>{n(base.monthly * YEAR_MONTHS)}</span> <span class="text-sm font-semibold">{cur}</span></p>
-              </div>
-            </div>
-            <p class="num mt-2 text-sm text-mut">{P.packs.osnoven.name} {n(base.monthly)} + {C.modules} <span data-calc-mods>0</span> {cur}</p>
-            {readyCandidates.map((p) => (
-              <p class="mt-3 border-t border-line pt-3 text-sm font-semibold text-accent-tx num" data-calc-better={p.key} data-price={p.monthly} hidden>
-                {C.better(P.packs[p.key].name, p.users, n(p.monthly))} <span data-saved-line>{savedPre}<span data-saved></span>{savedPost}</span>
-                <a href={`#${p.key}`} class="tap-pad ml-1 font-bold whitespace-nowrap text-tx underline decoration-hi decoration-2 underline-offset-2">{C.see(P.packs[p.key].name)}</a>
+              <p class="num mt-6">
+                <span class="price-month text-[2.5rem] font-extrabold leading-none">{n(p.monthly)}</span>
+                <span class="price-year text-[2.5rem] font-extrabold leading-none">{n(p.monthly * YEAR_MONTHS)}</span>
+                <span class="ml-1 text-sm font-semibold">{cur}</span>
+                <span class="price-month plan-mut ml-1 text-sm text-mut">{P.perMonth}</span>
+                <span class="price-year plan-mut ml-1 text-sm text-mut">{P.perYear}</span>
               </p>
-            ))}
-          </div>
-        </div>
-      </div>
-
+              <p class="price-year plan-mut mt-2 text-sm text-mut num">{P.yearAsMonth(n(Math.round((p.monthly * YEAR_MONTHS) / 12)))}</p>
+              <p class="plan-mut mt-2 flex items-center gap-2 text-sm text-mut"><Icon name="users" class="h-4 w-4" />{P.users(p.users)}</p>
+              <p class="mt-6 border-t border-current/15 pt-5 text-sm font-bold">{prev ? L.plus(P.packs[prev.key].name) : L.included}</p>
+              <ul class="mt-3 space-y-2 text-[0.9375rem]">
+                {prev
+                  ? planAdds(p.key).map((k) => (
+                      <li class="flex items-center gap-3 font-semibold"><span class="mod-tile"><Icon name={mod(k).icon} class="h-[1.15rem] w-[1.15rem]" /></span>{P.mods[k].name}</li>
+                    ))
+                  : P.mods.core.lines.map((l) => (
+                      <li class="flex gap-2.5"><Icon name="check" class="mt-0.5 h-[1.1rem] w-[1.1rem] shrink-0 text-accent-tx" />{l}</li>
+                    ))}
+              </ul>
+              <span class="flex-1" aria-hidden="true"></span>
+              <a href={signupUrl(lang)} class:list={['pill mt-7 justify-between', p.star ? 'pill-accent' : 'pill-solid']} data-event="cta_trial_click" data-section={`plan-${p.key}`}>
+                <span>{t('cta.trial')}</span><span class="pill-arrow"><Arrow /></span>
+              </a>
+            </li>
+          )
+        })}
+      </ul>
+      <p class="mt-5 text-sm text-mut"><a href={pageHref(lang, 'kontakt')} class="inline-flex min-h-11 items-center font-semibold underline decoration-dotted underline-offset-4 hover:text-tx">{L.more}</a></p>
     </section>
 
-    {/* ── Every module on its own, with its own price on top of Основен (owner 10.12, 12.12) ── */}
+    {/* ── The modules, each with its own price on top of a plan (owner 12.12, 16.12) ── */}
     <section id="moduli" class="wrap scroll-mt-24 pb-16" aria-labelledby="modules-title">
       <h2 id="modules-title" class="text-[1.75rem] font-extrabold md:text-[2.25rem]">{P.modulesTitle}</h2>
       <p class="mt-3 max-w-3xl text-mut md:text-lg">{P.modulesText}</p>
 
       <ul class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-        {cards.map((m) => {
-          const s = standing(m)
+        {ADDONS.map((m) => {
           const how = howHref(m.key)
+          const go = tryHref(m.key)
           return (
-            <li id={m.key === 'kasa' ? 'express' : `modul-${m.key}`} class="card flex scroll-mt-24 flex-col p-6">
+            <li id={cardId(m.key)} class="card flex scroll-mt-24 flex-col p-6">
               <div class="flex items-center gap-3.5">
                 <span class="mod-tile mod-tile-lg"><Icon name={m.icon} class="h-6 w-6" /></span>
                 <div>
@@ -196,36 +135,94 @@ const ctaHref = (k: PackKey) => (k === 'osnoven' ? signupUrl(lang) : packSignupU
                   <p class="text-sm text-mut">{P.mods[m.key].who}</p>
                 </div>
               </div>
-              {m.addon != null && (
-                <div class="mt-5 rounded-2xl bg-surface-2 px-4 py-3.5">
-                  <p class="num">
-                    <span class="price-month text-[2rem] font-extrabold leading-none">+{n(m.addon)}</span>
-                    <span class="price-year text-[2rem] font-extrabold leading-none">+{n(m.addon * YEAR_MONTHS)}</span>
-                    <span class="ml-1 text-sm font-semibold">{cur}</span>
-                    <span class="price-month ml-1 text-sm text-mut">{P.perMonth}</span>
-                    <span class="price-year ml-1 text-sm text-mut">{P.perYear}</span>
-                  </p>
-                  <p class="num mt-1.5 text-sm text-mut">
-                    <span class="price-month">{P.withBase(n(base.monthly + m.addon), P.perMonth)}</span>
-                    <span class="price-year">{P.withBase(n((base.monthly + m.addon) * YEAR_MONTHS), P.perYear)}</span>
-                  </p>
-                </div>
-              )}
+              <div class="mt-5 rounded-2xl bg-surface-2 px-4 py-3.5">
+                <p class="num">
+                  <span class="price-month text-[2rem] font-extrabold leading-none">+{n(m.addon!)}</span>
+                  <span class="price-year text-[2rem] font-extrabold leading-none">+{n(m.addon! * YEAR_MONTHS)}</span>
+                  <span class="ml-1 text-sm font-semibold">{cur}</span>
+                  <span class="price-month ml-1 text-sm text-mut">{P.perMonth}</span>
+                  <span class="price-year ml-1 text-sm text-mut">{P.perYear}</span>
+                </p>
+                <p class="num mt-1.5 text-sm text-mut">
+                  <span class="price-month">{withText(m.on!, m.addon!, 1, P.perMonth)}</span>
+                  <span class="price-year">{withText(m.on!, m.addon!, YEAR_MONTHS, P.perYear)}</span>
+                </p>
+              </div>
               <ul class="mt-5 space-y-2 text-[0.9375rem]">
                 {P.mods[m.key].lines.map((l) => (
                   <li class="flex gap-2.5"><Icon name="check" class="mt-0.5 h-[1.1rem] w-[1.1rem] shrink-0 text-accent-tx" />{l}</li>
                 ))}
               </ul>
               <p class="example mt-4 text-sm"><span class="font-bold">{P.example}</span> {P.mods[m.key].example}</p>
+              {REPLACES[m.key] && <p class="mt-4 text-sm font-semibold text-accent-tx">{C.contains}</p>}
               <span class="flex-1" aria-hidden="true"></span>
               <div class="mt-5 flex flex-wrap items-center justify-between gap-x-4 gap-y-2 border-t border-line pt-4">
-                {s.inText && <span class="chip-in">{s.inText}</span>}
+                <span class="chip-in">{onText(m.on!)}</span>
                 {how && <a href={how} class="tap-pad inline-flex items-center gap-1.5 text-sm font-bold whitespace-nowrap underline decoration-hi decoration-2 underline-offset-4">{P.howLink} <Arrow /></a>}
               </div>
+              {go && (
+                <a href={go} class="pill pill-solid mt-5 justify-between" data-event="cta_trial_click" data-section={`module-${m.key}`}>
+                  <span>{P.tryModule}</span><span class="pill-arrow"><Arrow /></span>
+                </a>
+              )}
             </li>
           )
         })}
       </ul>
+    </section>
+
+    {/* ── The calculator: a plan and the ticked modules. Without JavaScript it shows Основен. ── */}
+    <section id="presmetka" class="wrap scroll-mt-24 pb-16">
+      <div class="card calc mx-auto max-w-4xl p-5 sm:p-7" data-calc data-months={YEAR_MONTHS} data-locale={lang === 'mk' ? 'de-DE' : 'en-US'}>
+        <h2 class="text-[1.5rem] font-extrabold md:text-[1.75rem]">{C.title}</h2>
+        <p class="mt-1 text-[0.9375rem] text-mut">{C.text}</p>
+        <fieldset class="mt-5">
+          <legend class="text-sm font-bold">{C.planLegend}</legend>
+          <div class="mt-2 grid gap-2 sm:grid-cols-3">
+            {PACKS.map((p, i) => (
+              <label class="calc-row">
+                <input type="radio" name="calc-plan" value={p.key} data-price={p.monthly} data-name={P.packs[p.key].name} checked={i === 0} />
+                <span class="min-w-0 flex-1 leading-snug">
+                  <span class="block text-[0.9375rem] font-semibold">{P.packs[p.key].name}</span>
+                  <span class="num block text-[0.8125rem] text-mut">{P.users(p.users)}</span>
+                </span>
+                <span class="num shrink-0 text-[0.9375rem] font-bold">{n(p.monthly)}</span>
+              </label>
+            ))}
+          </div>
+        </fieldset>
+        <fieldset class="mt-5">
+          <legend class="text-sm font-bold">{C.legend}</legend>
+          <ul class="mt-2 grid gap-2 sm:grid-cols-2">
+            {ADDONS.map((m) => (
+              <li>
+                <label class="calc-row">
+                  <input type="checkbox" value={m.key} data-price={m.addon} data-on={m.on!.join(' ')} data-replaces={REPLACES[m.key]} disabled={!m.on!.includes('osnoven')} />
+                  <span class="min-w-0 flex-1 leading-snug">
+                    <span class="block text-[0.9375rem] font-semibold">{P.mods[m.key].name}</span>
+                    {m.on!.length < PACKS.length && <span class="block text-[0.8125rem] text-mut">{C.only(names(m.on!))}</span>}
+                  </span>
+                  <span class="num shrink-0 text-[0.9375rem] font-bold">+{n(m.addon!)}</span>
+                </label>
+              </li>
+            ))}
+          </ul>
+        </fieldset>
+        <p class="mt-3 text-[0.8125rem] text-mut">{C.contains}</p>
+        <div class="calc-total" aria-live="polite">
+          <div class="flex flex-wrap items-end justify-between gap-x-5 gap-y-2">
+            <div>
+              <p class="text-sm font-semibold text-mut">{P.month}</p>
+              <p class="num leading-none"><span class="text-[1.75rem] font-extrabold sm:text-[2rem]" data-calc-month>{n(base.monthly)}</span> <span class="text-sm font-semibold">{cur}</span></p>
+            </div>
+            <div class="text-right max-[359px]:text-left">
+              <p class="text-sm font-semibold text-mut">{P.year} <span class="font-normal max-sm:hidden">({P.yearBadge(12 - YEAR_MONTHS)})</span></p>
+              <p class="num text-lg leading-tight font-extrabold"><span data-calc-year>{n(base.monthly * YEAR_MONTHS)}</span> <span class="text-sm font-semibold">{cur}</span></p>
+            </div>
+          </div>
+          <p class="num mt-2 text-sm text-mut"><span data-calc-plan>{P.packs.osnoven.name}</span> <span data-calc-base>{n(base.monthly)}</span> + {C.modules} <span data-calc-mods>0</span> {cur}</p>
+        </div>
+      </div>
     </section>
 
     {/* ── Example setups: every total computed from the data (owner 09.12) ──── */}
@@ -234,7 +231,7 @@ const ctaHref = (k: PackKey) => (k === 'osnoven' ? signupUrl(lang) : packSignupU
       <p class="mt-3 max-w-3xl text-mut md:text-lg">{S.text}</p>
       <ul class="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
         {SETUPS.map((s) => {
-          const x = setup(s.mods)
+          const total = setupTotal(s.pack, s.mods)
           return (
             <li class="card flex flex-col p-6">
               <div class="flex items-center gap-3.5">
@@ -242,118 +239,51 @@ const ctaHref = (k: PackKey) => (k === 'osnoven' ? signupUrl(lang) : packSignupU
                 <h3 class="text-lg leading-snug font-extrabold">{S.items[s.key].title}</h3>
               </div>
               <p class="mt-3 text-[0.9375rem] text-mut">{S.items[s.key].text}</p>
+              <span class="flex-1" aria-hidden="true"></span>
               <ul class="mt-5 space-y-1.5 text-[0.9375rem]">
-                <li class="flex items-baseline justify-between gap-4"><span class="font-semibold">{P.packs.osnoven.name}</span><span class="num whitespace-nowrap">{n(base.monthly)}</span></li>
-                {x.mods.map((k) => (
+                <li class="flex items-baseline justify-between gap-4"><span class="font-semibold">{P.packs[s.pack].name}</span><span class="num whitespace-nowrap">{n(pack(s.pack).monthly)}</span></li>
+                {s.mods.map((k) => (
                   <li class="flex items-baseline justify-between gap-4"><span>{P.mods[k].name}</span><span class="num whitespace-nowrap">+{n(mod(k).addon!)}</span></li>
                 ))}
               </ul>
               <p class="mt-3 flex items-baseline justify-between gap-4 border-t border-line pt-3">
                 <span class="font-bold">{S.total}</span>
-                <span class="num text-xl font-extrabold whitespace-nowrap">{n(x.total)} <span class="text-sm font-semibold">{cur}</span></span>
+                <span class="num text-xl font-extrabold whitespace-nowrap">{n(total)} <span class="text-sm font-semibold">{cur}</span></span>
               </p>
-              <p class="num mt-0.5 text-right text-sm text-mut">{S.year(n(x.total * YEAR_MONTHS))}</p>
-              <span class="flex-1" aria-hidden="true"></span>
-              {x.ready && (
-                <p class="mt-4 rounded-2xl bg-surface-2 p-4 text-sm font-semibold text-accent-tx num">
-                  {x.ready.saved > 0
-                    ? S.better(P.packs[x.ready.key].name, x.plus, n(x.ready.monthly), n(x.ready.saved))
-                    : S.same(P.packs[x.ready.key].name, x.plus)}
-                  {' '}<a href={`#${x.ready.key}`} class="tap-pad font-bold whitespace-nowrap text-tx underline decoration-hi decoration-2 underline-offset-2">{S.see(P.packs[x.ready.key].name)}</a>
-                </p>
-              )}
+              <p class="num mt-0.5 text-right text-sm text-mut">{S.year(n(total * YEAR_MONTHS))}</p>
             </li>
           )
         })}
       </ul>
     </section>
 
-    {/* ── The packages by business, then Про (owner 10.12: „plans by business") ── */}
-    <section id="paketi" class="wrap scroll-mt-24 pb-16" aria-labelledby="ladder-title">
-      <h2 id="ladder-title" class="text-[1.75rem] font-extrabold md:text-[2.25rem]">{L.title}</h2>
-      <p class="mt-3 max-w-3xl text-mut md:text-lg">{L.text}</p>
-      <ul class="mt-8 grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
-        {BUSINESS.map((p) => {
-          const v = packSaving(p.key)
+    {/* ── What Стандард and Про add: each part of a plan, at no extra cost ── */}
+    <section id="delovi" class="wrap scroll-mt-24 pb-16" aria-labelledby="parts-title">
+      <h2 id="parts-title" class="text-[1.75rem] font-extrabold md:text-[2.25rem]">{P.partsTitle}</h2>
+      <p class="mt-3 max-w-3xl text-mut md:text-lg">{P.partsText}</p>
+      <ul class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        {PLAN_PARTS.map((m) => {
+          const how = howHref(m.key)
           return (
-            <li id={p.key} class="card flex scroll-mt-24 flex-col p-6">
-              <div class="flex items-center gap-3.5">
-                <span class="mod-tile mod-tile-lg"><Icon name={p.icon} class="h-6 w-6" /></span>
-                <div class="min-w-0">
-                  <p class="text-xs font-bold tracking-wide text-mut uppercase">{P.eyebrow}</p>
-                  <h3 class="text-xl leading-tight font-extrabold">{P.packs[p.key].name}</h3>
-                </div>
-              </div>
-              {/* Up to four lines, so the prices of cards side by side stand on one line. */}
-              <p class="mt-3 text-[0.9375rem] text-mut sm:min-h-[5.625rem]">{P.packs[p.key].who}</p>
-              <p class="num mt-5">
-                <span class="price-month text-[2.25rem] font-extrabold leading-none">{n(p.monthly)}</span>
-                <span class="price-year text-[2.25rem] font-extrabold leading-none">{n(p.monthly * YEAR_MONTHS)}</span>
-                <span class="ml-1 text-sm font-semibold">{cur}</span>
-                <span class="price-month ml-1 text-sm text-mut">{P.perMonth}</span>
-                <span class="price-year ml-1 text-sm text-mut">{P.perYear}</span>
-              </p>
-              <p class="price-year mt-2 text-sm text-mut num">{P.yearAsMonth(n(Math.round((p.monthly * YEAR_MONTHS) / 12)))}</p>
-              <p class="mt-2 flex items-center gap-2 text-sm text-mut"><Icon name="users" class="h-4 w-4" />{P.users(p.users)}</p>
-              <p class="mt-3 text-sm font-semibold text-accent-tx num">{L.saving(n(v.apart), n(v.saved))}</p>
-              <p class="mt-5 border-t border-line pt-4 text-sm font-bold">{L.plus}</p>
-              <ul class="mt-3 space-y-2">
-                {v.extra.map((k) => (
-                  <li class="flex items-center gap-3 text-[0.9375rem] font-semibold">
-                    <span class="mod-tile"><Icon name={mod(k).icon} class="h-[1.15rem] w-[1.15rem]" /></span>{P.mods[k].name}
-                  </li>
+            <li id={cardId(m.key)} class="card flex scroll-mt-24 flex-col p-6">
+              <span class="mod-tile mod-tile-lg"><Icon name={m.icon} class="h-6 w-6" /></span>
+              <h3 class="mt-4 text-lg leading-snug font-extrabold">{P.mods[m.key].name}</h3>
+              <p class="text-sm text-mut">{P.mods[m.key].who}</p>
+              <ul class="mt-4 space-y-2 text-[0.9375rem]">
+                {P.mods[m.key].lines.map((l) => (
+                  <li class="flex gap-2.5"><Icon name="check" class="mt-0.5 h-[1.1rem] w-[1.1rem] shrink-0 text-accent-tx" />{l}</li>
                 ))}
               </ul>
+              <p class="example mt-4 text-sm"><span class="font-bold">{P.example}</span> {P.mods[m.key].example}</p>
               <span class="flex-1" aria-hidden="true"></span>
-              <a href={ctaHref(p.key)} class="pill pill-solid mt-6 justify-between" data-event="cta_trial_click" data-section={`plan-${p.key}`}>
-                <span>{t('cta.trial')}</span><span class="pill-arrow"><Arrow /></span>
-              </a>
+              <div class="mt-5 flex flex-wrap items-center justify-between gap-x-4 gap-y-2 border-t border-line pt-4">
+                <span class="chip-in">{P.inPacks(names(m.in))}</span>
+                {how && <a href={how} class="tap-pad inline-flex items-center gap-1.5 text-sm font-bold whitespace-nowrap underline decoration-hi decoration-2 underline-offset-4">{P.howLink} <Arrow /></a>}
+              </div>
             </li>
           )
         })}
       </ul>
-
-      {/* Про: every module, the recommended one. */}
-      <div id="pro" class="plan-star relative mt-6 grid scroll-mt-24 gap-6 rounded-[2rem] p-6 sm:p-8 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] lg:gap-10">
-        <p class="plan-star-badge">{P.star}</p>
-        <div class="flex flex-col">
-          <div class="flex items-center gap-4">
-            <span class="mod-tile mod-tile-lg"><Icon name={pro.icon} class="h-6 w-6" /></span>
-            <div>
-              <p class="plan-mut text-xs font-bold tracking-wide text-mut uppercase">{P.eyebrow}</p>
-              <h3 class="text-2xl leading-tight font-extrabold">{P.packs.pro.name}</h3>
-            </div>
-          </div>
-          <p class="plan-mut mt-3 text-[0.9375rem] text-mut">{P.packs.pro.who}</p>
-          <p class="num mt-6">
-            <span class="price-month text-[2.5rem] font-extrabold leading-none sm:text-[2.75rem]">{n(pro.monthly)}</span>
-            <span class="price-year text-[2.5rem] font-extrabold leading-none sm:text-[2.75rem]">{n(pro.monthly * YEAR_MONTHS)}</span>
-            <span class="ml-1 text-sm font-semibold">{cur}</span>
-            <span class="price-month plan-mut ml-1 text-sm text-mut">{P.perMonth}</span>
-            <span class="price-year plan-mut ml-1 text-sm text-mut">{P.perYear}</span>
-          </p>
-          <p class="price-year plan-mut mt-2 text-sm text-mut num">{P.yearAsMonth(n(Math.round((pro.monthly * YEAR_MONTHS) / 12)))}</p>
-          <p class="plan-mut mt-2 flex items-center gap-2 text-sm text-mut"><Icon name="users" class="h-4 w-4" />{P.users(pro.users)}</p>
-          <p class="mt-3 text-sm font-semibold num">{L.saving(n(proSaving.apart), n(proSaving.saved))}</p>
-          <span class="flex-1" aria-hidden="true"></span>
-          <a href={ctaHref('pro')} class="pill pill-accent mt-7 justify-between" data-event="cta_trial_click" data-section="plan-pro">
-            <span>{t('cta.trial')}</span><span class="pill-arrow"><Arrow /></span>
-          </a>
-        </div>
-        <div class="border-t border-current/15 pt-5 lg:border-t-0 lg:border-l lg:pt-0 lg:pl-10">
-          <p class="text-[0.9375rem] font-bold">{L.pro.lead}</p>
-          <ul class="mt-3 grid gap-2 sm:grid-cols-2">
-            {proExtra.map((k) => (
-              <li class="flex items-center gap-3 text-[0.9375rem] font-semibold">
-                <span class="mod-tile"><Icon name={mod(k).icon} class="h-[1.15rem] w-[1.15rem]" /></span>{P.mods[k].name}
-              </li>
-            ))}
-            <li class="flex items-center gap-3 text-[0.9375rem] font-semibold">
-              <span class="mod-tile"><Icon name="users" class="h-[1.15rem] w-[1.15rem]" /></span>{L.pro.moreUsers(pro.users, businessUsers)}
-            </li>
-          </ul>
-        </div>
-      </div>
     </section>
 
     {/* ── SaldoDesk for Windows: one installer, two icons, offline (owner 04.12) ── */}
@@ -389,7 +319,7 @@ const ctaHref = (k: PackKey) => (k === 'osnoven' ? signupUrl(lang) : packSignupU
       <p class="mt-3 flex items-center gap-2 text-sm text-mut lg:hidden"><Icon name="arrow" class="h-4 w-4 shrink-0" />{P.compareSwipe}</p>
 
       <div class="card relative mt-6 overflow-x-auto lg:mt-8">
-        <table class="compare w-full min-w-[54rem] table-fixed border-collapse text-left text-sm sm:text-[0.9375rem] lg:table-auto">
+        <table class="compare w-full min-w-[34rem] table-fixed border-collapse text-left text-sm sm:text-[0.9375rem] lg:table-auto">
           <thead>
             <tr>
               <th scope="col" class="first-col w-[9.5rem] px-3 py-4 text-sm font-bold text-mut sm:w-[12rem] sm:px-6 lg:w-auto">{P.module}</th>
@@ -436,22 +366,14 @@ const ctaHref = (k: PackKey) => (k === 'osnoven' ? signupUrl(lang) : packSignupU
                 })}
               </tr>
             ))}
-            <tr>
-              <th scope="row" class="first-col px-3 py-3.5 font-semibold max-[359px]:px-2 sm:px-6">
-                <span class="flex items-center gap-3"><span class="mod-tile"><Icon name="plus" class="h-[1.15rem] w-[1.15rem]" /></span><span class="max-sm:hidden">{P.extraUser}</span><span class="sm:hidden">{P.extraUserShort}</span></span>
-              </th>
-              {TABLE.map((p) => <td class:list={['px-1 py-3.5 text-center sm:px-3', p.star && 'star-col']}><span class="addon num">+{n(EXTRA_USER)}<span class="addon-unit">{P.perMonthShort}</span></span></td>)}
-            </tr>
           </tbody>
         </table>
       </div>
       <p class="mt-4 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-mut">
         <span class="flex items-center gap-2"><span class="tick"><Icon name="check" class="h-4 w-4" /></span>{P.legendIncluded}</span>
-        <span class="flex items-center gap-2"><span class="addon num">+{n(MODULE_PRICE)}</span>{cur}, {P.legendAddon}</span>
-        {/* „Not included" only while some cell is: every module can be added to any package now. */}
-        {rows.some((r) => TABLE.some((p) => cellOf(r.key, p.key) == null)) && <span class="flex items-center gap-2"><span class="nope"><Icon name="x" class="h-3.5 w-3.5" /></span>{P.legendNot}</span>}
+        <span class="flex items-center gap-2"><span class="addon num">+{n(mod('kasa').addon!)}</span>{cur}, {P.legendAddon}</span>
+        <span class="flex items-center gap-2"><span class="nope"><Icon name="x" class="h-3.5 w-3.5" /></span>{P.legendNot}</span>
       </p>
-      <p class="mt-3 text-sm text-mut"><a href="#osnoven" class="inline-flex min-h-11 items-center font-semibold underline decoration-dotted underline-offset-4 hover:text-tx">{P.compareBuild}</a></p>
     </section>
   </div>
 
@@ -478,7 +400,7 @@ const ctaHref = (k: PackKey) => (k === 'osnoven' ? signupUrl(lang) : packSignupU
   [data-plans][data-period='year'] [data-set-period='year'] { background: var(--tx); color: var(--bg); }
   /* The comparison table. */
   .compare tr + tr > *, .compare tbody tr:first-child > * { border-top: 1px solid var(--line); }
-  /* Six packages: below lg the table scrolls sideways and the row names stay on the left. */
+  /* Below lg the table scrolls sideways and the row names stay on the left. */
   @media (max-width: 1023px) {
     .compare .first-col { position: sticky; left: 0; z-index: 1; background: var(--surface); }
   }
@@ -531,6 +453,8 @@ const ctaHref = (k: PackKey) => (k === 'osnoven' ? signupUrl(lang) : packSignupU
     background: var(--bg); cursor: pointer; transition: border-color 140ms ease, background-color 140ms ease;
   }
   .calc-row:hover { border-color: var(--mut); }
+  .calc-row:has(input:disabled) { opacity: 0.55; cursor: not-allowed; }
+  .calc-row:has(input:disabled):hover { border-color: var(--line); }
   .calc-row:has(input:checked) { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, var(--surface)); }
   .calc-row input { width: 1.25rem; height: 1.25rem; flex-shrink: 0; margin: 0; accent-color: var(--accent); cursor: pointer; }
   .calc-row:has(input:focus-visible) { outline: 3px solid #4d87cd; outline-offset: 2px; }
@@ -553,39 +477,33 @@ const ctaHref = (k: PackKey) => (k === 'osnoven' ? signupUrl(lang) : packSignupU
     sync()
   })
 
-  // The calculator: Основен plus the ticked modules, a month and a year (10 months). When a
-  // ready package holds every ticked module for the same or less, it says so (the first that
-  // fits: they are listed cheapest first).
+  // The calculator: a plan and the ticked modules, a month and a year (11 months). A module the
+  // plan cannot have is let go; Express Plus contains Express, so ticking one clears the other.
   document.querySelectorAll<HTMLElement>('[data-calc]').forEach((box) => {
+    const plans = Array.from(box.querySelectorAll<HTMLInputElement>('input[type=radio]'))
     const boxes = Array.from(box.querySelectorAll<HTMLInputElement>('input[type=checkbox]'))
-    const base = Number(box.dataset.base)
     const months = Number(box.dataset.months)
+    const out = (sel: string, v: string) => { const el = box.querySelector(sel); if (el) el.textContent = v }
     const fmt = (v: number) => v.toLocaleString(box.dataset.locale)
-    const out = (sel: string, v: number) => { const el = box.querySelector(sel); if (el) el.textContent = fmt(v) }
-    const offers = Array.from(box.querySelectorAll<HTMLElement>('[data-calc-better]'))
     const update = () => {
-      const on = boxes.filter((b) => b.checked)
-      const mods = on.reduce((s, b) => s + Number(b.dataset.price), 0)
-      const total = base + mods
-      out('[data-calc-month]', total)
-      out('[data-calc-year]', total * months)
-      out('[data-calc-mods]', mods)
-      let shown = false
-      for (const el of offers) {
-        const price = Number(el.dataset.price)
-        const key = el.dataset.calcBetter ?? ''
-        const fits = !shown && on.length > 0 && price <= total && on.every((b) => (b.dataset.packs ?? '').split(' ').includes(key))
-        el.hidden = !fits
-        if (!fits) continue
-        shown = true
-        const saved = total - price
-        const line = el.querySelector<HTMLElement>('[data-saved-line]')
-        if (line) line.hidden = saved === 0
-        const v = el.querySelector('[data-saved]')
-        if (v) v.textContent = fmt(saved)
+      const plan = plans.find((p) => p.checked) ?? plans[0]
+      for (const b of boxes) {
+        b.disabled = !(b.dataset.on ?? '').split(' ').includes(plan.value)
+        if (b.disabled) b.checked = false
       }
+      const base = Number(plan.dataset.price)
+      const mods = boxes.filter((b) => b.checked).reduce((s, b) => s + Number(b.dataset.price), 0)
+      out('[data-calc-month]', fmt(base + mods))
+      out('[data-calc-year]', fmt((base + mods) * months))
+      out('[data-calc-plan]', plan.dataset.name ?? '')
+      out('[data-calc-base]', fmt(base))
+      out('[data-calc-mods]', fmt(mods))
     }
-    boxes.forEach((b) => b.addEventListener('change', update))
+    plans.forEach((p) => p.addEventListener('change', update))
+    boxes.forEach((b) => b.addEventListener('change', () => {
+      if (b.checked) boxes.forEach((o) => { if (o.value === b.dataset.replaces || o.dataset.replaces === b.value) o.checked = false })
+      update()
+    }))
     // The browser may bring the ticks back on Back / Forward: count them again.
     window.addEventListener('pageshow', update)
     update()

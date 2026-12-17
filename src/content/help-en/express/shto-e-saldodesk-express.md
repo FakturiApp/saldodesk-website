@@ -8,19 +8,20 @@ keywords: [express, till, cash register, shop, cafe, cafe bar, restaurant, hospi
 ---
 <!-- English translation of src/content/help/express/shto-e-saldodesk-express.md. Translate again when that file changes. -->
 
-SaldoDesk Express is the till of SaldoDesk, a module for shops, cafés and restaurants. It works on a tablet, on a computer with a touch screen or on an ordinary computer with a mouse. Every sale is printed as a fiscal receipt on the fiscal printer.
+SaldoDesk Express is the till of SaldoDesk. It works on a tablet, on a computer with a touch screen or on an ordinary computer with a mouse. Every sale is printed as a fiscal receipt on the fiscal printer.
 
-Express works in two ways: for a shop and for hospitality. You choose which one when you first set it up.
+There are two modules: **Express** for shops and **Express Plus** for cafés, bars and restaurants. The one you have decides what you see on the till.
 
-## Shop
-For a market, bakery, boutique or kiosk. You scan a barcode or tap a product, charge, and the receipt is printed. The till has four parts: **Sale**, **Receipts**, **Shift** and **Manage**.
+## Express
+For a market, bakery, boutique or kiosk. You scan a barcode or tap a product, charge, and the receipt is printed. The till has four parts: **Sale**, **Receipts**, **Daily report** and **Manage**. If you want to work in shifts, tap **Turn on shifts** in **Daily report**.
 
-## Hospitality
-For a café, bar or restaurant. It has everything the shop has, and also:
+## Express Plus
+For a café, bar or restaurant. It has everything Express has, and also:
 
 1. **Tables**: the layout of the rooms, a separate order for each table, rounds, and charging all at once or by seat.
 2. **Kitchen**: a screen for the kitchen and the bar, where the orders arrive by themselves.
 3. **Quick sale**: selling without a table, for example a drink to take away.
+4. **Shift**: the starting cash, a settlement per person and closing the shift.
 
 ## What else it has
 In **Manage** the owner and the manager see the day's takings and edit the menu. Only the owner edits the products and prices and adds the employees. The till is set up in ⚙ **Settings** at the top right.
@@ -28,7 +29,7 @@ In **Manage** the owner and the manager see the day's takings and edit the menu.
 Each employee has their own name and PIN, so for every receipt you know who issued it. A new employee can practise in training, without real receipts. The till keeps working even when the internet goes down for a moment.
 
 > **Important**
-> Express is a module of SaldoDesk. Invoices, warehouse documents, purchasing and books for the accountant are in the SaldoDesk office, and from the till you go there with the **Office** button at the top right. How to add Express is explained in [How do I get Express, and what is in the packages?](../express-complete-pro/)
+> Express and Express Plus are modules of SaldoDesk. Whoever has Express Plus does not pay for Express as well. Invoices, warehouse documents, purchasing and books for the accountant are in the SaldoDesk office, and from the till you go there with the **Office** button at the top right. How to add Express is explained in [How do I get Express?](../express-complete-pro/)
 
 ## Where to start
 1. Set up the till: [How do I set up the till for the first time?](../prvo-postavuvanje/)

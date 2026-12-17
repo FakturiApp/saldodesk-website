@@ -13,7 +13,7 @@ Tap ⚙ **Settings** at the top right, next to your initials. It is a separate p
 The menu has four groups:
 
 1. **Company**: **Company details**, **Package and users**, **People** and **Data**.
-2. **Selling and look**: **Selling**, **The till's look**, and in hospitality also **Table display and layout** and **Kitchen**.
+2. **Selling and look**: **Selling**, **The till's look**, and in Express Plus also **Table display and layout** and **Kitchen**.
 3. **Devices**: **This device**, **Devices and printers** and **Computers**.
 4. **You and help**: **My profile** and **Help**.
 
@@ -26,7 +26,7 @@ On a wide screen the menu is on the left, in groups. On a phone you first see al
 
 ## Company
 1. **Company details**: name, tax number (EDB), registration number (EMBS), address, phone and email. Only the owner.
-2. **Package and users**: which package you have, until when it is valid, how many people work out of how many are allowed, and what is included. With **Call me about the office** you send us a question.
+2. **Package and users**: which package you have, until when it is valid, how many people work out of how many are allowed, and what is included. With **Call me** you send us a question.
 3. **People**: the employees, their roles and PINs. See [How do I add an employee and give them a PIN?](../lugje-i-pin/)
 4. **Data**: **Open products and prices** to import prices from Excel, and **Download Excel** with the turnover for the chosen month, for the accountant.
 
@@ -36,19 +36,21 @@ On a wide screen the menu is on the left, in groups. On a phone you first see al
 3. **Quick discounts (%)**: up to 6 percentages, for example 5, 10, 20, as buttons in the discount window.
 4. **Card terminal**: **The bank’s terminal** means you charge on the terminal as before. **Practice simulator** acts as a terminal and charges no real money, so it is only for practice. See [How do I take payment and print the fiscal receipt?](../naplata/)
 5. **End of the business day**: for a place that stays open after midnight. With **Midnight**, each day is a calendar day. If you choose, for example, 03:00, sales from midnight to 03:00 count in the previous business day, in **Receipts** and in all reports. Only the company's administrator changes it, and the others only see it. See [How much did we sell, and how do I get the period into Excel?](../den-i-izveshtai/)
-6. **Selling without a shift**: **Allowed** or **Only in a shift**. With “only in a shift” there is no receipt until a shift is opened.
-7. **Locking**: **Stays signed in** or **PIN after each receipt**, and after how many minutes without a touch the till locks by itself (never, 1, 2, 5 or 15 minutes).
-8. **Scale (weight barcode)**: the first two digits on the labels from the scale (for example 27, 28) and whether the label carries the **Weight** or the **Price**.
+6. **Tables and kitchen** (Express Plus only): **Shown** or **Hidden**. Hidden, only the sale is left, and the table layout stays saved.
+7. **We work in shifts**: **In shifts** or **Without shifts**. Without shifts the day is closed in **Daily report**. See [How do I close the day without shifts (daily report Z)?](../dneven-izveshtaj/)
+8. **Selling without a shift** (when you work in shifts): **Allowed** or **Only in a shift**. With “only in a shift” there is no receipt until a shift is opened.
+9. **Locking**: **Stays signed in** or **PIN after each receipt**, and after how many minutes without a touch the till locks by itself (never, 1, 2, 5 or 15 minutes).
+10. **Scale (weight barcode)**: the first two digits on the labels from the scale (for example 27, 28) and whether the label carries the **Weight** or the **Price**.
 
 ## The till's look
 Size, shape, colour and colour strength of the buttons, picture and text. See [How do I change the look of the till's buttons?](../izgled-na-kopchinjata/)
 
-## Table display and layout (hospitality only)
+## Table display and layout (Express Plus only)
 Under **A table on the plan** you choose what is shown on each table on the **Tables** screen: drawn chairs or none, how many minutes it has been open, and the waiter's initials.
 
 Under **Rooms' layout** is the layout itself: tables with pictures, walls and equipment, which you place wherever you want. See [How do I draw the table layout?](../raspored-na-masi/)
 
-## Kitchen (hospitality only)
+## Kitchen (Express Plus only)
 **Amber after** and **Red after**: after how many minutes an order on the kitchen and bar screen gets an amber, and then a red border. Red is always later than amber.
 
 ## This device
@@ -70,4 +72,4 @@ Everyone for themselves: **Language** (Macedonian, Albanian or English), **Chang
 The language is yours, not the device's: it follows you on every device and with every PIN switch. So two people working on the same tablet do not have to change it. Anyone who has not chosen their own gets the company's language. The fiscal receipt is printed the way the printer is set up.
 
 ## Help
-**Open the guide** opens this guide. If the company does not have the SaldoDesk office, the question **Need documents and bookkeeping?** is here too. See [How do I get Express, and what is in the packages?](../express-complete-pro/)
+**Open the guide** opens this guide. For the plans and the modules, see [How do I get Express?](../express-complete-pro/)

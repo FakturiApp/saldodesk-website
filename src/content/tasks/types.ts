@@ -10,7 +10,7 @@ export type T = Record<Lang, string>
 
 /** The icons in components/Icon.astro. */
 export type TaskIcon = 'doc' | 'users' | 'money' | 'warehouse' | 'shield' | 'globe' | 'cart' | 'leaf' | 'wrench'
-  | 'printer' | 'store' | 'lock' | 'pin' | 'history' | 'check' | 'arrow'
+  | 'printer' | 'store' | 'lock' | 'pin' | 'history' | 'check' | 'arrow' | 'chart' | 'columns' | 'receipt'
 
 export interface Task {
   /** Latin slug, unique across all areas (it is the page anchor and the video folder). */

@@ -19,9 +19,9 @@ export const HELP_TOPICS: { key: string; name: Record<Lang, string> }[] = [
   { key: 'webpage', name: { mk: 'Веб-продавница', en: 'Online store' } },
 ]
 
-/** The badge of an Express article only a café has (tables, kitchen, the room plan): a shop's
- *  till never shows it. */
-export const EXPRESS_CAFE_BADGE: Record<Lang, string> = { mk: 'За угостителство', en: 'For hospitality' }
+/** The badge of a till article only Express Plus has (tables, kitchen, shifts): Express, the
+ *  shop's till, never shows it. */
+export const EXPRESS_CAFE_BADGE: Record<Lang, string> = { mk: 'Само во Express Plus', en: 'Only in Express Plus' }
 
 /** Articles about a module whose own `module` field is empty (the app files them under the
  *  core): the module the website sells them in. */
@@ -37,8 +37,8 @@ export function planBadge(lang: Lang, slug: string, module: string | null | unde
   if (slug === 'partner-kreditni-limit') {
     const finance = MODULES.find((m) => m.key === 'finance')!
     return lang === 'mk'
-      ? `Предупредувањето: во секој пакет · блокадата: во ${joinPackNames(finance.in, lang)} или како додаток`
-      : `The warning: every package · the block: in ${joinPackNames(finance.in, lang)}, or as an add-on`
+      ? `Предупредувањето: во секој пакет · блокадата: во ${joinPackNames(finance.in, lang)}`
+      : `The warning: every plan · the block: in ${joinPackNames(finance.in, lang)}`
   }
   const key = SLUG_MODULE[slug] ?? (module as ModKey | null | undefined)
   return key && MODULES.some((m) => m.key === key) ? moduleBadge(key, lang) : null

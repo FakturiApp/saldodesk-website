@@ -2,10 +2,12 @@
 title: How do I open and close a shift (X and Z)?
 topic: shift
 order: 1
-related: [den-i-izveshtai, naplata, ured-i-pechatach, lugje-i-pin, obuka, bez-internet]
+related: [dneven-izveshtaj, den-i-izveshtai, naplata, ured-i-pechatach, lugje-i-pin, obuka, bez-internet]
 keywords: [shift, open, close, x report, z report, x, z, daily report, cash, cash in, cash out, float, settlement]
 ---
 <!-- English translation of src/content/help/express/smena.md. Translate again when that file changes. -->
+
+In Express Plus the till works in shifts from the start. In Express you turn shifts on with one button: **Turn on shifts** in **Daily report**. To turn them off, close the shift, open **Shift**, close the window for a new shift and tap **Work without shifts**. Without shifts, the day is closed in [Daily report](../dneven-izveshtaj/).
 
 A shift is the cash of one fiscal printer: how much was in the drawer at the start, how much was sold and how much should be there at the end. Each device sees the shift of the printer it prints on.
 

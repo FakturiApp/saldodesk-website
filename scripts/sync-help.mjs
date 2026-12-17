@@ -31,7 +31,7 @@ const root = path.resolve(import.meta.dirname, '..')
 const args = process.argv.slice(2)
 const EXPRESS = args.includes('--express')
 const srcArg = args.find((a) => a !== '--express')
-const src = path.resolve(root, srcArg ?? (EXPRESS ? '../Business_M-kasa/docs/help/express/mk' : '../Business_M-main/docs/help/mk'))
+const src = path.resolve(root, srcArg ?? (EXPRESS ? '../Business_M-main/docs/help/express/mk' : '../Business_M-main/docs/help/mk'))
 const out = path.join(root, EXPRESS ? 'src/content/help/express' : 'src/content/help')
 /** The office's skip list; the till's guide has none. */
 const skip = EXPRESS ? {} : SKIP

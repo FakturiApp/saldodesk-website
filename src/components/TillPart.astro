@@ -1,0 +1,161 @@
+---
+// One of the till's two modules on „Како работи" (tills.ts): what it is and for whom, what is
+// inside, its film, its steps with their own videos, and the questions people ask. Express's part
+// also holds the one „Express или Express Plus?" table; Express Plus's links to it.
+import AppIcon from './AppIcon.astro'
+import Arrow from './Arrow.astro'
+import Icon from './Icon.astro'
+import TaskCard from './TaskCard.astro'
+import { MODULES, PACKS, SITE } from '../content/site'
+import { FILM_TEXT } from '../content/moduleFilms'
+import { TILL_PARTS, TILL_TABLE, TILL_WORDS, type TillPart } from '../content/tills'
+import { CURRENCY, type Lang, fmtNum, kasaSignupUrl, pageHref } from '../i18n/ui'
+import { existsSync } from 'node:fs'
+import path from 'node:path'
+
+interface Props { part: TillPart; lang: Lang; n: number; help: Map<string, string>
+  labels: { steps: string; more: string; next: string; replay: string; pause: string; play: string } }
+const { part: p, lang, n, help, labels } = Astro.props
+const W = TILL_WORDS[lang]
+const FT = FILM_TEXT[lang]
+const nameOf = (k: TillPart['key']) => SITE[lang].prices.mods[k].name
+const priceOf = (k: TillPart['key']) => `+${fmtNum(lang, MODULES.find((m) => m.key === k)!.addon!)} ${CURRENCY[lang]} ${W.perMonth}`
+const base = PACKS.find((x) => x.key === 'osnoven')!
+/** The price stands on top of a plan, without VAT: said beside it, as Цени says it. */
+const note = W.priceNote(`${fmtNum(lang, base.monthly)} ${CURRENCY[lang]}`)
+const name = nameOf(p.key)
+const ceni = (id: string) => `${pageHref(lang, 'ceni')}#${id}`
+/** The film is offered only when its file is in public/video at build time, like every module's. */
+const pub = (f: string) => existsSync(path.join(process.cwd(), 'public', 'video', f))
+const film = pub(`${p.film.file}-mk.mp4`) ? {
+  src: `/video/${p.film.file}-mk.mp4`,
+  poster: pub(`${p.film.file}-mk.jpg`) ? `/video/${p.film.file}-mk.jpg` : undefined,
+  track: pub(`${p.film.file}-${lang}.vtt`) ? `/video/${p.film.file}-${lang}.vtt` : undefined,
+} : null
+const cell = (v: (typeof TILL_TABLE)[number]['kasa']) => (typeof v === 'boolean' ? v : v[lang])
+const h3 = 'text-xl font-extrabold md:text-2xl'
+---
+<section id={p.id} data-area data-flash class="flash wrap relative scroll-mt-28 py-10 md:py-20">
+  <header class="flex flex-wrap items-center gap-3 md:gap-4">
+    <span class="num text-3xl font-extrabold text-accent-tx md:text-5xl">{String(n).padStart(2, '0')}</span>
+    <span class="grid h-12 w-12 place-items-center rounded-2xl bg-accent text-accent-ink"><AppIcon name={p.icon} /></span>
+    <div>
+      <h2 class="flex flex-wrap items-center gap-3 text-3xl md:text-[2.5rem]">{name}
+        <a href={ceni(p.id)} class="tap-pad rounded-full bg-hi px-3 py-1 text-sm font-bold text-hi-ink">{priceOf(p.key)}</a>
+      </h2>
+      <p class="mt-1 max-w-3xl text-base text-mut md:text-lg">{p.text[lang]}</p>
+      <p class="mt-1.5 text-sm text-mut">{note}</p>
+    </div>
+  </header>
+
+  <div class="mt-8 grid gap-5 md:mt-10 lg:grid-cols-[1fr_1.9fr] lg:gap-6">
+    {/* Is it for me? */}
+    <div class="card flex flex-col p-6 md:p-7">
+      <h3 class={h3}>{W.pick(name)}</h3>
+      <ul class="mt-4 space-y-3">
+        {p.pick.map((t) => <li class="flex gap-3"><Icon name="check" class="mt-0.5 h-5 w-5 shrink-0 text-accent-tx" /><span>{t[lang]}</span></li>)}
+      </ul>
+      <span class="flex-1" aria-hidden="true"></span>
+      <a href={kasaSignupUrl(lang, p.key === 'kasa_plus')} class="pill pill-accent mt-7 justify-between" data-event="cta_trial_click" data-section={`kako-${p.id}`}>
+        <span>{W.tryIt(name)}</span><span class="pill-arrow"><Arrow /></span>
+      </a>
+      {p.key === 'kasa_plus' && <a href="#koja-kasa" class="mt-2 inline-flex min-h-11 items-center gap-2 self-start font-semibold text-accent-tx hover:underline">{W.which} <Arrow /></a>}
+    </div>
+    {/* What is inside */}
+    <div class="card p-6 md:p-7">
+      <h3 class={h3}>{W.inside}</h3>
+      <ul class="mt-4 grid gap-x-8 gap-y-5 sm:grid-cols-2">
+        {p.inside.map((x) => (
+          <li class="flex gap-3.5">
+            <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-surface-2 text-accent-tx"><Icon name={x.icon} class="h-5 w-5" /></span>
+            <div><p class="font-bold leading-snug">{x.title[lang]}</p><p class="mt-0.5 text-[0.9375rem] leading-snug text-mut">{x.text[lang]}</p></div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </div>
+
+  {p.key === 'kasa' && (
+    <div id="koja-kasa" data-flash class="flash card relative mt-5 scroll-mt-28 p-5 md:mt-6 md:p-7">
+      <h3 class={h3}>{W.which}</h3>
+      <p class="mt-1 text-mut">{W.whichText} {note}</p>
+      <table class="till-table mt-5 w-full text-[0.9375rem]">
+        <thead>
+          <tr>
+            <td></td>
+            {TILL_PARTS.map((x) => <th scope="col"><a href={`#${x.id}`} class="inline-flex min-h-11 items-center font-extrabold hover:underline">{nameOf(x.key)}</a></th>)}
+          </tr>
+        </thead>
+        <tbody>
+          {TILL_TABLE.map((r) => (
+            <tr>
+              <th scope="row">{r.row[lang]}</th>
+              {TILL_PARTS.map((x) => {
+                const v = cell(r[x.key])
+                return <td>{v === true ? <><Icon name="check" class="mx-auto h-5 w-5 text-accent-tx" /><span class="sr-only">{W.has}</span></>
+                  : v === false ? <><span class="text-mut" aria-hidden="true">·</span><span class="sr-only">{W.hasNot}</span></> : <span class="font-semibold">{v}</span>}</td>
+              })}
+            </tr>
+          ))}
+          <tr>
+            <th scope="row">{W.price}</th>
+            {TILL_PARTS.map((x) => <td class="num font-bold">{priceOf(x.key)}</td>)}
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  )}
+
+  {film && (
+    <figure id={`film-${p.id}`} class="mt-10 max-w-5xl scroll-mt-28 md:mt-14">
+      <h3 class={h3}>{FT.heading(name)}</h3>
+      <div class="mt-4 overflow-hidden rounded-2xl border border-line bg-surface-2 shadow-[var(--shadow)]">
+        <video controls playsinline preload="none" poster={film.poster} width="1280" height="720"
+               class="block aspect-video h-auto w-full bg-surface-2" aria-label={FT.heading(name)}>
+          <source src={film.src} type="video/mp4" />
+          {film.track && <track kind="subtitles" src={film.track} srclang={lang} label={FT.track} default={lang === 'en'} />}
+        </video>
+      </div>
+      <figcaption class="mt-3 max-w-3xl text-[0.9375rem] leading-snug text-mut">{p.film.caption[lang]}{FT.langNote && <> <span class="font-semibold text-tx">{FT.langNote}</span></>}</figcaption>
+    </figure>
+  )}
+
+  {/* Its steps. Every area and task keeps its own address (#x-…), as older links name them. */}
+  <div class="mt-10 md:mt-14">
+    <h3 class="text-sm font-bold uppercase tracking-wide text-mut">{W.tasks}</h3>
+    {p.key === 'kasa_plus' && <p class="mt-2 max-w-3xl text-mut">{W.allOf} <a href="#x-prodazba" class="inline-flex min-h-11 items-center gap-1.5 font-semibold text-accent-tx hover:underline">{W.allOfLink} <Arrow /></a></p>}
+    <div class="mt-4 space-y-4 md:mt-5 md:space-y-6">
+      {p.areas.map((x) => (
+        <div id={x.id} class="scroll-mt-28 space-y-4 md:space-y-6">
+          {x.tasks.map((f) => <TaskCard task={f} lang={lang} help={help} areaModule={p.key} labels={labels} />)}
+        </div>
+      ))}
+    </div>
+  </div>
+
+  <div id={`prashanja-${p.id}`} class="mt-10 max-w-4xl scroll-mt-28 md:mt-14">
+    <h3 class={h3}>{W.faq}</h3>
+    <div class="mt-4 space-y-2.5">
+      {p.faq.map((x) => (
+        <details class="faq card !rounded-2xl">
+          <summary class="flex min-h-14 cursor-pointer items-center justify-between gap-4 px-5 py-3.5 font-bold">
+            <span>{x.q[lang]}</span><Icon name="plus" class="faq-sign h-5 w-5 shrink-0 text-accent-tx" />
+          </summary>
+          <p class="px-5 pb-5 text-mut">{x.a[lang]}</p>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .till-table th, .till-table td { padding: 0.6rem 0.35rem; border-bottom: 1px solid var(--line); vertical-align: middle; }
+  .till-table tbody tr:last-child > * { border-bottom: 0; }
+  .till-table tbody th { text-align: left; font-weight: 500; padding-left: 0; }
+  .till-table thead th, .till-table tbody td { width: 26%; text-align: center; }
+  @media (min-width: 768px) { .till-table thead th, .till-table tbody td { width: 22%; } }
+  .faq summary { list-style: none; border-radius: 1rem; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq :global(.faq-sign) { transition: transform 0.2s; }
+  .faq[open] :global(.faq-sign) { transform: rotate(45deg); }
+</style>

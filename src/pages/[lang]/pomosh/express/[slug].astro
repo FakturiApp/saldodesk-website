@@ -21,6 +21,8 @@ const X = EXPRESS_HELP_COPY[lang]
 const program = SITE[lang].prices.mods.kasa.name
 const all = await helpArticles(lang, 'express')
 const a = all.find((x) => x.id === slug)!
+/** A guide only Express Plus needs opens the company with Express Plus. */
+const tryHref = kasaSignupUrl(lang, a.data.cafe ?? false)
 const { Content } = await render(a.entry)
 const related = a.data.related.map((id) => all.find((x) => x.id === id)).filter((x) => x !== undefined)
 const home = pageHref(lang, 'pomosh')
@@ -44,7 +46,7 @@ const crumbs = JSON.stringify({
 })
 ---
 <Base lang={lang} page="pomosh" subpath={`pomosh/express/${a.id}/`} canonicalLang={a.translated ? undefined : 'mk'} langs={langs}
-      title={`${a.data.title} | ${program}`} description={description} ctaHref={kasaSignupUrl(lang)}>
+      title={`${a.data.title} | ${program}`} description={description} ctaHref={tryHref}>
   <script is:inline type="application/ld+json" slot="head" set:html={crumbs} />
   <article class="wrap grid gap-10 pt-12 pb-16 md:pt-16 lg:grid-cols-[1fr_20rem]">
     <div class="min-w-0">
@@ -55,7 +57,7 @@ const crumbs = JSON.stringify({
       <h1 class="mt-4 text-[2.1rem] md:text-[3rem]" lang={textLang}>{a.data.title}</h1>
       {a.data.cafe && (
         <p class="mt-5">
-          <a href={`${pageHref(lang, 'ceni')}#express`} class="-my-1.5 inline-flex min-h-11 items-center rounded-full"><span class="inline-flex items-center gap-2 rounded-full bg-hi px-3.5 py-1.5 text-sm font-bold text-hi-ink">{EXPRESS_CAFE_BADGE[lang]} <Arrow /></span></a>
+          <a href={`${pageHref(lang, 'ceni')}#express-plus`} class="-my-1.5 inline-flex min-h-11 items-center rounded-full"><span class="inline-flex items-center gap-2 rounded-full bg-hi px-3.5 py-1.5 text-sm font-bold text-hi-ink">{EXPRESS_CAFE_BADGE[lang]} <Arrow /></span></a>
         </p>
       )}
       {!a.translated && <p class="mt-4 text-sm text-mut">{C.untranslated}</p>}
@@ -76,7 +78,7 @@ const crumbs = JSON.stringify({
       <div class="card p-6" data-wiki-trial>
         <p class="font-bold">{X.tryTitle}</p>
         <p class="mt-1 text-[0.9375rem] text-mut">{C.tryText}</p>
-        <a href={kasaSignupUrl(lang)} class="pill pill-accent pill-sm mt-4" data-event="cta_trial_click" data-section="wiki-express"><span>{C.tryCta}</span><span class="pill-arrow"><Arrow /></span></a>
+        <a href={tryHref} class="pill pill-accent pill-sm mt-4" data-event="cta_trial_click" data-section="wiki-express"><span>{C.tryCta}</span><span class="pill-arrow"><Arrow /></span></a>
       </div>
       <div class="card p-6">
         <p class="font-bold">{C.notFound}</p>

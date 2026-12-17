@@ -32,6 +32,8 @@ The owner sets it up, in ⚙ **Settings**, the **Computers** section. It is easi
 ## What works without the server
 Without the server you can sell on quick sale and print receipts. The whole shift works too: opening, cash in and cash out, the X report and closing with the daily report (Z). The printer prints at once, and the receipts and the shift's steps go to the server by themselves, in order, as soon as the connection is back. See [How do I open and close a shift (X and Z)?](../smena/)
 
+While there is no connection, each employee signs in on the till with their password, not with a PIN: the PINs are kept only on the server. That is also why a manager cannot approve a discount or taking cash out with a PIN. They should switch to their own name on the till with their password and do it themselves.
+
 The receipts of the tables wait for the server, because the tables are shared by all the waiters' devices. Phones and tablets work through the server, so without the internet they do not sell.
 
 The computer sells without the server for at most 5 of the company's working days since it last connected to the server. From the third day, the bar at the top says how many working days are left.
