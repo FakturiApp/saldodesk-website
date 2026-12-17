@@ -1,0 +1,41 @@
+WEBVTT
+
+1
+00:00:02.850 --> 00:00:09.930
+The Warehouse management module is for companies with several warehouses: a central warehouse, a shop, a service room.
+
+2
+00:00:10.300 --> 00:00:14.908
+In Stock you choose the warehouse, and every number is for that warehouse alone.
+
+3
+00:00:15.950 --> 00:00:19.886
+For every product you see how much is in each warehouse.
+
+4
+00:00:20.190 --> 00:00:24.534
+And the minimum stock is set for each warehouse on its own.
+
+5
+00:00:25.200 --> 00:00:29.736
+When the shop runs short, it shows on the Low stock screen.
+
+6
+00:00:30.040 --> 00:00:34.864
+With “Fetch from warehouse”, the shop asks the central warehouse for stock.
+
+7
+00:00:35.450 --> 00:00:39.890
+The central warehouse sees the requests and sends them with one click.
+
+8
+00:00:43.300 --> 00:00:48.100
+Machines are kept by serial number: you always know where each one is.
+
+9
+00:00:49.650 --> 00:00:54.642
+And for every toner you know which machines it fits, and what to offer when it runs out.
+
+10
+00:00:57.100 --> 00:01:02.980
+Warehouse management in SaldoDesk. Every warehouse, every stock level, in one place.
