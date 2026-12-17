@@ -328,7 +328,6 @@ const mk = {
     todoHours: 'денови и часови',
   },
   cta: { title: 'Пробајте го на вашата фирма.', note: 'Бесплатно · без картичка' },
-  /** Express on „Како работи" (owner 12.12: a module like every other): its intro and its film. */
 }
 
 const en: typeof mk = {
