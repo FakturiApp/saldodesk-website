@@ -14,7 +14,7 @@ The list is there only when the company has the “Purchasing” module, and onl
 
 ## How a product gets on the list
 - From the **Low stock** screen, with the **Add to order** button.
-- From the “Not enough in stock” window, with **Add to order**.
+- From the “Not enough stock” window, with **Add to order**.
 - While you write a document: when you pick a product, the bar under the line has **Add to order**.
 
 The quantity is the product's **Reorder quantity**, but never less than what is missing. If the same product is already on the list for the same supplier, no second row is added.

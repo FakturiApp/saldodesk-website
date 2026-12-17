@@ -3,7 +3,7 @@ title: Како да заведам приговор и до кога мора �
 topic: service
 screens: [service.complaints]
 module: service
-refusals: [service.complaint_future_date, service.complaint_ticket_other_partner, service.complaint_answer_empty, service.complaint_extension_used, service.complaint_answer_first, service.complaint_closed, service.complaints_no_right]
+refusals: [service.complaint_future_date, service.complaint_ticket_other_partner, service.complaint_answer_empty, service.complaint_extension_used, service.complaint_answer_first, service.complaint_closed, service.complaint_answer_date, service.complaints_no_right]
 top: false
 related: [servis-postavki, servis-tabla]
 ---
@@ -38,6 +38,16 @@ related: [servis-postavki, servis-tabla]
 
 Приговорот станува **Одговорен**, а одговорот стои под него.
 
+## Исправете грешка
+Додека приговорот не е затворен, сѐ на него може да се исправи.
+1. Кај приговорот кликнете **Измени**.
+2. Сменете го клиентот, налогот, каналот, **Примен на** или текстот. Ако е одговорен, тука се и **Исход**, **Одговорено на** и **Одговор**.
+3. Кликнете **Зачувај**.
+
+Ако го смените **Примен на**, двата рока се пресметуваат одново од новиот датум. Бројот на приговорот останува ист.
+
+Копчето **Историја** на секој приговор покажува кој што сменил и кога, со старото и новото.
+
 ## Продолжете го рокот
 Ако решавањето бара повеќе време, кликнете го копчето за продолжување и напишете ја причината. На копчето пишува за колку дена: онолку колку што стои во **Продолжување (дена)** во поставките на сервисот (ако полето е празно, 8 дена), на пр. „Продолжи +8 дена“. **Решение до** се поместува за толку дена, и пишува „продолжено“. Ова може само еднаш.
 
@@ -45,7 +55,7 @@ related: [servis-postavki, servis-tabla]
 Кликнете **Затвори** и потврдете. Приговор без одговор не може да се затвори: прво одговорете.
 
 > **Важно**
-> Затворениот приговор е конечен запис и повеќе не се менува. Затворете го дури кога работата е навистина решена.
+> Затворениот приговор е конечен запис и повеќе не се менува, ни со **Измени**. Затворете го дури кога работата е навистина решена.
 
 ## Што доцни
 - Рок што поминал е обоен црвено.

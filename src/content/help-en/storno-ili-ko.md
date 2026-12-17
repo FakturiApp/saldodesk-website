@@ -14,7 +14,7 @@ Both correct an invoice that can no longer be voided, for example an invoice the
 - **Storno** cancels the whole invoice.
 - A credit note reduces it only in part: a wrong price, a discount agreed later, or fewer pieces.
 
-If the invoice still has a **Void** button, you usually need neither. Void it or change it with **Edit**. See [How do I void an issued invoice?](../ponishti-faktura/). The exception is an invoice dated within a period for which VAT has already been filed: the app allows neither voiding nor editing (“VAT is filed up to …”). Then make a credit note. It gets today's date. See [Why can't I change a document from a filed VAT period?](../podnesen-ddv-period/).
+If the invoice still has a **Void** button, you usually need neither. Void it or change it with **Edit**. See [How do I cancel an issued invoice?](../ponishti-faktura/). The exception is an invoice dated within a period for which VAT has already been filed: the app allows neither voiding nor editing (“VAT is filed up to …”). Then make a credit note. It gets today's date. See [Why can't I change a document from a filed VAT period?](../podnesen-ddv-period/).
 
 An invoice to a private person without a tax number, or to a foreign customer, has no **Void** once it has been printed (or once you have clicked **Handed to the buyer**). You correct it too with **Storno**, a credit note or a return note.
 
@@ -76,4 +76,7 @@ If the invoice has already been stornoed, neither a credit note nor a debit note
 > Storno and credit notes correct only the money. If the customer is also returning the goods, make a **Return note** instead of a credit note (in the same menu, under **Correction of**). It puts the goods back into stock and makes the credit note by itself. For a rejected invoice, the return note comes after **Storno**, from the **Make the return note** button.
 
 ## A wrong storno or credit note
-Until it is sent to UJP, the storno and the credit note have a **Void** button.
+Until it is sent to UJP, the storno and the credit note have **Edit** and **Void**.
+
+- **Edit** is for a wrong date, reason or note, and on the storno also for the comment to UJP.
+- **Void** is for a wrong line or amount. Then make a new one.

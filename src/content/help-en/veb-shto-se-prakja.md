@@ -17,7 +17,7 @@ The app is in charge of these fields. If someone changes them on the web, the ap
 - name;
 - code (SKU on the web);
 - price = **Selling price** plus VAT, rounded to two decimals;
-- stock, meaning the free stock in the warehouses chosen in **Warehouses for web stock**: what is on the shelf, minus what is reserved for customers; if it comes out below zero, the web shows 0;
+- stock, meaning the free stock in the warehouses chosen in **Warehouses for web stock**: what is on the shelf, minus what is reserved for customers, and without the warehouses marked **Not for sale**; if it comes out below zero, the web shows 0;
 - category (with its parent categories);
 - brand, if the store accepts brands (WooCommerce 9.6 or newer); **Test connection** checks this.
 

@@ -28,7 +28,7 @@ The card says how many days are left until the legal deadline (“29 days left�
 
 The last column, **Awaiting pickup (unrepaired)**, appears when there are devices that ended as **Unrepairable** or **Cancelled** and the client has not picked them up yet (see [The client cancelled or the device cannot be repaired. What do I do?](../servis-otkazano/)).
 
-The **Filter: number, problem…** field quickly searches the cards by number or problem.
+The **Filter: number, client, part…** field quickly finds the cards: by number, client, phone, machine, serial number, problem or a part fitted. It searches all the open tickets, not only the ones shown.
 
 ## On-site
 Visits to clients, in the columns **Scheduled** and **On-site**. See [How do I schedule service at the client's place (on-site)?](../servis-teren/)

@@ -23,7 +23,7 @@ Under every import invoice is the **Packaging** section: how many kilograms of p
 - **No pallet**: the goods arrived loose.
 - **On the same pallet as…**: two invoices arrived on one pallet. Pick the other import invoice; the pallet is counted there, once.
 
-If it says “Pallets not entered”, the supplier has no setting for what they ship on. Pick **Pallets** or **No pallet** here, or set up the supplier once for all shipments. See [How are pallets on imports counted?](../otpad-paleti/).
+If it says “Pallets not entered”, the supplier has no setting for what they ship on. Pick **Pallets** or **No pallet** here, or set up the supplier once for all shipments. See [How are pallets counted on imports?](../otpad-paleti/).
 
 ## A different type for this shipment only
 If some goods arrived packed differently this time, pick another type in the **Type** column and click **Save**. The product keeps its own type. If the new type should always apply, after saving click **Make it the default**, and it becomes the product's own type.

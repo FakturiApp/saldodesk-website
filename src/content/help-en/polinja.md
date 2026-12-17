@@ -2,7 +2,7 @@
 title: How do I rename, hide or add a field for partners and products?
 topic: settings
 screens: [settings.tab.fields]
-module: null
+module: custom_fields
 top: false
 related: [izgled-pechateni, podatoci-za-firmata]
 ---

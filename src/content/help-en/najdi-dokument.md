@@ -12,8 +12,8 @@ All documents are in **Documents**.
 
 1. At the top, click **Documents**.
 2. Pick the group: **Sales**, **Purchasing**, **Credit notes** or **Internal**. Invoices and dispatch notes are in **Sales**.
-3. If you want only one type, click it, for example **Invoice / Dispatch note**. One more click on it brings them all back.
-4. Click in the empty field above the table (to the left of **All statuses**) and type a number, part of the partner's name or a product name. The list changes as you type. You can also type in Latin letters.
+3. If you want only one type, click it, for example **Invoice / dispatch note**. One more click on it brings them all back.
+4. Click in the empty field above the table (to the left of **All statuses**) and type a number, part of the partner's name or a product name. The list changes as you type. You can also type in Latin letters. The number can also be typed with the document type, for example “фак 12”, “fak 12” or “фактура 12”, with or without the dashes. A document is also found by amount (“4.152,00”), date (“12.11.2026”), serial number, code or tax number. Several words are searched together: “кони тонер”.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/en/najdi-prebaraj.webp" alt="The search field in Documents" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:1.88%;top:34.38%;width:25.00%;height:4.72%"></span><span class="shot-tag is-above is-right" style="bottom:65.62%;left:14.37%">Click here</span></span><figcaption>The search field in Documents</figcaption></figure>
 

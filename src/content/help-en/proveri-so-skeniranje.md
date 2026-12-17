@@ -31,7 +31,7 @@ If some of the pieces have no serial number (on a goods receipt that is allowed)
 ## What is not on the document
 A product you scan that is not on the document appears under the table, under **Scanned but not on the document**.
 
-An unknown code appears under **Unknown codes**. If you may change products, the **Add to a product** and **New product** buttons are here. Once you add the code to a product, all its scans count for that product.
+An unknown code appears under **Unknown codes**. If you may change products, the **Add to a product** and **New product** buttons are here, and under them similar products with **This is it** (products whose code, barcode or name contains the code). Once you add the code to a product, all its scans count for that product.
 
 If the check cannot ask the server (for example, there is no connection), that is written next to the field. The code is then not counted, so scan it again.
 

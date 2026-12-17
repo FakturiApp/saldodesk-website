@@ -2,7 +2,7 @@
 title: How do I make an invoice that repeats every month?
 topic: documents
 screens: [documents.recurring.list, documents.recurring.edit, documents.list]
-module: null
+module: recurring
 top: false
 related: [napravi-faktura, nacrt-ili-izdadena, najdi-dokument]
 ---

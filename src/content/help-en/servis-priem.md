@@ -2,8 +2,9 @@
 title: How do I take a device in for service?
 topic: service
 screens: [service.intake.new, service.board.workshop]
+refusals: [service.machine_code_on_copy, service.offline_intake_fields_only, service.offline_ticket_sent]
 module: service
-related: [servis-nalog, servis-pechatenje, servis-teren, servis-mashini]
+related: [servis-nalog, servis-pechatenje, servis-teren, servis-mashini, rabota-bez-vrska]
 ---
 <!-- English translation of src/content/help/servis-priem.md. Translate again when that file changes. -->
 
@@ -39,3 +40,12 @@ If the client is not there, type the name and click **Create new** in the list. 
 
 ## The intake slip
 Print the intake slip right away and give it to the client to sign: at the top of the ticket, click **Intake slip**. See [How do I print the service intake slip or completion report?](../servis-pechatenje/)
+
+## Without a connection
+On a computer that works without a connection to the server (see [How do I work on a computer when the server does not answer?](../rabota-bez-vrska/)), the intake is made the same way: you can enter a new client and a new machine too. The differences:
+- The ticket gets its number (SVC-…) when it reaches the server, in the year of the intake day. Until then the ticket and the intake slip carry the mark of the computer, for example К1-0042. The intake slip says that the number will follow and has no QR code.
+- The intake day and the legal deadline stay as they were printed on the intake slip.
+- For a new machine there is no **Our number** and no **suggest**: that number is given by the server.
+- While the ticket has not yet gone to the server, only the intake data can be corrected on it - the reported problem, the accessories left, the technician, the fee, the deposit. The work, the parts, the offers and the billing are done with a connection.
+
+If the server holds the machine with that serial number at another client, the ticket waits in **Clashes on arrival**: move the machine on the server, then click **Try again**.

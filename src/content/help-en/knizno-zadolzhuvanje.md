@@ -34,7 +34,7 @@ For a bonus, promotion or cost that is not tied to one invoice:
 
 A debit note made from an invoice is sent to UJP (the Public Revenue Office) just like the invoice. See [How do I send the invoice to UJP?](../e-faktura-ujp/).
 
-A wrong debit note that has not been sent to UJP is cancelled with **Cancel**.
+A wrong date, reason or note is changed with **Edit**, as long as the debit note has not been sent to UJP. A wrong amount: cancel it with **Cancel** and enter a new one.
 
 If the customer has to pay less, you do the same with **Type** **Credit**. See [Storno or credit note: when to use which?](../storno-ili-ko/).
 

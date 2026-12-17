@@ -2,7 +2,7 @@
 title: How do I bill for the service and close the ticket?
 topic: service
 screens: [service.ticket.view]
-refusals: [service.lines_on_ticket, service.header_on_ticket, service.nothing_to_bill]
+refusals: [service.lines_on_ticket, service.header_on_ticket, service.nothing_to_bill, service.ticket_closed_bills_nothing]
 module: service
 top: false
 related: [servis-nalog, servis-pechatenje, servis-otkazano]
@@ -49,3 +49,7 @@ If the ticket's invoice is voided, the ticket keeps it. Next to it it says “Vo
 **Issue again** is not there, for example, when the invoice number has been freed for the next invoice, when the number is from another year, or when the invoice was made from an accepted quote. Then click **Bill again**.
 
 Until you choose one of the two, the ticket cannot be closed or make another invoice.
+
+A closed ticket offers the same two buttons for its voided invoice. After **Bill again** the ticket stays closed, but it offers **Invoice (draft)** again: the lines and the diagnostic fee of the invoice that was let go are billed on a new invoice, as on an open ticket. When everything has been billed again, the button goes away. A closed ticket without **Bill again** is not billed a second time. The same goes for a ticket brought over closed from the old program, whose diagnostic fee was billed by the old invoice.
+
+While a closed ticket keeps its voided invoice, or has not yet billed the lines that were let go, its warehouse cannot be marked **Not for sale**.

@@ -4,7 +4,7 @@ topic: documents
 screens: [documents.new.delivery, documents.view.delivery]
 module: null
 top: false
-related: [faktura-od-ispratnica, nema-zaliha, napravi-faktura]
+related: [faktura-od-ispratnica, nema-zaliha, napravi-faktura, rabota-bez-vrska]
 ---
 <!-- English translation of src/content/help/ispratnica.md. Translate again when that file changes. -->
 
@@ -20,7 +20,7 @@ You write a dispatch note when the goods leave for the customer before the invoi
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/en/sell-ispratnica-izdadi.webp" alt="A filled-in dispatch note and the Issue button" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:90.41%;top:92.51%;width:4.98%;height:4.00%"></span><span class="shot-tag is-above is-left" style="bottom:7.49%;right:7.10%">Click here</span></span><figcaption>A filled-in dispatch note and the Issue button</figcaption></figure>
 
-The dispatch note gets a number, and the goods leave stock. If “Not enough in stock” opens after **Issue**, see [It says “Not enough in stock”. What do I do?](../nema-zaliha/).
+The dispatch note gets a number, and the goods leave stock. If “Not enough stock” opens after **Issue**, see [It says “Not enough stock”. What do I do?](../nema-zaliha/).
 
 If you are not done yet, click **Save draft** instead of **Issue**.
 
@@ -29,6 +29,14 @@ If you are not done yet, click **Save draft** instead of **Issue**.
 - As long as no invoice has been made from the dispatch note, you can change it with **Edit**.
 - If the dispatch note is wrong, click **Cancel**, then confirm. The goods go back into stock. If the dispatch note was made from a quote that reserved stock, the app asks whether to bring the reservation back.
 - For a warranty card for the goods, click **Warranty card**.
+
+## Without a connection
+On a computer that works without a connection to the server (see [How do I work on a computer when the server does not answer?](../rabota-bez-vrska/)), the dispatch note is filled in the same way, but **Issue offline** is there instead of **Issue**. The app asks once and says what follows:
+- The dispatch note does not get a number now. The server gives it a number when it arrives, with the date of the day the goods left.
+- The paper says “(provisional, no number)” and carries the mark of the computer, for example K1-0042.
+- Once you issue it offline, the dispatch note can no longer be changed on that computer.
+
+An invoice is not made from the dispatch note offline: **Make invoice** is not there. You make the invoice from it on the server, when the connection is back.
 
 ## A dispatch note that an invoice was made from
 Once you make an invoice from the dispatch note, **Edit** is gone, because the invoice carries the dispatch note. **Cancel** is still there, as long as the invoice has not been sent to UJP (the Public Revenue Office):

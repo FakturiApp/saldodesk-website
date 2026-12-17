@@ -49,4 +49,4 @@ That way only that person knows their password. Later the person changes the pas
 > **Important**
 > The temporary password is shown only once. If you lose it, click **Reset password** in the account's row and you will get a new one.
 
-Later you change the rights with **Edit**. See [How do I change what an employee may do, or turn them off?](../prava-na-smetka/).
+Later you change the rights with **Edit**. See [How do I change what an employee may do, or turn off their account?](../prava-na-smetka/).

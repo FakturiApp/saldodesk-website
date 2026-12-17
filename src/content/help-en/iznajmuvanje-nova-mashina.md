@@ -29,7 +29,7 @@ The machine leaves stock, the contract gets a number IZN-…, and the machine's 
 ## More about the contract
 - The contract number is assigned by itself. If the paper contract has its own number, tick **Own number** and enter it.
 - **Auto-renew**: the contract extends itself by another 12 months every time it reaches its end.
-- Under **Depreciation** you can set the rate, the method and the **In-service date**. See [What are the rented machines worth?](../iznajmuvanje-vrednost/).
+- Under **Depreciation** you can set the rate, the method and the **In-service date**. See [How much are the rented machines worth?](../iznajmuvanje-vrednost/).
 - Tiered prices and the minimum monthly amount are set later, on the contract. See [How is the amount the customer pays for the rental calculated?](../iznajmuvanje-naplata/).
 
 ## A machine already in Rentals
@@ -58,4 +58,4 @@ If a month with the old customer has not been calculated, the app asks first, ju
 > A machine that is already with the same customer is not moved. A machine is added to their contract with **+ Add machine**. A machine returned with **Return** is in stock: for it, pick **New machine + contract**.
 
 > **Important**
-> The machine must be in stock. If **Serial number** says “No free units in stock.”, first enter the goods receipt for the machine. See [How do I enter a goods receipt when the goods arrive?](../vnesi-priemnica/). A company with **Allow issuing without stock** turned on can also do it another way: an account with the **Issue without stock** permission ticks **The machine has not been received yet** and enters the number in **The machine’s serial number**. The stock shows −1 until the goods receipt with that number arrives. See [It says “Not enough in stock”. What do I do?](../nema-zaliha/).
+> The machine must be in stock. If **Serial number** says “No free units in stock.”, first enter the goods receipt for the machine. See [How do I enter a goods receipt when the goods arrive?](../vnesi-priemnica/). A company with **Allow issuing without stock** turned on can also do it another way: an account with the **Issue without stock** permission ticks **The machine has not been received yet** and enters the number in **The machine’s serial number**. The stock shows −1 until the goods receipt with that number arrives. See [It says “Not enough stock”. What do I do?](../nema-zaliha/).

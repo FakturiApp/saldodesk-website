@@ -17,7 +17,7 @@ You make the goods receipt as soon as the goods arrive, even before the supplier
 5. If the company has more than one warehouse, choose in **Warehouse** where the goods go in.
 6. In the **Product** field, type a name, code or barcode and choose the product. With a barcode reader, scan into the **Product** field on the empty row. See [How do I enter the lines with a barcode reader?](../skeniraj-stavki/).
 7. In **Qty**, enter how many pieces arrived.
-8. In **Unit cost**, enter the cost price excluding VAT. If you do not know it yet, leave the field empty. See [What does “unknown” mean instead of a cost price?](../nabavna-nepoznata/).
+8. In **Unit cost**, enter the cost price excluding VAT. If you do not know it yet, leave the field empty. See [What does “unknown” instead of a cost mean?](../nabavna-nepoznata/).
 9. If the product has serial numbers, under the line enter the number of each piece and press Enter after each number. See [How do I track devices by serial number?](../seriski-broevi/).
    If the product is tracked by batch, under the line enter the **Batch** and, for a new batch, its **Expiry**. See [How do I track batches and expiry dates?](../serii-i-rokovi/).
 10. For another product, type in the empty row below it.
@@ -31,12 +31,12 @@ The goods receipt gets a number, and the goods are in stock. For price labels fo
 Type the name in the **Product** field and, at the bottom of the list, click **Create new**. See [How do I add a new product?](../nov-proizvod/).
 
 ## When the invoice arrives
-Open the goods receipt and click **Enter the invoice**. See [How do I enter the supplier's invoice?](../faktura-od-dobavuvach/).
+Open the goods receipt and click **Enter the invoice**. See [How do I enter the invoice from the supplier?](../faktura-od-dobavuvach/).
 
 ## If you made a mistake
-Until an invoice has been entered for the goods receipt, it has **Edit** and **Void**. They fail if some of its goods have already left the warehouse.
+A wrong price, quantity or supplier is fixed with **Edit**, even when part of the goods has already been sold. See [I entered the wrong price, quantity or supplier on a purchase. How do I correct it?](../ispravi-nabavka/). **Void** works only while all the goods are in the warehouse.
 
-Once you enter the invoice, neither the goods receipt nor the invoice can be changed any more. They can still be voided: open the invoice and click **Void**. There you choose whether only the invoice is voided (the goods receipt waits for its invoice again) or the goods receipt too. See [How do I enter the supplier's invoice?](../faktura-od-dobavuvach/). If voiding fails, the correction is made with a received credit/debit note. See [How do I return goods to a supplier or enter a credit note from them?](../vrati-stoka-dobavuvach/).
+Once you enter the invoice, the goods receipt can no longer be changed, and the prices are corrected on the invoice. They can still be voided: open the invoice and click **Void**. There you choose whether only the invoice is voided (the goods receipt waits for its invoice again) or the goods receipt too. See [How do I enter the invoice from the supplier?](../faktura-od-dobavuvach/). If voiding fails, the correction is made with a received credit/debit note. See [How do I return goods to a supplier or enter a credit note from them?](../vrati-stoka-dobavuvach/).
 
 > **Important**
 > **Issue** puts the goods into stock right away. If you are not finished yet, click **Save draft**.

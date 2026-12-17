@@ -2,7 +2,7 @@
 title: How do I compare two periods, for example this month and last month?
 topic: reports
 screens: [reports.compare]
-module: null
+module: analysis
 top: false
 related: [izveshtaj-po-period, izveshtaj-kupuvachi, izveshtaj-proizvodi]
 ---

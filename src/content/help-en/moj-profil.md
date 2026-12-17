@@ -4,11 +4,11 @@ topic: general
 screens: [general.profile]
 module: null
 top: false
-related: [izgled-programa, smeni-korisnik, zaboravena-lozinka, pochetna-plochki, prebaruvanje]
+related: [izgled-programa, smeni-korisnik, zaboravena-lozinka, dva-chekora, pochetna-plochki, prebaruvanje]
 ---
 <!-- English translation of src/content/help/moj-profil.md. Translate again when that file changes. -->
 
-Everything that is yours alone is in **My profile**: the password, the PIN, the email, the recovery code, the theme, the language, the buttons, the tables, the document colors and how amounts look. The changes apply only to your account.
+Everything that is yours alone is in **My profile**: the password, the PIN, the email, two-step verification, the recovery code, the theme, the language, the buttons, the tables, the document colors and how amounts look. The changes apply only to your account.
 
 At the top right, click your name, then **My profile**.
 
@@ -28,7 +28,7 @@ The PIN is for switching quickly to your account on a computer that several peop
 2. In **New PIN** and **Repeat PIN**, enter 4 to 6 digits.
 3. Click **Set the PIN**.
 
-Under the button it says the **Switch mode**: with a password, with a PIN or right away. You do not change that; the administrator does, in **Settings** → **Accounts**.
+Under the button it says the **Switch mode**: with a password, with a PIN or right away. You do not change that; the administrator does, in **Settings** → **Accounts**. While two-step verification is on, it says “with password and a code”: switching to your account then always asks for the password and a code.
 
 ## Enter your email
 This is optional. With the email you can sign in instead of with the username.
@@ -37,6 +37,9 @@ This is optional. With the email you can sign in instead of with the username.
 3. Click **Save the email**. It says “Email saved.”
 
 If you empty the field and save, the email is removed. If it says “This email is already used in this company.”, someone else in the company already has it, either as an email or as a username.
+
+## Two-step verification
+In **Two-step verification** you switch on a code from the phone at every sign-in, after the password: **Switch on**, your password, then you scan the QR code with the app on the phone and enter the first code. You switch it off with the password and the current code, with **Switch off**. Step by step - see [How do I turn on two-step verification (a code from the phone)?](../dva-chekora/).
 
 ## Make a recovery code
 With the recovery code you get back in by yourself if you forget your password. Every account can have its own.

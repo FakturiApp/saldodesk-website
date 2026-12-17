@@ -9,6 +9,9 @@ related: [vnesi-priemnica, faktura-od-dobavuvach]
 <!-- English translation of src/content/help/nabavna-nepoznata.md. Translate again when that file changes. -->
 
 If you leave the **Cost** field empty on a goods receipt, the goods receipt is still issued and the goods go into stock. Instead of a price, the line says “unknown” in red.
+
+<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/buy-nabavna-nepoznata.webp" alt="A line with an unknown cost" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:61.64%;top:70.04%;width:7.19%;height:3.61%"></span><span class="shot-tag is-above is-left" style="bottom:29.96%;right:34.77%">Click here</span></span><figcaption>A line with an unknown cost</figcaption></figure>
+
 This means:
 
 - The goods can be sold right away.

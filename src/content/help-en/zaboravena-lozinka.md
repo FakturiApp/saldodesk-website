@@ -4,7 +4,7 @@ topic: settings
 screens: [settings.tab.accounts, general.profile]
 module: null
 top: true
-related: [nova-smetka, odjaven, smeni-korisnik, moj-profil]
+related: [nova-smetka, odjaven, smeni-korisnik, moj-profil, dva-chekora]
 ---
 <!-- English translation of src/content/help/zaboravena-lozinka.md. Translate again when that file changes. -->
 
@@ -23,7 +23,7 @@ Then you:
 3. In **New password** and **Repeat password**, enter your own, at least 8 characters.
 4. Click **Change and continue**.
 
-After the reset, every place where you were signed in is signed out, and your PIN and your recovery code are deleted. The old code is no longer valid. Make a new one in **My profile**, as below. If you switched with a PIN, set a new one in **My profile** and ask the administrator to turn the PIN back on. See [How do I change my password, PIN, theme or language?](../moj-profil/).
+After the reset, every place where you were signed in is signed out, and your PIN and your recovery code are deleted. If you had two-step verification turned on, that is turned off too. Turn it on again in **My profile**. The old code is no longer valid. Make a new one in **My profile**, as below. If you switched with a PIN, set a new one in **My profile** and ask the administrator to turn the PIN back on. See [How do I change my password, PIN, theme or language?](../moj-profil/).
 
 ## With the recovery code
 The account the company was set up with got a recovery code during setup. Any other account can make its own code in **My profile** (see below). The code is shown only once, so it can be printed. With it you get in without anyone else.
@@ -34,6 +34,8 @@ The account the company was set up with got a recovery code during setup. Any ot
 5. Click **Set a new password**.
 6. The app shows a new **Recovery code**. Click **Print** or copy it down.
 7. Tick **I have written the code down somewhere safe.** and click **Enter the app**.
+
+If you had two-step verification turned on (for example, you lost your phone), the recovery code turns it off as well - the app says so next to the new code. Turn it on again in **My profile**, with the new phone - see [How do I turn on two-step verification (a code from the phone)?](../dva-chekora/).
 
 > **Important**
 > The old code is no longer valid. Each code can be used only once. Keep the new paper somewhere safe, and throw the old one away. The new code cannot be seen again.

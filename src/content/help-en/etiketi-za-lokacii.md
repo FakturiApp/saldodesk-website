@@ -12,6 +12,14 @@ A location is the place where a product sits in one warehouse: a shelf, a row, a
 
 For every place you can print a label and stick it on the shelf. The label has the location, the warehouse and a QR code. When you scan the code, the program opens the place and shows what sits there.
 
+## New location
+1. At the top, click **Products**, then **Locations**.
+2. If you have several warehouses, choose the warehouse.
+3. Click **+ New location**, write the location and click **Save**.
+4. The page of the location opens. Put products there, or print its label.
+
+The location stays in the list even when it is empty. A new location is also made by itself when you write it on a product.
+
 ## Labels for all places
 1. At the top, click **Products**.
 2. Click **Locations**. The list of places in the warehouse opens, with how many products sit in each.

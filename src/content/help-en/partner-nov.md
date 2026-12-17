@@ -2,9 +2,10 @@
 title: How do I add a new partner?
 topic: partners
 screens: [partners.new, partners.list, partners.view.basic]
+refusals: [partners.code_on_copy, partners.tax_taken, partners.tax_changed_meanwhile]
 module: null
 top: true
-related: [partner-kartichka, partner-duplikati, partner-kreditni-limit, partner-kategorii]
+related: [partner-kartichka, partner-duplikati, partner-kreditni-limit, partner-kategorii, rabota-bez-vrska]
 ---
 <!-- English translation of src/content/help/partner-nov.md. Translate again when that file changes. -->
 
@@ -38,14 +39,27 @@ If you did enter the same partner twice, see [The same partner was entered twice
 ## More details
 Below the main fields there are sections that open with a click:
 - **Contact**: contact people (each with their own phone and email), phones, email, website.
-- **Other**: category, registration number, code, municipality, note. **Partner code** fills in by itself with the next number; you can change it.
+- **Other**: category, registration number, code, municipality, note. **Internal code** fills in by itself with the next number; you can change it.
 - **Finance**: bank account, **Payment deadline (days)** and **Credit limit**. The deadline then fills in by itself on the invoices for this customer. This section is visible only to an account with the **View payments & debt** permission.
-- **Custom fields**: the fields the company added itself.
+- **Custom fields**: the fields the company added itself. They are there only with the **Own fields and form layout** module.
 
 The app remembers which sections you opened.
+
+## Without a connection
+On a computer that works without a connection to the server (see [How do I work on a computer when the server does not answer?](../rabota-bez-vrska/)), a new partner is entered the same way, but without **Internal code**: the field is not there, because the code is given by the server when the partner arrives.
+
+If by then the server already has a partner with the same tax number, the server uses that one: no double partner is made. If something was entered differently on the computer, it is written in **Clashes on arrival** on the server, so you can complete the card.
 
 ## “e-invoice ✗”
 A partner can be saved without a tax number or without a full address. Then **e-invoice ✗** appears next to their name, with what is missing. An e-Invoice can't be sent to them until that is filled in. When everything is filled in, it shows **e-invoice ready ✓**.
 
-> **Important**
-> The tax number can't be changed once it is saved. If the partner was saved without one, it can be added later, but then too only once. Check the number before **Save**.
+## The tax number is wrong
+1. Open the partner's card.
+2. Change the number in **Tax number**.
+3. Click **Save**. The app shows the old and the new number. Click **Change**.
+
+Documents that have not been sent yet get the new number. A document sent to UJP, a locked document and a document from a filed VAT period keep the number they were issued with. The change is written in the partner's **History**.
+
+- If another partner already has the new number, the number is not changed and the name of that partner is shown. If it is the same company entered twice, merge them: [The same partner was entered twice. How do I merge them?](../partner-duplikati/).
+- If it says that the number was changed in the meantime, someone else has already changed it. Open the card again and check it.
+- Loading from a file (Import data) does not change a number the partner already has.

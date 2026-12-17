@@ -87,7 +87,7 @@ In **Sort by**, choose **Name**, **Code**, **Price**, **In stock** or **Category
 Tap **Columns** and choose what each row shows next to the name and the price: code, category, barcode, unit of measure, VAT, stock and minimum stock. With the right to see cost prices, you can also choose cost price, margin and markup. The choice is kept on this device. On a phone, the details are in a line under the name.
 
 ## A long list and the totals
-The till shows 100 products at a time. Under the list it says how many are shown out of how many, and **Show more** shows the next ones.
+The till shows 100 products at a time. Under the list it says how many are shown out of how many, and **Load more** shows the next ones.
 
 Above the list is **Totals of what is shown**: how many products are in the list, and with the office also the **Value at selling price** of the stock. With the right to see cost prices, you also see **Value at cost price**. The totals cover all the products that match the filters, not only the 100 shown.
 

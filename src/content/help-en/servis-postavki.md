@@ -33,6 +33,8 @@ Click **Device categories** and tick which categories from **Products** are offe
 For a new category, click **Manage the categories in Products**.
 
 ## Your own fields
+Your own fields are there only with the **Own fields and form layout** module. Without it they do not appear in the forms, and the values already entered stay.
+
 **Machine fields** are for data that stays on the machine for good. **Intake fields** are for each visit, for example “Urgency”.
 1. Click **Machine fields** or **Intake fields**.
 2. Enter the **Field name** and choose the **Type**. For a list type, write the choices in **Values (comma separated)**.

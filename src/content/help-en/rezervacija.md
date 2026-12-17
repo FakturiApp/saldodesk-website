@@ -13,7 +13,7 @@ A reservation holds stock for a customer. The goods stay in the warehouse, but t
 ## From the product
 1. In **Products**, open the product and click the **Stock** tab.
 2. Under **Reservations**, click **Reserve**.
-3. Enter the **Quantity**. If you have more than one warehouse, choose the **Warehouse**.
+3. Enter the **Quantity**. If you have more than one warehouse, choose the **Warehouse**. Only warehouses that sell are offered.
 4. In **Customer (optional)**, choose who the goods are for.
 5. **Hold until** is already filled in (two weeks from today). Change it if you need to. On that day, at the end of the day, the reservation ends by itself.
 6. If you like, write a **Note**.

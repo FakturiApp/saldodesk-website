@@ -14,14 +14,14 @@ The credit limit is the most a customer may owe us. When the debt gets close to 
 ## Set the limit
 1. Open the customer (in **Partners**, click their name).
 2. Click the **Finance** section to open it.
-3. In **Credit limit**, enter an amount in denars, for example 100000.
+3. In **Credit limit**, enter an amount in denars, for example 100000. The highest limit is 999,999,999,999.99 denars; a larger amount is not saved.
 4. If you don't want an invoice to be issued over the limit, tick **Block invoices and deliveries over the limit**. This field appears once you enter a limit.
 5. Click **Save**.
 
 The **Finance** section is visible only to an account with the **View payments & debt** permission. Only such an account can set a limit; if you don't have it, ask your administrator.
 
 ## What happens on the invoice
-When you make an **Invoice / Dispatch note** or a **Dispatch note** for that customer, the app adds up their debt and the new document:
+When you make an **Invoice / dispatch note** or a **Dispatch note** for that customer, the app adds up their debt and the new document:
 - When the total gets close to the limit, it says “The customer is getting close to the credit limit”.
 - When it goes over, it says “The customer is over the credit limit”, together with the limit, the current debt, the debt with this document and how much it is over the limit.
 
@@ -29,7 +29,7 @@ The warning is at the top, right below the customer and the date, above the line
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/960"><img src="/help-img/partners-limit-predupreduvanje.webp" alt="The credit limit warning on a new invoice" width="1280" height="960" loading="lazy" decoding="async"><span class="shot-ring" style="left:3.83%;top:49.09%;width:91.56%;height:3.96%"></span><span class="shot-tag is-above is-right" style="bottom:50.91%;left:49.61%">Click here</span></span><figcaption>The credit limit warning on a new invoice</figcaption></figure>
 
-While there is room, above the total it quietly shows **Up to the limit** and how much is left.
+While there is room, above the total it quietly shows **Headroom to the limit** and how much is left.
 
 Without blocking ticked, this is only a warning. The document can be issued.
 

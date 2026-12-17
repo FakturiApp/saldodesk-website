@@ -16,6 +16,8 @@ It is all in **Reports** → **Customers**.
    - **All**: everyone who bought in the period.
    - **New**: those who bought for the first time in this period.
    - **Lost**: those who bought in the previous period but did not buy in this one. The previous period is the same length of time before this one: for **Last month**, the month before it; for **This month**, last month up to the same day; for **Custom period**, the same number of days right before it (for 1.10 to 31.10, it is 31.08 to 30.09).
+
+   **New** and **Lost** are there only with the **Analysis reports** module; without it you see all customers.
 4. Pick the order: **By turnover**, **By documents**, **By profit** or **Lowest margin**.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/900"><img src="/help-img/en/reports-kupuvachi-izgubeni.webp" alt="Lost customers" width="1280" height="900" loading="lazy" decoding="async"><span class="shot-ring" style="left:10.92%;top:60.71%;width:4.24%;height:3.78%"></span><span class="shot-tag is-above is-right" style="bottom:39.29%;left:13.04%">Click here</span></span><figcaption>Lost customers</figcaption></figure>

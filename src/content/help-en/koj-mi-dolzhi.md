@@ -8,7 +8,7 @@ related: [partner-dolg, potsetuvanja, vnesi-plakjanje, vnesi-izvod]
 ---
 <!-- English translation of src/content/help/koj-mi-dolzhi.md. Translate again when that file changes. -->
 
-Everything your customers owe you, and how late they are, is in one place. For how much one partner owes, see [How much does the partner owe me?](../partner-dolg/).
+Everything your customers owe you, and how late they are, is in one place. For how much one partner owes, see [How much does a partner owe me?](../partner-dolg/).
 
 1. At the top, click **Reports**.
 2. Click **Money**.

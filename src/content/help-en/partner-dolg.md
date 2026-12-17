@@ -27,7 +27,7 @@ Click a document to see it.
 1. Click **Account card**.
 2. Choose a view. **By date** gives all documents and payments by date, and the **Balance** column shows how much the debt is after each row. **By document** gives each document with its payments below it and how much remains; here you can tick **Open only**. In the **Open** column, what you owe the partner (their invoices, the advance they gave you) stands with a minus, as in **Balance**. That way the column adds up to the balance at the bottom.
 3. In **From** and **To**, choose a period. The card opens from the start of the year. Whatever came before that is in the **Opening balance** row.
-4. **All**, **Customer** or **Supplier**: which side to view.
+4. Choose which side to view: **All**, **Customer** or **Supplier**.
 5. In **By date**, you choose what to view with **Documents** and **Payments**.
 6. For paper, click **Print**; for a spreadsheet, **Excel**. Both take the whole card, not just what is on the screen.
 

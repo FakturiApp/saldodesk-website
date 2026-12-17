@@ -4,7 +4,7 @@ topic: service
 screens: [service.ticket.view]
 refusals: [service.warehouse_locked]
 module: service
-related: [servis-priem, servis-naplata, servis-otkazano]
+related: [servis-priem, servis-naplata, servis-otkazano, servis-ispravi]
 ---
 <!-- Copied by scripts/sync-help.mjs from the app repo. Do not edit here. -->
 
@@ -46,6 +46,9 @@ related: [servis-priem, servis-naplata, servis-otkazano]
 
 ## Резервирај
 **Резервирај** ги чува деловите на налогот за клиентот 14 дена: продажбата нема да ги земе без да праша. Притиснато повторно, рокот се продолжува. **Ослободи** ги пушта.
+
+## Погрешен клиент или машина
+Кликнете **Смени клиент или машина**, горе до името на клиентот. Види [Погрешив нешто на сервисен налог: како да го исправам?](../servis-ispravi/).
 
 ## Историја
 Секоја промена на статусот е запишана во **Историја**: кога, кој ја направил и белешката.

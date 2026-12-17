@@ -4,7 +4,7 @@ topic: service
 screens: [service.ticket.view]
 refusals: [service.warehouse_locked]
 module: service
-related: [servis-priem, servis-naplata, servis-otkazano]
+related: [servis-priem, servis-naplata, servis-otkazano, servis-ispravi]
 ---
 <!-- English translation of src/content/help/servis-nalog.md. Translate again when that file changes. -->
 
@@ -12,6 +12,9 @@ A service ticket is one visit of one device. It holds the problem, the work, the
 
 ## The status buttons
 At the top of the ticket (and at the bottom) are the buttons for the next step. The green button is the usual next step. Click it when the work gets there.
+
+<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/en/service-nalog.webp" alt="A ticket in Diagnosing and the buttons for the next step" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:1.88%;top:39.90%;width:6.64%;height:5.28%"></span><span class="shot-tag is-above is-right" style="bottom:60.10%;left:5.20%">Click here</span></span><figcaption>A ticket in Diagnosing and the buttons for the next step</figcaption></figure>
+
 - **Received**: the device has been taken in, nobody has looked at it yet.
 - **Diagnosing**: the fault is being looked for.
 - **Awaiting approval**: the client has the quote and has not answered yet.
@@ -41,6 +44,9 @@ A line that is already on an issued invoice or write-off has a padlock and canno
 
 ## Reserve
 **Reserve** holds the ticket's parts for the client for 14 days: a sale will not take them without asking. Pressed again, the period is extended. **Release** lets them go.
+
+## Wrong client or machine
+Click **Change client or machine**, at the top next to the client's name. See [I made a mistake on a service ticket. How do I correct it?](../servis-ispravi/).
 
 ## History
 Every status change is recorded in **History**: when, who made it, and the note.

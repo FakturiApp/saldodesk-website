@@ -35,4 +35,7 @@ The invoice that gets made is a draft. Open it from the ticket's **Documents** a
 
 ## The device has to come into the workshop
 If it cannot be repaired on site, click **Taken into workshop**.
+
+<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/560"><img src="/help-img/en/service-zemeno.webp" alt="The Taken into workshop button" width="1280" height="560" loading="lazy" decoding="async"><span class="shot-ring" style="left:7.66%;top:51.30%;width:12.94%;height:6.79%"></span><span class="shot-tag is-above is-right" style="bottom:48.70%;left:14.13%">Click here</span></span><figcaption>The Taken into workshop button</figcaption></figure>
+
 The ticket keeps the same number and lines, becomes an **In workshop** ticket with the status **Received**, and goes to the **Workshop** board. The legal deadline starts running from the day the device arrived at your place.

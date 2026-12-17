@@ -2,7 +2,7 @@
 title: How do I compare partners, products or documents?
 topic: general
 screens: [general.compare, general.window.quick_compare, partners.list]
-module: null
+module: compare
 top: false
 related: [prebaruvanje, pochetna-plochki]
 ---
@@ -34,6 +34,8 @@ You can also start from the card: on a partner, product or document, click **Com
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/800"><img src="/help-img/en/general-sporedi.webp" alt="The full comparison of two partners" width="1280" height="800" loading="lazy" decoding="async"><span class="shot-ring" style="left:80.22%;top:24.04%;width:3.69%;height:3.75%"></span><span class="shot-tag is-above is-left" style="bottom:75.96%;right:17.94%">Click here</span></span><figcaption>The full comparison of two partners</figcaption></figure>
 
 A dash means there is no data. It is not zero. A value your account may not see is locked, and no difference is shown for it.
+
+On a computer that works without a connection to the server, the comparison of machines and rental contracts still opens, but there is a yellow warning at the top: rentals are kept only on the server, so the data there is partial and may be old. Do the exact comparison on the server.
 
 ## Save, print, Excel
 - **Save** keeps the comparison: write a name and click **Save**. When you open it later, the figures are worked out again.

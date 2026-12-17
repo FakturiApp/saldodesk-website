@@ -13,6 +13,7 @@ export const SKIP = {
   'statusi-dokument': 'Has a section on fiscal receipts, not on the hosted version yet',
   'servis-ponuda': 'Offers „Направи фискална сметка", not on the hosted version yet',
   'pochni-odnovo': "Speaks of the PC install's backup folder",
+  'licenca-na-kompjuter': 'SaldoDesk with its own books on one PC, which the site does not offer',
   // 09.12: new in the till branch's help; both name another program (owner 2026-11-16: the
   // site names none). Reword them in the app, then take them off this list.
   'fiskalna-kasa': 'Names another program; fiscal printers are not on the hosted version yet',

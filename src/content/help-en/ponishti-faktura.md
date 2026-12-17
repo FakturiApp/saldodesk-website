@@ -2,7 +2,7 @@
 title: How do I cancel an issued invoice?
 topic: documents
 screens: [documents.view.invoice]
-refusals: [document.locked, document.invoice_deliveries_ask]
+refusals: [document.locked, document.invoice_deliveries_ask, document.cancelled_not_deleted]
 module: null
 top: true
 related: [storno-ili-ko, nacrt-ili-izdadena, podnesen-ddv-period, najdi-dokument, faktura-od-ispratnica]
@@ -57,3 +57,5 @@ Sometimes the invoice also has **Delete invoice**. It is there only when the inv
 - isn't locked.
 
 **Delete invoice** deletes the invoice completely, with no record, and the number is freed. If you want a record to stay, use **Cancel**.
+
+A cancelled invoice, like every other cancelled document, is not deleted. It stays in the list as a record.

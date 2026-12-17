@@ -18,8 +18,8 @@ Products are in **Products**. Every product must have a **Name** and a **Code**.
 3. In **Name**, type the product's name.
 4. Click in **Code**. If you press the → arrow key on the keyboard, the app fills in the next free code. You can also type your own.
 5. If the product has a barcode, type it or scan it into **Barcode**. If it has none and you want one, click **Generate**.
-6. If you use them, pick a **Category** and **Brand**.
-7. Under **Type**, leave **Product** for goods kept in stock. Pick **Service** for labor, transport and the like. A service never goes into stock.
+6. If you use them, pick a **Category** and **Brand**. If you wrote one of your brands in the name, **Brand** fills in by itself and under it it says “Filled in from the name”. For example, “Canon toner” fills in the brand Canon. So does “Канон тонер”, if the word “канон” is linked to Canon in the search dictionary. If the name has two brands, the field stays empty. You can change the filled-in brand, and the name is not changed.
+7. Under **Type**, leave **Product** for goods kept in stock. Pick **Service** for labor, transport and the like. A service never goes into stock. Later the type can be changed only when the stock is 0 in every warehouse: none there, and none owed (sold without stock).
 8. The **Unit of measure** is **pcs**. Change it if the product is measured differently, for example in kg or m.
 9. Enter the **Selling price** (without VAT). If you know the price with VAT, enter it in **Price incl. VAT** below it, and the other field is calculated by itself.
 10. Check the **VAT**.

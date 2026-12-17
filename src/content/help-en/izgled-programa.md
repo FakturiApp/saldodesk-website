@@ -24,6 +24,6 @@ In **Opening tab**, pick which tab opens when you open a **Product** or **Partne
 
 **Document colours**, at the bottom of the page, says what each color in the document list means. In **Change a colour** you can change the colors for yourself. In **Outline thickness**, pick **Thin**, **Medium** or **Thick**.
 
-What opens when you click a name in a table (a small window or the record) is chosen in **Windows and cards**, and how amounts are written on your screen (1.500,00 · 1 500,00 · 1,500.00) in **Money format**. Both are also in **My profile**. See [How do I change my password, PIN, theme or language?](../moj-profil/).
+What opens when you click a name in a table (a small window or the record) is chosen in **Windows and cards**, and how amounts are written on your screen (1.500,00 · 1 500,00 · 1,500.00) in **Money format**. Both are in **My profile**. See [How do I change my password, PIN, theme or language?](../moj-profil/).
 
 Only an account allowed at least one company setting sees **Settings** in the menu under your name.

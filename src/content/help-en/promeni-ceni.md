@@ -8,7 +8,7 @@ related: [ceni-na-proizvod, kategorii-i-brendovi, novi-ceni-od-nabavka]
 ---
 <!-- English translation of src/content/help/promeni-ceni.md. Translate again when that file changes. -->
 
-For example: all toners from one brand go up 5 %. You don't have to change them one by one.
+For example: all office chairs from one brand go up 5 %. You don't have to change them one by one.
 
 1. At the top, click **Products**.
 2. Find the products. Type part of the name in the search field above the table, or in the table header click the filter sign under **Category** (or **Brand**) and choose.
@@ -36,6 +36,6 @@ Every change is recorded on the product itself, in the **Changes** tab.
 
 If someone changed the price of one of the selected products in the meantime, nothing is saved and the app tells you which ones. The same goes for both markups when the cost price changes in the meantime (for example, a new goods receipt arrived) or the markup changes: the new price is no longer the one you saw. Click **Show** again.
 
-You can come here from a purchase with the products already ticked. See [How do I change selling prices when a new delivery arrives?](../novi-ceni-od-nabavka/).
+You can come here from a purchase with the products already ticked. See [How do I change the selling prices when a new purchase arrives?](../novi-ceni-od-nabavka/).
 
 Nothing changes until you click **Save**. If the number is wrong, click **Cancel**, and the prices stay the same.

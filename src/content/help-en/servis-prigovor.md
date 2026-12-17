@@ -3,7 +3,7 @@ title: How do I log a complaint, and by when must I answer?
 topic: service
 screens: [service.complaints]
 module: service
-refusals: [service.complaint_future_date, service.complaint_ticket_other_partner, service.complaint_answer_empty, service.complaint_extension_used, service.complaint_answer_first, service.complaint_closed, service.complaints_no_right]
+refusals: [service.complaint_future_date, service.complaint_ticket_other_partner, service.complaint_answer_empty, service.complaint_extension_used, service.complaint_answer_first, service.complaint_closed, service.complaint_answer_date, service.complaints_no_right]
 top: false
 related: [servis-postavki, servis-tabla]
 ---
@@ -36,6 +36,16 @@ If the client is complaining about a repair, open their service ticket and, at t
 
 The complaint becomes **Answered**, and the answer sits under it.
 
+## Correct a mistake
+While the complaint is not closed, everything on it can be corrected.
+1. On the complaint, click **Edit**.
+2. Change the client, the ticket, the channel, **Received on** or the text. If it is answered, **Outcome**, **Answered on** and **Answer** are here too.
+3. Click **Save**.
+
+If you change **Received on**, both deadlines are worked out again from the new date. The number of the complaint stays the same.
+
+The **History** button on every complaint shows who changed what and when, with the old and the new.
+
 ## Extend the deadline
 If resolving needs more time, click the extend button and write the reason. The button says by how many days: as many as are set in **Extension (days)** in the service settings (if the field is empty, 8 days), e.g. “Extend +8 days”. **Resolve by** moves by that many days, and it says “extended”. This can be done only once.
 
@@ -43,7 +53,7 @@ If resolving needs more time, click the extend button and write the reason. The 
 Click **Close** and confirm. A complaint without an answer cannot be closed: answer first.
 
 > **Important**
-> A closed complaint is a final record and can no longer be changed. Close it only when the matter is really resolved.
+> A closed complaint is a final record and can no longer be changed, not even with **Edit**. Close it only when the matter is really resolved.
 
 ## What is late
 - A deadline that has passed is colored red.

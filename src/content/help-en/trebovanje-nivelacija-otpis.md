@@ -13,7 +13,7 @@ All three change stock without a sale: they have no customer and you do not ente
 
 - **Write-off**: the goods go out but were not sold: used up in the company, damaged, past their expiry date, given as a sample.
 - **Adjustment**: there is more or less on the shelf than the app says, so you correct the figure.
-- **Disposal**: the goods were handed to a scrap buyer, for example an old machine. You need the document the scrap buyer gave you.
+- **Disposal**: the goods were handed to a scrap buyer, for example a broken fridge. You need the document the scrap buyer gave you.
 
 ## Write-off
 1. In **Internal**, click **Write-off**, then the blue “+” button.
@@ -32,6 +32,9 @@ The app takes the cost value by itself.
 5. Click **Issue**.
 
 On the issued adjustment, below the quantity it says for example “difference +22” or “difference −3”: that is how much stock changed. If the quantity goes up, the added pieces are valued at the average cost price.
+
+<figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/800"><img src="/help-img/buy-nivelacija-razlika.webp" alt="An issued adjustment with the difference under the quantity" width="1280" height="800" loading="lazy" decoding="async"><span class="shot-ring" style="left:89.25%;top:60.04%;width:5.83%;height:3.00%"></span><span class="shot-tag is-above is-left" style="bottom:39.96%;right:7.84%">Click here</span></span><figcaption>An issued adjustment with the difference under the quantity</figcaption></figure>
+
 ## Disposal
 1. In **Internal**, click **Disposal**, then the blue “+” button.
 2. If the company has more than one warehouse, choose the **Warehouse**.

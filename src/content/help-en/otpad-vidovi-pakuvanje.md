@@ -9,11 +9,11 @@ related: [otpad-vid-na-proizvod, otpad-paleti, otpad-mesechen-izveshtaj]
 ---
 <!-- English translation of src/content/help/otpad-vidovi-pakuvanje.md. Translate again when that file changes. -->
 
-A package type tells how much the packaging of one piece weighs, by material. Products with the same packaging share one type, for example all A4 printers that come in the same box. Each company makes its own types.
+A package type tells how much the packaging of one piece weighs, by material. Products with the same packaging share one type, for example all office chairs that come in the same box. Each company makes its own types.
 
 1. At the top, click **Waste**, then **Package types**.
 2. Click **+ New type**. The **New package type** window opens.
-3. In **Type**, write a name, for example “A4 printer box”.
+3. In **Type**, write a name, for example “Office chair box”.
 4. Click **+ Component**. A row appears for one part of the packaging. Fill it in:
 
 - **Description**: for example box per piece, shared box, styrofoam, bag;
@@ -28,7 +28,7 @@ A package type tells how much the packaging of one piece weighs, by material. Pr
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/1000"><img src="/help-img/waste-vid-nov.webp" alt="New package type with one component" width="1280" height="1000" loading="lazy" decoding="async"><span class="shot-ring" style="left:21.25%;top:63.74%;width:10.05%;height:3.80%"></span><span class="shot-tag is-above is-right" style="bottom:36.26%;left:26.28%">Click here</span></span><figcaption>New package type with one component</figcaption></figure>
 
-A type with no component at all is 0 kg on purpose, for example a part that travels in the machine's box.
+A type with no component at all is 0 kg on purpose, for example a part that travels in the box of another product.
 
 Then you give the type to the products. See [How do I give a package type to a product or a whole category?](../otpad-vid-na-proizvod/).
 

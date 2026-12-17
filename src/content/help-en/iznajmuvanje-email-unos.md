@@ -20,12 +20,14 @@ For this you need the **Email import & monitoring** permission.
 5. Click **Save**, then **Test connection**. The test checks the saved settings.
 
 ## Fetch and accept
-1. **Fetch now** has **From date** and **To date**, which cover the last 30 days. Change them if needed. If you clear both, the new unread messages are taken. Click **Fetch emails**.
+1. **Fetch now** has **Since date** and **Until date** (the last 30 days). Change them if needed. If you clear both, the new unread messages are taken. Click **Fetch emails**.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/600"><img src="/help-img/en/rentals-email-preuzemi.webp" alt="The Fetch now section and the Fetch emails button" width="1280" height="600" loading="lazy" decoding="async"><span class="shot-ring" style="left:39.37%;top:51.38%;width:8.63%;height:6.00%"></span><span class="shot-tag is-above is-right" style="bottom:48.62%;left:43.68%">Click here</span></span><figcaption>The Fetch now section and the Fetch emails button</figcaption></figure>
 
 2. The readings appear under **Pending readings**. Check them.
 3. Click **Accept** on one reading, or **Accept all matched** for all of them at once. An accepted reading is the same as one entered by hand, and the same meter rules apply to it.
-4. For a wrong reading, click **Discard**.
+4. If a reading is wrong, click **Discard**.
 
 If the serial number from the message is not recognized, the reading is **Unmatched**. Pick the machine and click **Link & accept**. The app remembers that number and finds the machine on its own next time.
+
+If a number is linked to the wrong machine, open that machine in **Rentals** → **Machines**. Under **Numbers from the reports**, click **Unlink** next to the number. The next report with it will wait again for you to pick a machine. A reading that was already accepted stays: correct it on the machine. See [I entered a wrong meter reading. How do I fix it?](../iznajmuvanje-popravi-otchituvanje/).

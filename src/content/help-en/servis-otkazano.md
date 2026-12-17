@@ -2,10 +2,10 @@
 title: The client cancelled or the device cannot be repaired. What do I do?
 topic: service
 screens: [service.ticket.view, service.window.bad_ending, service.board.workshop]
-refusals: [service.draft_fiscal_sent, service.drop_draft_holds_fee]
+refusals: [service.draft_fiscal_sent, service.drop_draft_holds_fee, service.ticket_bills_nothing]
 module: service
 top: false
-related: [servis-nalog, servis-naplata, servis-tabla]
+related: [servis-nalog, servis-naplata, servis-tabla, servis-ispravi]
 ---
 <!-- English translation of src/content/help/servis-otkazano.md. Translate again when that file changes. -->
 
@@ -18,7 +18,7 @@ A ticket can also end without a repair:
 1. On the ticket, click **Cancelled**, **Unrepairable** or **Abandoned**.
 2. The app asks “The ticket is closed for good, with no way back. Continue?”. Click **Confirm**.
 
-This cannot be undone. A closed ticket can no longer be changed.
+This cannot be undone. The lines, the prices and the money of a finished ticket can no longer be changed, and a mistake in the text is corrected with **Edit** (see [I made a mistake on a service ticket. How do I correct it?](../servis-ispravi/)).
 
 > **Important**
 > **Cancelled** and **Unrepairable** charge nothing, except the diagnostic fee if the client wants to pay it.
@@ -33,7 +33,7 @@ After **Yes, bill it**, the app still asks about the draft fiscal receipt, if th
 The question does not appear if the fee is already on an issued invoice, or on a fiscal receipt that is printed or may be printed (printing is in progress or the device needs checking). A draft fiscal receipt does not count: it can be deleted when the ticket ends, so the question appears. A fiscal receipt whose printing failed does not count either: it printed nothing, and after the ticket ends it can no longer be printed, so the question appears. Only an account with the **Generate documents** permission sees it.
 
 ## A draft invoice or a draft fiscal receipt
-**Cancelled** and **Unrepairable** charge nothing, so the ticket's draft can no longer be issued. If the ticket has a draft invoice or a draft fiscal receipt, the app asks “Delete the draft invoice?” or “Delete the draft fiscal receipt?” (if it has both, “Delete the draft invoice and the draft fiscal receipt?”).
+**Cancelled** and **Unrepairable** charge nothing, so the ticket's draft can no longer be issued. The same goes for a fiscal receipt of the ticket whose printing failed: it is no longer printed. If its receipt was left open on the fiscal printer, it is finished as it is in **Fiscal till**, and the fiscal receipt stays failed. If the ticket has a draft invoice or a draft fiscal receipt, the app asks “Delete the draft invoice?” or “Delete the draft fiscal receipt?” (if it has both, “Delete the draft invoice and the draft fiscal receipt?”).
 - **Yes, delete**: the draft is deleted together with ending the ticket. The ticket's history says which draft was deleted.
 - **No**: the draft stays in **Documents**.
 

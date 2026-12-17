@@ -1,7 +1,7 @@
 ---
 title: How do I split partners into categories?
 topic: partners
-screens: [partners.window.categories, partners.window.bulk_category, partners.list]
+screens: [partners.window.categories, partners.list]
 module: null
 top: false
 related: [partner-nov, partner-kartichka]
@@ -29,12 +29,14 @@ One partner: open it, click the **Other** section, choose the category in **Cate
 
 Many partners at once:
 1. In **Partners**, tick the partners (the box left of the name).
-2. At the top, click **Put in a category**.
-3. Choose a category. To remove the category, choose **No category**.
-4. Click **Save**.
+2. At the top, click **Change the selected**.
+3. In **What to change**, choose **Category**, and in **New value** the category. To remove the category, choose **(empty)**.
+4. Click **Show**, then **Save**.
 
-**Edit categories** and **Put in a category** are there only for an account with the **Manage** permission (group **Partners & products**). If you don't have them, ask your administrator.
+More about that window: [How do I change something on many partners at once (e.g. mark them as suppliers)?](../partner-izmeni-izbranite/).
+
+**Edit categories** and **Change the selected** are there only for an account with the **Manage** permission (group **Partners & products**). If you don't have them, ask your administrator.
 
 ## Filter by category
-- **Partners:** click **Columns & filters**, then **+ Add filter**. In **Choose a field**, choose **Category** (you can also type it), then choose the category.
+- **Partners:** click **Columns & filters**, then **+ Add filter**. In **Pick a field**, choose **Category** (you can also type it), then choose the category.
 - **Reports:** in the **Partner category** field, choose the category.

@@ -5,7 +5,7 @@ screens: [documents.new.receipt_invoice, documents.view.receipt_invoice, documen
 refusals: [docs.invoice_date_required, docs.invoice_date_after_receipt, document.unmatch_dropped_left, document.unmatch_cost_unknown, document.unmatch_average_blend, document.fpr_reissue_receipt_matched, document.fpr_reissue_receipt_cancelled, document.fpr_reissue_receipt_changed, document.fpr_reissue_header]
 module: null
 top: false
-related: [vnesi-priemnica, nabavna-nepoznata, vrati-stoka-dobavuvach, vlezna-faktura-trosok, novi-ceni-od-nabavka]
+related: [ispravi-nabavka, vnesi-priemnica, nabavna-nepoznata, vrati-stoka-dobavuvach, vlezna-faktura-trosok, novi-ceni-od-nabavka]
 ---
 <!-- Copied by scripts/sync-help.mjs from the app repo. Do not edit here. -->
 
@@ -54,9 +54,9 @@ related: [vnesi-priemnica, nabavna-nepoznata, vrati-stoka-dobavuvach, vlezna-fak
 По **Издади** (и по **Внеси фактура**) се отвора прозорецот **Нови продажни цени**. Таму ги поставувате новите продажни и дилерски цени од оваа набавка. Види [Како да ги сменам продажните цени кога ќе стигне нова набавка?](../novi-ceni-od-nabavka/).
 
 - Кога ќе платите, на фактурата кликнете **Внеси плаќање**.
-- Фактура внесена без приемница има **Измени** и **Поништи**.
+- Погрешна цена, количина, добавувач или број се исправа со **Измени**, и кога дел од стоката е веќе продаден. Види [Погрешно внесов цена, количина или добавувач на набавка. Како да исправам?](../ispravi-nabavka/).
 - Сметка без правото **Набавни цени и маржи** не ги гледа цените на фактурата: на нивно место стои цртичка. Со **Измени** таа ги менува само податоците од заглавјето, а ставките ги менува сметка со тоа право.
-- Фактура внесена од приемница (со **Внеси фактура**) повеќе не се менува, но може да се поништи.
+- На фактура внесена од приемница (со **Внеси фактура**) со **Измени** се менуваат цените и податоците горе. За друга количина или производ поништете ја само неа (види подолу).
 
 ## Поништи фактура внесена од приемница
 Отворете ја фактурата и кликнете **Поништи**. Апликацијата прво прашува што се поништува:

@@ -5,7 +5,7 @@ screens: [documents.new.receipt_invoice, documents.view.receipt_invoice, documen
 refusals: [docs.invoice_date_required, docs.invoice_date_after_receipt, document.unmatch_dropped_left, document.unmatch_cost_unknown, document.unmatch_average_blend, document.fpr_reissue_receipt_matched, document.fpr_reissue_receipt_cancelled, document.fpr_reissue_receipt_changed, document.fpr_reissue_header]
 module: null
 top: false
-related: [vnesi-priemnica, nabavna-nepoznata, vrati-stoka-dobavuvach, vlezna-faktura-trosok, novi-ceni-od-nabavka]
+related: [ispravi-nabavka, vnesi-priemnica, nabavna-nepoznata, vrati-stoka-dobavuvach, vlezna-faktura-trosok, novi-ceni-od-nabavka]
 ---
 <!-- English translation of src/content/help/faktura-od-dobavuvach.md. Translate again when that file changes. -->
 
@@ -52,9 +52,9 @@ The goods go into stock, and the invoice gets a number.
 After **Issue** (and after **Enter the invoice**), the **New selling prices** window opens. There you set the new selling and dealer prices from this purchase. See [How do I change the selling prices when a new purchase arrives?](../novi-ceni-od-nabavka/).
 
 - When you pay, click **Record a payment** on the invoice.
-- An invoice entered without a goods receipt has **Edit** and **Cancel**.
+- A wrong price, quantity, supplier or number is corrected with **Edit**, even when part of the goods has already been sold. See [I entered the wrong price, quantity or supplier on a purchase. How do I correct it?](../ispravi-nabavka/).
 - An account without the **Costs & margins** permission does not see the prices on the invoice. There is a dash in their place. With **Edit** it changes only the header data; the lines are changed by an account with that permission.
-- An invoice entered from a goods receipt (with **Enter the invoice**) can no longer be changed, but it can be cancelled.
+- On an invoice entered from a goods receipt (with **Enter the invoice**), **Edit** changes the prices and the data at the top. For another quantity or product, cancel only the invoice (see below).
 
 ## Cancel an invoice entered from a goods receipt
 Open the invoice and click **Cancel**. The app first asks what is being cancelled:

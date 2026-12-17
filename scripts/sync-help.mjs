@@ -74,6 +74,13 @@ function figure(file, alt) {
 const files = (await readdir(src)).filter((f) => f.endsWith('.md'))
 const slugs = new Set(files.map((f) => f.slice(0, -3)).filter((s) => !(s in skip)))
 
+/** An article's title by its slug. */
+const titles = new Map()
+for (const f of files) {
+  const m = /^title: (.*)$/m.exec(await readFile(path.join(src, f), 'utf8'))
+  if (m) titles.set(f.slice(0, -3), m[1].trim().replace(/^(['"])(.*)\1$/, '$2'))
+}
+
 // Owner 2026-11-16: the website names no other program. An article that does is a person's
 // call (reword it in the app, or SKIP it here), never a silent replacement — so check them
 // all before anything is written.
@@ -109,8 +116,11 @@ for (const f of files) {
       return fig ? `\n${indent}${fig}\n` : ''
     })
     .replace(/!\[[^\]]*\]\([^)]*\)/g, '')
+    // „Види [[skipped article]]." points nowhere here: the whole sentence goes.
+    .replace(/[ \t]*(?:Види|Видете) (?:\[\[([^\]|]+)(?:\|[^\]]+)?\]\]|\[[^\]]+\]\(([a-z0-9-]+)\.md\))\./g, (all, a, b) => (slugs.has(a ?? b) ? all : ''))
     .replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (_, s, label) => {
-      const t = label ?? s
+      // A link with no words of its own reads as the article's title, never its file name.
+      const t = label ?? titles.get(s) ?? s
       return slugs.has(s) ? `[${t}](../${s}/)` : t
     })
     // A plain Markdown link to another article, [text](slug.md), the same way.

@@ -44,7 +44,8 @@ While the credit note is set off in a payment, it cannot be voided and its **Rec
 
 ## Good to know
 - The document is issued right away, with **Save**. There is no draft.
-- If you made a mistake, open it and click **Void**. The goods go back into stock, and the debt to the supplier is again as it was before. A credit note set off in a payment is first removed from the payment.
+- A wrong invoice number, date, note or **VAT not deductible** is changed with **Edit**.
+- If you made a mistake in the goods or the amount, open it and click **Void**. The goods go back into stock, and the debt to the supplier is again as it was before. A credit note set off in a payment is first removed from the payment.
 - Tick **VAT not deductible** only when the VAT on the document may not be deducted. When you choose a document, the box is ticked if it is ticked on that document. You can change it.
 
 ## From a foreign-currency invoice (a foreign supplier)

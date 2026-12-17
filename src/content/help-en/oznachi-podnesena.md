@@ -5,7 +5,7 @@ screens: [vat.ddv04]
 refusals: [vat.period_running, vat.period_other_kind, vat.period_behind_lock, vat.period_already_filed, vat.filing_not_filed, vat.filing_not_latest, vat.take_back_reason, vat.ddv04_filed]
 module: null
 top: false
-related: [ddv-04, podnesen-ddv-period, izlezna-kniga]
+related: [ddv-04, podnesen-ddv-period, izlezna-kniga, rabota-bez-vrska]
 ---
 <!-- English translation of src/content/help/oznachi-podnesena.md. Translate again when that file changes. -->
 
@@ -21,6 +21,8 @@ Once you file the return with UJP (the Public Revenue Office), mark it in the ap
 5. Read the message and click **Mark as filed** in the window.
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/720"><img src="/help-img/en/vat-oznachi-prashanje.webp" alt="The Mark as filed window" width="1280" height="720" loading="lazy" decoding="async"><span class="shot-ring" style="left:56.42%;top:30.28%;width:9.05%;height:5.28%"></span><span class="shot-tag is-above is-left" style="bottom:69.72%;right:39.06%">Click here</span></span><figcaption>The Mark as filed window</figcaption></figure>
+
+If the company has computers that work without a connection to the server, the message names those that have not synced with the server since the period ended or still hold unsent work: the mark, the name, when they last synced and, if any, how much work they have not sent yet. A fiscal receipt that such a computer printed offline can still arrive with a date in the period, and then it is included in it all the same. If possible, first connect the computer and wait for the work to be sent. See [How do I work on a computer when the server does not answer?](../rabota-bez-vrska/)
 
 Below the period it now says that it is filed and locked. The form stays as it was filed, and that is how it prints. Its fields no longer change.
 

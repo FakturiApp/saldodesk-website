@@ -25,14 +25,14 @@ If you want to see the price without VAT with two decimals (84,75), in **My prof
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/800"><img src="/help-img/en/products-ceni-forma.webp" alt="The product's prices" width="1280" height="800" loading="lazy" decoding="async"><span class="shot-ring" style="left:34.77%;top:69.07%;width:10.00%;height:4.75%"></span><span class="shot-tag is-above is-right" style="bottom:30.93%;left:39.77%">Click here</span></span><figcaption>The product's prices</figcaption></figure>
 
-Documents already made keep the old prices. The new price applies to the next documents. For who changed the price and when, see [Who changed the price or something else on the product, and when?](../promeni-na-proizvod/).
+Documents already made keep the old prices. The new price applies to the next documents. For who changed the price and when, see [Who changed the price or something else on a product, and when?](../promeni-na-proizvod/).
 
 If the dealer price is higher than the selling price, it says “The dealer price is higher than the selling price.” under it. That is only a warning, so you can save.
 
 ## Markup
 Next to the prices are **Selling markup %** and **Dealer markup %**. That is the percentage above cost that the app uses to suggest new prices when a new purchase arrives. If you leave them empty, the category's markup applies. Under the field it says which category it comes from.
 
-The markup on its own does not change any price. See [How do I change selling prices when a new purchase arrives?](../novi-ceni-od-nabavka/). Only accounts with the **Costs & margins** permission see it.
+The markup on its own does not change any price. See [How do I change the selling prices when a new purchase arrives?](../novi-ceni-od-nabavka/). Only accounts with the **Costs & margins** permission see it.
 
 ## How do I sell at the dealer price
 1. On the invoice, pick the product.
@@ -45,7 +45,7 @@ The markup on its own does not change any price. See [How do I change selling pr
 ## Where do I see the cost price
 Open the product and click the **Stock** tab. The top shows **Cost price** and **Cost incl. VAT**, and the table shows the cost in each warehouse. **Products** also has **Cost price** and **Margin %** columns.
 
-The cost is the average of what you paid for the goods still in stock. When a new purchase arrives, it is calculated again. If it says “unknown” instead of a cost price, see [What does “unknown” mean instead of a cost price?](../nabavna-nepoznata/).
+The cost is the average of what you paid for the goods still in stock. When a new purchase arrives, it is calculated again. If it says “unknown” instead of a cost price, see [What does “unknown” instead of a cost mean?](../nabavna-nepoznata/).
 
 If the **Stock** tab says “The cost is not final: the import is not finalized”, the import's price is not closed yet. When the import is finalized, the cost corrects itself. See [How do I enter import costs and finalize the import invoice?](../devizna-troshoci/).
 

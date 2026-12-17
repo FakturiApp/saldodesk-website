@@ -17,7 +17,7 @@ A sign-in does not last forever. The app takes you back to the sign-in screen in
 
 If the **Company (tax number)** field appears under the password, your username exists in more than one company: enter your company's tax number and sign in again. If it then says “Wrong username, password or company tax number.”, check all three, including the tax number, digit by digit.
 
-The locked screen (“Locked”) is not a sign-out: the app locked itself because nobody was working. Click your name and carry on. See [How do I switch to another user on the same computer?](../smeni-korisnik/).
+The locked screen (“Locked”) is not a sign-out: the app locked itself because nobody was working. Click your name and carry on. See [How do I switch to another user on the same computer?](../smeni-korisnik/). On a computer working without a connection to the server, the locked screen offers no names: click **Sign out** and sign in again with your password.
 
 ## How long a sign-in lasts
 The administrator decides that for the whole company:

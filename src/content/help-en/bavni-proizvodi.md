@@ -2,7 +2,7 @@
 title: Which products sit in stock and don't sell?
 topic: reports
 screens: [reports.slow]
-module: null
+module: analysis
 top: false
 related: [izveshtaj-proizvodi, izveshtaj-po-period]
 ---

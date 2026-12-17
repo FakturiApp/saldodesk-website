@@ -18,7 +18,7 @@ Next to the name are tags: **Customer**, **Supplier**, **Individual**, **Foreign
 The debt and the deadline are visible only to an account with the **View payments & debt** permission. A salesperson without that permission doesn't see them. If the customer has a credit limit, instead of them the salesperson sees whether the customer may still buy on credit. See [How do I set a credit limit for a customer?](../partner-kreditni-limit/).
 
 - **+ New document** opens a new document with this partner already chosen.
-- **Compare** puts the partner in a comparison with others. See [How do I compare partners, products or documents?](../sporedi/).
+- **Compare** (only with the **Compare** module) puts the partner in a comparison with others. See [How do I compare partners, products or documents?](../sporedi/).
 
 <figure class="shot"><span class="shot-frame" style="aspect-ratio:1280/640"><img src="/help-img/en/partners-kartichka.webp" alt="The partner card and its tabs" width="1280" height="640" loading="lazy" decoding="async"><span class="shot-ring" style="left:40.42%;top:43.02%;width:6.58%;height:5.31%"></span><span class="shot-tag is-above is-right" style="bottom:56.98%;left:43.72%">Click here</span></span><figcaption>The partner card and its tabs</figcaption></figure>
 

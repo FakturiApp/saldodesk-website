@@ -8,7 +8,7 @@ related: [magacini, niska-zaliha, prenos-megju-magacini, zaliha-na-proizvod]
 ---
 <!-- English translation of src/content/help/barania-od-magacin.md. Translate again when that file changes. -->
 
-When one warehouse (a shop, for example) is short of goods that another one has, it sends a request. The warehouse that has the goods sends them with a transfer. See [How do I move stock from one warehouse to another?](../prenos-megju-magacini/).
+When one warehouse (a shop, for example) is short of goods that another one has, it sends a request. The warehouse that has the goods sends them with a transfer. See [How do I move goods from one warehouse to another?](../prenos-megju-magacini/).
 
 The **Low stock** screen and minimum stock are there only when the company has both “Warehouse management” and “Purchasing”.
 

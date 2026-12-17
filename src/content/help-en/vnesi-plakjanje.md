@@ -77,7 +77,7 @@ A payment through an account without a statement number gets the **Awaiting stat
 ## Paying a supplier
 What we pay a supplier is recorded the same way: on their invoice (**Receipt invoice**, **Cost invoice** or **Import cost invoice**), in the **Payments** section, with **Record a payment**.
 
-Payments for a foreign-currency invoice are recorded in its **Payments** section, with the exchange rate at which it was paid. See [How do I enter import costs and finalize the foreign-currency invoice?](../devizna-troshoci/).
+Payments for a foreign-currency invoice are recorded in its **Payments** section, with the exchange rate at which it was paid. See [How do I enter import costs and finalize the import invoice?](../devizna-troshoci/).
 
 ## When the button is not there
 - The invoice is a draft. A payment can only be recorded on an issued invoice.

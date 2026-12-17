@@ -23,7 +23,7 @@ The app fills in the VAT-04 from the books. The accountant fills in only the fie
 
 While something you entered is not saved, **Print** waits. Save first.
 
-The app does not send the return to UJP (the Public Revenue Office). You or the accountant file it. Then mark it as filed. See [How do I mark the VAT-04 as filed, and how do I undo it?](../oznachi-podnesena/).
+The app does not send the return to UJP (the Public Revenue Office). You or the accountant file it. Then mark it as filed. See [How do I mark VAT-04 as filed, and how do I take it back?](../oznachi-podnesena/).
 
 ## Notices above the form
 - “Lines at 0 % without a UJP code…”: fields 07 to 11 are filled in by assumption. Check them with the accountant.
